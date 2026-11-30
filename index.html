@@ -459,13 +459,8 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <label for="tx" style="margin-top:0">Your text (name, shop name, letters, quote)</label>
 <textarea id="tx" rows="2" maxlength="60">Shyam</textarea>
 <div class="note"><span id="cnt">5</span>/60 characters. Press Enter for a new line.</div>
-<label for="fn">Font</label>
-<select id="fn">
-<option value="Pacifico">Pacifico (script)</option>
-<option value="Sacramento">Sacramento (thin script)</option>
-<option value="Bebas Neue">Bebas Neue (bold block)</option>
-<option value="Orbitron">Orbitron (modern)</option>
-</select>
+<span class="lb">Font (28 styles)</span>
+<div id="fn-picker"></div>
 <span class="lb">Neon colour</span>
 <div class="sw" id="sw" role="group" aria-label="Neon colour"></div>
 <span class="lb">Glow pattern / style</span>
@@ -790,14 +785,16 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20custom%20neon%20sign%20in%20Kanpur." target="_blank" rel="noopener">💬 WhatsApp Quote</a>
 </div>
 
+<script src="assets/fonts-28.js"></script>
 <script>
 (function(){
 var NUM='919305561967';
 var COL=[['Hot pink','#ff2d95'],['Electric blue','#2d9bff'],['Warm white','#fff1d0'],['Lime green','#7dff4a'],['Orange','#ff8a1f'],['Purple','#b45cff'],['Red','#ff2b3a'],['Yellow','#ffe629'],['Ice blue','#7ff3ff']];
-var S={t:'Shyam',f:'Pacifico',c:'#ff2d95',cn:'Hot pink',s:'steady',z:60,bg:'dark',bsz:'Medium (24" × 18")',bld:'Indoor 5mm Clear Acrylic'};
+var S={t:'Shyam',f:'Original',c:'#ff2d95',cn:'Hot pink',s:'steady',z:60,bg:'dark',bsz:'Medium (24" × 18")',bld:'Indoor 5mm Clear Acrylic'};
 var D=JSON.parse(JSON.stringify(S));
 var $=function(i){return document.getElementById(i)};
 var pv=$('pv'),tx=$('tx'),sw=$('sw');
+var fp=window.SNSFonts&&window.SNSFonts.mount('fn-picker',S.f,function(fo){S.f=fo.name;draw()});
 COL.forEach(function(c,i){
   var b=document.createElement('button');
   b.type='button';
@@ -812,7 +809,7 @@ COL.forEach(function(c,i){
 });
 function glow(c,txt,st,z,f,el){
   el.textContent=txt;
-  el.style.fontFamily="'"+f+"',cursive,sans-serif";
+  el.style.fontFamily=window.SNSFonts?window.SNSFonts.cssFamily(f):"'"+f+"',cursive,sans-serif";
   el.style.fontSize=z+'px';
   el.style.animation=st==='flicker'?'fl 2.5s infinite':'none';
   if(st==='outline'){
@@ -826,7 +823,8 @@ function glow(c,txt,st,z,f,el){
   }
 }
 function msg(){
-  return 'Hello Shyam Neon Sign, I designed a custom neon sign:\n• Text: "'+(S.t.trim()||'(not entered)')+'"\n• Font: '+S.f+'\n• Colour: '+S.cn+'\n• Style: '+({steady:'Steady glow',flicker:'Flicker',outline:'Outline tube'})[S.s]+'\n• Board Size: '+S.bsz+'\n• Build: '+S.bld+'\nPlease share price quote and delivery timeline in Kanpur.';
+  var fn=window.SNSFonts?window.SNSFonts.resolve(S.f).name:S.f;
+  return 'Hello Shyam Neon Sign, I designed a custom neon sign:\n• Text: "'+(S.t.trim()||'(not entered)')+'"\n• Font: '+fn+'\n• Colour: '+S.cn+'\n• Style: '+({steady:'Steady glow',flicker:'Flicker',outline:'Outline tube'})[S.s]+'\n• Board Size: '+S.bsz+'\n• Build: '+S.bld+'\nPlease share price quote and delivery timeline in Kanpur.';
 }
 function draw(){
   glow(S.c,S.t||' ',S.s,S.z,S.f,pv);
@@ -842,18 +840,17 @@ function draw(){
   $('send').href='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg());
 }
 tx.oninput=function(){S.t=tx.value;draw()};
-$('fn').onchange=function(){S.f=this.value;draw()};
 $('sz').oninput=function(){S.z=+this.value;draw()};
 $('st').onclick=function(e){if(e.target.dataset.s){S.s=e.target.dataset.s;draw()}};
 $('bgs').onclick=function(e){if(e.target.dataset.bg){S.bg=e.target.dataset.bg;draw()}};
 $('bsz').onclick=function(e){if(e.target.dataset.bsz){S.bsz=e.target.dataset.bsz;draw()}};
 $('bld').onclick=function(e){if(e.target.dataset.bld){S.bld=e.target.dataset.bld;draw()}};
-$('rs').onclick=function(){S=JSON.parse(JSON.stringify(D));tx.value=S.t;$('fn').value=S.f;$('sz').value=S.z;draw()};
+$('rs').onclick=function(){S=JSON.parse(JSON.stringify(D));tx.value=S.t;if(fp)fp.set(S.f);$('sz').value=S.z;draw()};
 
 function load(o){
   Object.assign(S,o);
+  if(window.SNSFonts){S.f=window.SNSFonts.resolve(S.f).name;if(fp)fp.set(S.f)}
   tx.value=S.t;
-  $('fn').value=S.f;
   $('sz').value=S.z;
   draw();
   var cElem=$('customizer');

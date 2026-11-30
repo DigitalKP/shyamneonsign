@@ -326,13 +326,8 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <label class="cfg-label" for="r-tx">2. Enter Your Text / Gamer Tag / Lounge Name:</label>
 <input type="text" id="r-tx" maxlength="45" value="GAME ON" placeholder="Type your neon wall text...">
 
-<label class="cfg-label" for="r-fn">3. Font Style:</label>
-<select id="r-fn">
-<option value="Orbitron">Orbitron (Gaming / Sci-Fi)</option>
-<option value="Bebas Neue">Bebas Neue (Bold Neon Wall)</option>
-<option value="Pacifico">Pacifico (Aesthetic Script)</option>
-<option value="Sacramento">Sacramento (Minimal Neon Line)</option>
-</select>
+<span class="cfg-label">3. Font Style (28 Neon Fonts):</span>
+<div id="r-fn-picker"></div>
 
 <span class="cfg-label">4. Test Live RGB Flow Pattern:</span>
 <div class="ch" id="r-modes" role="group" aria-label="RGB animation mode">
@@ -494,16 +489,18 @@ Email: <a href="mailto:handalokesh175@gmail.com">handalokesh175@gmail.com</a>
 <a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20an%20RGB%20smart%20neon%20sign%20in%20Kanpur." target="_blank" rel="noopener">💬 WhatsApp Quote</a>
 </div>
 
+<script src="../../assets/fonts-28.js"></script>
 <script>
 (function(){
 var NUM='919305561967';
-var S={t:'GAME ON',f:'Orbitron',m:'m-rainbow',mn:'Rainbow Flow',ctrl:'Bluetooth App + Music Sync',sz:'24" × 18" Accent Wall',bg:'bg-gaming'};
+var S={t:'GAME ON',f:'Robo',m:'m-rainbow',mn:'Rainbow Flow',ctrl:'Bluetooth App + Music Sync',sz:'24" × 18" Accent Wall',bg:'bg-gaming'};
 var $=function(id){return document.getElementById(id)};
 var pv=$('r-pv'),tx=$('r-tx');
+var fp=window.SNSFonts&&window.SNSFonts.mount('r-fn-picker',S.f,function(fo){S.f=fo.name;draw()});
 
 function draw(){
   pv.textContent=S.t.trim()||'GAME ON';
-  pv.style.fontFamily="'"+S.f+"',sans-serif";
+  pv.style.fontFamily=window.SNSFonts?window.SNSFonts.cssFamily(S.f):"'"+S.f+"',sans-serif";
   pv.style.fontSize=S.t.length>18?'clamp(1.7rem,3.6vw,2.4rem)':'clamp(2.2rem,4.8vw,3.2rem)';
   pv.className=S.m;
   $('r-stage').className='stage-screen '+S.bg;
@@ -512,28 +509,28 @@ function draw(){
   [].forEach.call($('r-ctrl').children,function(b){b.setAttribute('aria-pressed',b.dataset.ctrl===S.ctrl)});
   [].forEach.call($('r-sz').children,function(b){b.setAttribute('aria-pressed',b.dataset.sz===S.sz)});
   [].forEach.call($('r-bgs').children,function(b){b.setAttribute('aria-pressed',b.dataset.bg===S.bg)});
-  var msg='Hello Shyam Neon Sign, I want a Smart RGB Color-Changing Neon Sign in Kanpur:\n• Text: "'+S.t.trim()+'"\n• Font: '+S.f+'\n• RGB Effect: '+S.mn+'\n• Controller: '+S.ctrl+'\n• Size: '+S.sz+'\nPlease share workshop price & ready date in Kanpur.';
+  var fn=window.SNSFonts?window.SNSFonts.resolve(S.f).name:S.f;
+  var msg='Hello Shyam Neon Sign, I want a Smart RGB Color-Changing Neon Sign in Kanpur:\n• Text: "'+S.t.trim()+'"\n• Font: '+fn+'\n• RGB Effect: '+S.mn+'\n• Controller: '+S.ctrl+'\n• Size: '+S.sz+'\nPlease share workshop price & ready date in Kanpur.';
   $('r-send').href='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg);
 }
 
 tx.oninput=function(){S.t=tx.value;draw()};
-$('r-fn').onchange=function(){S.f=this.value;draw()};
 $('r-modes').onclick=function(e){var b=e.target.closest('button');if(b&&b.dataset.m){S.m=b.dataset.m;S.mn=b.dataset.mn;draw()}};
 $('r-ctrl').onclick=function(e){var b=e.target.closest('button');if(b&&b.dataset.ctrl){S.ctrl=b.dataset.ctrl;draw()}};
 $('r-sz').onclick=function(e){var b=e.target.closest('button');if(b&&b.dataset.sz){S.sz=b.dataset.sz;draw()}};
 $('r-bgs').onclick=function(e){var b=e.target.closest('button');if(b&&b.dataset.bg){S.bg=b.dataset.bg;draw()}};
 $('r-presets').onclick=function(e){
   var b=e.target.closest('button');if(!b||!b.dataset.t)return;
-  S.t=b.dataset.t;S.f=b.dataset.f;S.m=b.dataset.m;S.mn=b.dataset.mn;
-  tx.value=S.t;$('r-fn').value=S.f;
+  S.t=b.dataset.t;S.f=window.SNSFonts?window.SNSFonts.resolve(b.dataset.f).name:b.dataset.f;S.m=b.dataset.m;S.mn=b.dataset.mn;
+  tx.value=S.t;if(fp)fp.set(S.f);
   [].forEach.call($('r-presets').children,function(el){el.setAttribute('aria-pressed',el===b)});
   draw();
 };
 
 document.querySelectorAll('.r-load').forEach(function(btn){
   btn.onclick=function(){
-    S.t=btn.dataset.t;S.f=btn.dataset.f;S.m=btn.dataset.m;S.mn=btn.dataset.mn;
-    tx.value=S.t;$('r-fn').value=S.f;draw();
+    S.t=btn.dataset.t;S.f=window.SNSFonts?window.SNSFonts.resolve(btn.dataset.f).name:btn.dataset.f;S.m=btn.dataset.m;S.mn=btn.dataset.mn;
+    tx.value=S.t;if(fp)fp.set(S.f);draw();
     $('rgb-sim').scrollIntoView({behavior:'smooth'});
   };
 });

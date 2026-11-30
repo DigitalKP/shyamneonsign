@@ -323,13 +323,8 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <label class="cfg-label" for="b-tx">2. Enter Your Shop / Brand / Office Name:</label>
 <input type="text" id="b-tx" maxlength="45" value="YOUR BRAND" placeholder="Type your shop, cafe or office name...">
 
-<label class="cfg-label" for="b-fn">3. Brand Font Style:</label>
-<select id="b-fn">
-<option value="Bebas Neue">Bebas Neue (High-Visibility Storefront Block)</option>
-<option value="Orbitron">Orbitron (Corporate / Modern Tech)</option>
-<option value="Pacifico">Pacifico (Cafe / Lifestyle Script)</option>
-<option value="Sacramento">Sacramento (Luxury Boutique / Salon)</option>
-</select>
+<span class="cfg-label">3. Brand Font Style (28 Neon Fonts):</span>
+<div id="b-fn-picker"></div>
 
 <span class="cfg-label">4. Brand Glow Colour:</span>
 <div class="sw" id="b-sw" role="group" aria-label="Brand glow colour"></div>
@@ -501,13 +496,15 @@ Email: <a href="mailto:handalokesh175@gmail.com">handalokesh175@gmail.com</a>
 <a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20commercial%20neon%20sign%20board%20in%20Kanpur." target="_blank" rel="noopener">💬 WhatsApp Quote</a>
 </div>
 
+<script src="../../assets/fonts-28.js"></script>
 <script>
 (function(){
 var NUM='919305561967';
 var COL=[['Electric Blue','#2d9bff'],['Warm White','#fff1d0'],['Hot Pink','#ff2d95'],['Warm Orange','#ff8a1f'],['Ice Blue','#7ff3ff'],['Golden Amber','#ffb700'],['Crimson Red','#ff2b3a'],['Lime Green','#7dff4a']];
-var S={t:'YOUR BRAND',f:'Bebas Neue',c:'#2d9bff',cn:'Electric Blue',ind:'Retail Showroom',sz:'3×2 ft Storefront',env:'Outdoor Waterproof (IP65)',bk:'Clear Acrylic',bg:'bg-store'};
+var S={t:'YOUR BRAND',f:'ICONIC',c:'#2d9bff',cn:'Electric Blue',ind:'Retail Showroom',sz:'3×2 ft Storefront',env:'Outdoor Waterproof (IP65)',bk:'Clear Acrylic',bg:'bg-store'};
 var $=function(id){return document.getElementById(id)};
 var sw=$('b-sw'),pv=$('b-pv'),tx=$('b-tx');
+var fp=window.SNSFonts&&window.SNSFonts.mount('b-fn-picker',S.f,function(fo){S.f=fo.name;draw()});
 
 COL.forEach(function(col,i){
   var b=document.createElement('button');
@@ -519,7 +516,7 @@ COL.forEach(function(col,i){
 
 function draw(){
   pv.textContent=S.t.trim()||'YOUR BRAND';
-  pv.style.fontFamily="'"+S.f+"',sans-serif";
+  pv.style.fontFamily=window.SNSFonts?window.SNSFonts.cssFamily(S.f):"'"+S.f+"',sans-serif";
   pv.style.fontSize=S.t.length>18?'clamp(1.7rem,3.6vw,2.4rem)':'clamp(2.2rem,4.8vw,3.3rem)';
   pv.style.color='#fff';
   pv.style.textShadow='0 0 5px #fff,0 0 14px '+S.c+',0 0 32px '+S.c+',0 0 60px '+S.c;
@@ -530,28 +527,28 @@ function draw(){
   [].forEach.call($('b-env').children,function(b){b.setAttribute('aria-pressed',b.dataset.env===S.env)});
   [].forEach.call($('b-bk').children,function(b){b.setAttribute('aria-pressed',b.dataset.bk===S.bk)});
   [].forEach.call($('b-bgs').children,function(b){b.setAttribute('aria-pressed',b.dataset.bg===S.bg)});
-  var m='Hello Shyam Neon Sign, I need a Commercial / Business Neon Sign in Kanpur:\n• Brand / Shop Text: "'+S.t.trim()+'"\n• Business Type: '+S.ind+'\n• Font: '+S.f+'\n• Colour: '+S.cn+'\n• Board Size: '+S.sz+'\n• Build: '+S.env+'\n• Backing: '+S.bk+'\nPlease share B2B pricing and Kanpur installation details.';
+  var fn=window.SNSFonts?window.SNSFonts.resolve(S.f).name:S.f;
+  var m='Hello Shyam Neon Sign, I need a Commercial / Business Neon Sign in Kanpur:\n• Brand / Shop Text: "'+S.t.trim()+'"\n• Business Type: '+S.ind+'\n• Font: '+fn+'\n• Colour: '+S.cn+'\n• Board Size: '+S.sz+'\n• Build: '+S.env+'\n• Backing: '+S.bk+'\nPlease share B2B pricing and Kanpur installation details.';
   $('b-send').href='https://wa.me/'+NUM+'?text='+encodeURIComponent(m);
 }
 
 tx.oninput=function(){S.t=tx.value;draw()};
-$('b-fn').onchange=function(){S.f=this.value;draw()};
 $('b-sz').onclick=function(e){var b=e.target.closest('button');if(b&&b.dataset.sz){S.sz=b.dataset.sz;draw()}};
 $('b-env').onclick=function(e){var b=e.target.closest('button');if(b&&b.dataset.env){S.env=b.dataset.env;draw()}};
 $('b-bk').onclick=function(e){var b=e.target.closest('button');if(b&&b.dataset.bk){S.bk=b.dataset.bk;draw()}};
 $('b-bgs').onclick=function(e){var b=e.target.closest('button');if(b&&b.dataset.bg){S.bg=b.dataset.bg;draw()}};
 $('b-presets').onclick=function(e){
   var b=e.target.closest('button');if(!b||!b.dataset.t)return;
-  S.t=b.dataset.t;S.f=b.dataset.f;S.c=b.dataset.c;S.cn=b.dataset.cn;S.ind=b.dataset.ind;
-  tx.value=S.t;$('b-fn').value=S.f;
+  S.t=b.dataset.t;S.f=window.SNSFonts?window.SNSFonts.resolve(b.dataset.f).name:b.dataset.f;S.c=b.dataset.c;S.cn=b.dataset.cn;S.ind=b.dataset.ind;
+  tx.value=S.t;if(fp)fp.set(S.f);
   [].forEach.call($('b-presets').children,function(el){el.setAttribute('aria-pressed',el===b)});
   draw();
 };
 
 document.querySelectorAll('.b-load').forEach(function(btn){
   btn.onclick=function(){
-    S.t=btn.dataset.t;S.f=btn.dataset.f;S.c=btn.dataset.c;S.cn=btn.dataset.cn;S.ind=btn.dataset.ind;
-    tx.value=S.t;$('b-fn').value=S.f;draw();
+    S.t=btn.dataset.t;S.f=window.SNSFonts?window.SNSFonts.resolve(btn.dataset.f).name:btn.dataset.f;S.c=btn.dataset.c;S.cn=btn.dataset.cn;S.ind=btn.dataset.ind;
+    tx.value=S.t;if(fp)fp.set(S.f);draw();
     $('b2b-builder').scrollIntoView({behavior:'smooth'});
   };
 });
