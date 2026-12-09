@@ -44,7 +44,13 @@
       "@id": "https://buyneonsign.in/#business",
       "name": "Shyam Neon Sign",
       "url": "https://buyneonsign.in/",
-      "image": "https://buyneonsign.in/assets/logo.jpg",
+      "image": [
+        "https://buyneonsign.in/assets/logo.jpg",
+        "https://buyneonsign.in/assets/gallery/sabji-wala-kanpur-shop-neon-sign.webp",
+        "https://buyneonsign.in/assets/gallery/anshul-weds-karishma-heart-neon-kanpur.webp",
+        "https://buyneonsign.in/assets/gallery/rgb-gaming-controller-neon-kanpur.webp",
+        "https://buyneonsign.in/assets/gallery/shubh-deepawali-diya-neon-kanpur.webp"
+      ],
       "logo": "https://buyneonsign.in/assets/logo-88.webp",
       "telephone": "+919305561967",
       "email": "handalokesh175@gmail.com",
@@ -55,8 +61,10 @@
         "streetAddress": "109/385, R.K. Nagar",
         "addressLocality": "Kanpur",
         "addressRegion": "Uttar Pradesh",
+        "postalCode": "208012",
         "addressCountry": "IN"
       },
+      "hasMap": "https://maps.app.goo.gl/gFaRuP2RJfjSUij39",
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": 26.4679713,
@@ -850,7 +858,7 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <a href="service/diwali-neon-sign-kanpur/">Diwali Signs</a>
 </p>
 <p><a href="https://www.instagram.com/shyam_neon_sign/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/p/Shyam-Neon-Sign-61558173132109/" target="_blank" rel="noopener">Facebook</a> · <a href="#map">Workshop Map</a></p>
-<p>© <span id="yr">2026</span> Shyam Neon Sign · Last updated Nov 2026</p>
+<p>© <span id="yr">2026</span> Shyam Neon Sign · Last updated Dec 2026</p>
 </footer>
 
 <dialog id="lb" aria-labelledby="lb-title">
@@ -859,7 +867,7 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <button type="button" class="lb-close" id="lb-x" aria-label="Close preview">✕</button>
 </div>
 <div class="lb-img-wrap">
-<img id="lb-img" src="" alt="">
+<img id="lb-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" width="960" height="720" loading="lazy" alt="Shyam Neon Sign full-size preview">
 </div>
 <div class="lb-foot">
 <span id="lb-desc"></span>
@@ -940,27 +948,7 @@ function load(o){
   if(window.SNSFonts){S.f=window.SNSFonts.resolve(S.f).name;if(fp)fp.set(S.f)}
   tx.value=S.t;
   $('sz').value=S.z;
-  var lb=$('lb'),lbImg=$('lb-img'),lbTitle=$('lb-title'),lbDesc=$('lb-desc'),lbWa=$('lb-wa');
-if(lb){
-  document.querySelectorAll('.lb-open').forEach(function(el){
-    el.setAttribute('role','button');
-    el.setAttribute('tabindex','0');
-    var openLb=function(){
-      lbImg.src=el.dataset.src;
-      lbImg.alt=el.dataset.title;
-      lbTitle.textContent=el.dataset.title;
-      lbDesc.textContent=el.dataset.desc||'';
-      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote for a neon sign like: '+el.dataset.title+' (seen on buyneonsign.in homepage).');
-      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
-    };
-    el.addEventListener('click',openLb);
-    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
-  });
-  $('lb-x').onclick=function(){lb.close()};
-  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
-}
-
-draw();
+  draw();
   var cElem=$('customizer');
   if(cElem){
     cElem.scrollIntoView({behavior:'smooth'});

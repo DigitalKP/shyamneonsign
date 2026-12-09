@@ -28,12 +28,14 @@
   <meta property="og:description"
     content="Design your own custom LED neon sign online in Kanpur. Choose text, font, colour, backboard cut, and size with direct R.K. Nagar workshop pricing.">
   <meta property="og:url" content="https://buyneonsign.in/service/custom-neon-signs-kanpur/">
-  <meta property="og:image" content="https://buyneonsign.in/assets/logo.jpg">
+  <meta property="og:image" content="https://buyneonsign.in/assets/og-custom.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Custom Neon Signs in Kanpur – Design Online | Shyam Neon">
   <meta name="twitter:description"
     content="Design your own custom LED neon sign online in Kanpur. Personalized names, wedding backdrops, Christmas decor &amp; wall quotes.">
-  <meta name="twitter:image" content="https://buyneonsign.in/assets/logo.jpg">
+  <meta name="twitter:image" content="https://buyneonsign.in/assets/og-custom.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&display=swap"
@@ -55,7 +57,11 @@
       "@id": "https://buyneonsign.in/#business",
       "name": "Shyam Neon Sign",
       "url": "https://buyneonsign.in/",
-      "image": "https://buyneonsign.in/assets/logo.jpg",
+      "image": [
+        "https://buyneonsign.in/assets/og-custom.jpg",
+        "https://buyneonsign.in/assets/gallery/better-together-wedding-neon-kanpur.webp",
+        "https://buyneonsign.in/assets/gallery/siya-pink-name-neon-sign-kanpur.webp"
+      ],
       "telephone": "+919305561967",
       "email": "handalokesh175@gmail.com",
       "priceRange": "₹₹",
@@ -64,8 +70,10 @@
         "streetAddress": "109/385, R.K. Nagar",
         "addressLocality": "Kanpur",
         "addressRegion": "Uttar Pradesh",
+        "postalCode": "208012",
         "addressCountry": "IN"
       },
+      "hasMap": "https://maps.app.goo.gl/gFaRuP2RJfjSUij39",
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": 26.4679713,
@@ -1530,7 +1538,7 @@
       <p style="margin:12px 0"><a href="../../">Home</a> · <a href="../">Services</a> · <a
           href="../commercial-neon-signs-kanpur/">Commercial Signs</a> · <a href="../rgb-neon-signs-kanpur/">RGB
           Smart</a> · <a href="../diwali-neon-sign-kanpur/">Diwali Signs</a></p>
-      <p>© 2026 Shyam Neon Sign · Last updated Nov 2026</p>
+      <p>© 2026 Shyam Neon Sign · Last updated Dec 2026</p>
     </div>
   </footer>
 
@@ -1540,7 +1548,7 @@
       <button type="button" class="lb-close" id="lb-x" aria-label="Close preview">✕</button>
     </div>
     <div class="lb-img-wrap">
-      <img id="lb-img" src="" alt="">
+      <img id="lb-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" width="960" height="720" loading="lazy" alt="Custom Neon Sign full-size preview">
     </div>
     <div class="lb-foot">
       <span id="lb-desc"></span>
@@ -1613,27 +1621,7 @@ var fp=window.SNSFonts&&window.SNSFonts.mount('c-fn-picker',S.f,function(fo){S.f
         S.t = b.dataset.t; S.f = window.SNSFonts ? window.SNSFonts.resolve(b.dataset.f).name : b.dataset.f; S.c = b.dataset.c; S.cn = b.dataset.cn;
         tx.value = S.t; if (fp) fp.set(S.f);
         [].forEach.call($('c-presets').children, function (el) { el.setAttribute('aria-pressed', el === b) });
-        var lb = $('lb'), lbImg = $('lb-img'), lbTitle = $('lb-title'), lbDesc = $('lb-desc'), lbWa = $('lb-wa');
-      if (lb) {
-        document.querySelectorAll('.lb-open').forEach(function (el) {
-          el.setAttribute('role', 'button');
-          el.setAttribute('tabindex', '0');
-          var openLb = function () {
-            lbImg.src = el.dataset.src;
-            lbImg.alt = el.dataset.title;
-            lbTitle.textContent = el.dataset.title;
-            lbDesc.textContent = el.dataset.desc || '';
-            lbWa.href = 'https://wa.me/' + NUM + '?text=' + encodeURIComponent('Hello Shyam Neon Sign, I want a quote for a custom neon sign like: ' + el.dataset.title + ' (seen on Custom Neon Signs Kanpur page).');
-            if (typeof lb.showModal === 'function') { lb.showModal() } else { lb.setAttribute('open', '') }
-          };
-          el.addEventListener('click', openLb);
-          el.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openLb() } });
-        });
-        $('lb-x').onclick = function () { lb.close() };
-        lb.addEventListener('click', function (ev) { if (ev.target === lb) { lb.close() } });
-      }
-
-      draw();
+  draw();
       };
       $('c-reset').onclick = function () { S = JSON.parse(JSON.stringify(D)); tx.value = S.t; if (fp) fp.set(S.f); draw() };
 

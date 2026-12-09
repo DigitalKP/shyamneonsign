@@ -25,11 +25,13 @@
 <meta property="og:title" content="Commercial Neon Signs in Kanpur – Shop Boards | Shyam Neon">
 <meta property="og:description" content="Custom business neon signs, shop logo boards, cafe signage, and office reception neon handcrafted in R.K. Nagar, Kanpur.">
 <meta property="og:url" content="https://buyneonsign.in/service/commercial-neon-signs-kanpur/">
-<meta property="og:image" content="https://buyneonsign.in/assets/logo.jpg">
+<meta property="og:image" content="https://buyneonsign.in/assets/og-commercial.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Commercial Neon Signs in Kanpur – Shop Boards | Shyam Neon">
 <meta name="twitter:description" content="Custom business neon signs, shop logo boards, cafe signage, and office reception neon in Kanpur.">
-<meta name="twitter:image" content="https://buyneonsign.in/assets/logo.jpg">
+<meta name="twitter:image" content="https://buyneonsign.in/assets/og-commercial.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
@@ -44,7 +46,11 @@
       "@id": "https://buyneonsign.in/#business",
       "name": "Shyam Neon Sign",
       "url": "https://buyneonsign.in/",
-      "image": "https://buyneonsign.in/assets/logo.jpg",
+      "image": [
+        "https://buyneonsign.in/assets/og-commercial.jpg",
+        "https://buyneonsign.in/assets/gallery/shakti-studio-shop-neon-board-kanpur.webp",
+        "https://buyneonsign.in/assets/gallery/coffee-cup-cafe-neon-sign-kanpur.webp"
+      ],
       "telephone": "+919305561967",
       "email": "handalokesh175@gmail.com",
       "priceRange": "₹₹",
@@ -53,8 +59,10 @@
         "streetAddress": "109/385, R.K. Nagar",
         "addressLocality": "Kanpur",
         "addressRegion": "Uttar Pradesh",
+        "postalCode": "208012",
         "addressCountry": "IN"
       },
+      "hasMap": "https://maps.app.goo.gl/gFaRuP2RJfjSUij39",
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": 26.4679713,
@@ -630,7 +638,7 @@ Email: <a href="mailto:handalokesh175@gmail.com">handalokesh175@gmail.com</a>
 <p><strong>Shyam Neon Sign</strong> · Commercial &amp; Shop Neon Sign Maker in Kanpur<br>109/385, R.K. Nagar, Kanpur, Uttar Pradesh</p>
 <p><a href="tel:+919305561967">+91 9305561967</a> · <a href="mailto:handalokesh175@gmail.com">handalokesh175@gmail.com</a></p>
 <p style="margin:12px 0"><a href="../../">Home</a> · <a href="../">Services</a> · <a href="../custom-neon-signs-kanpur/">Custom Neon</a> · <a href="../rgb-neon-signs-kanpur/">RGB Smart</a> · <a href="../diwali-neon-sign-kanpur/">Diwali Signs</a></p>
-<p>© 2026 Shyam Neon Sign · Last updated Nov 2026</p>
+<p>© 2026 Shyam Neon Sign · Last updated Dec 2026</p>
 </div>
 </footer>
 
@@ -640,7 +648,7 @@ Email: <a href="mailto:handalokesh175@gmail.com">handalokesh175@gmail.com</a>
 <button type="button" class="lb-close" id="lb-x" aria-label="Close preview">✕</button>
 </div>
 <div class="lb-img-wrap">
-<img id="lb-img" src="" alt="">
+<img id="lb-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" width="960" height="720" loading="lazy" alt="Commercial Neon Sign full-size preview">
 </div>
 <div class="lb-foot">
 <span id="lb-desc"></span>
@@ -700,53 +708,13 @@ $('b-presets').onclick=function(e){
   S.t=b.dataset.t;S.f=window.SNSFonts?window.SNSFonts.resolve(b.dataset.f).name:b.dataset.f;S.c=b.dataset.c;S.cn=b.dataset.cn;S.ind=b.dataset.ind;
   tx.value=S.t;if(fp)fp.set(S.f);
   [].forEach.call($('b-presets').children,function(el){el.setAttribute('aria-pressed',el===b)});
-  var lb=$('lb'),lbImg=$('lb-img'),lbTitle=$('lb-title'),lbDesc=$('lb-desc'),lbWa=$('lb-wa');
-if(lb){
-  document.querySelectorAll('.lb-open').forEach(function(el){
-    el.setAttribute('role','button');
-    el.setAttribute('tabindex','0');
-    var openLb=function(){
-      lbImg.src=el.dataset.src;
-      lbImg.alt=el.dataset.title;
-      lbTitle.textContent=el.dataset.title;
-      lbDesc.textContent=el.dataset.desc||'';
-      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a commercial quote for a neon board like: '+el.dataset.title+' (seen on Commercial Neon Signs Kanpur page).');
-      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
-    };
-    el.addEventListener('click',openLb);
-    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
-  });
-  $('lb-x').onclick=function(){lb.close()};
-  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
-}
-
-draw();
+  draw();
 };
 
 document.querySelectorAll('.b-load').forEach(function(btn){
   btn.onclick=function(){
     S.t=btn.dataset.t;S.f=window.SNSFonts?window.SNSFonts.resolve(btn.dataset.f).name:btn.dataset.f;S.c=btn.dataset.c;S.cn=btn.dataset.cn;S.ind=btn.dataset.ind;
-    tx.value=S.t;if(fp)fp.set(S.f);var lb=$('lb'),lbImg=$('lb-img'),lbTitle=$('lb-title'),lbDesc=$('lb-desc'),lbWa=$('lb-wa');
-if(lb){
-  document.querySelectorAll('.lb-open').forEach(function(el){
-    el.setAttribute('role','button');
-    el.setAttribute('tabindex','0');
-    var openLb=function(){
-      lbImg.src=el.dataset.src;
-      lbImg.alt=el.dataset.title;
-      lbTitle.textContent=el.dataset.title;
-      lbDesc.textContent=el.dataset.desc||'';
-      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a commercial quote for a neon board like: '+el.dataset.title+' (seen on Commercial Neon Signs Kanpur page).');
-      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
-    };
-    el.addEventListener('click',openLb);
-    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
-  });
-  $('lb-x').onclick=function(){lb.close()};
-  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
-}
-
-draw();
+    tx.value=S.t;if(fp)fp.set(S.f);  draw();
     $('b2b-builder').scrollIntoView({behavior:'smooth'});
   };
 });
