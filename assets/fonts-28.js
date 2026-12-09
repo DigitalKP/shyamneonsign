@@ -36,7 +36,7 @@
     { name: 'Rocket', family: 'Mr De Haviland', fallback: 'cursive', sizeScale: 1.28 },
     { name: 'Signature', family: 'WindSong', fallback: 'cursive', sizeScale: 1.06 },
     { name: 'Sorrento', family: 'Arizonia', fallback: 'cursive', sizeScale: 1.16 },
-    { name: 'WildScript', family: 'Over the Rainbow', fallback: 'cursive', sizeScale: 0.96 }
+    { name: 'WildScript', family: 'Meow Script', fallback: 'cursive', sizeScale: 1.16 }
   ];
 
   // Legacy preset aliases so all existing product/gallery cards map cleanly to thin neon styles
@@ -53,7 +53,7 @@
   var URLS = [
     'https://fonts.googleapis.com/css2?family=Sacramento&family=Allura&family=Parisienne&family=Poiret+One&family=Shadows+Into+Light&family=Indie+Flower&family=Alex+Brush&family=La+Belle+Aurore&family=Reenie+Beanie&family=Bad+Script&family=Great+Vibes&family=Marck+Script&display=swap',
     'https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Herr+Von+Muellerhoff&family=Mrs+Saint+Delafield&family=Kristi&family=Tangerine&family=Italianno&family=Caveat:wght@400&family=Qwigley&family=Zeyada&family=Waiting+for+the+Sunrise&family=Dawning+of+a+New+Day&family=Nothing+You+Could+Do&display=swap',
-    'https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Loved+by+the+King&family=Satisfy&family=Dancing+Script:wght@400&family=Cedarville+Cursive&family=Pinyon+Script&family=Monsieur+La+Doulaise&family=Mr+De+Haviland&family=WindSong:wght@400&family=Arizonia&family=Over+the+Rainbow&display=swap'
+    'https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Loved+by+the+King&family=Satisfy&family=Dancing+Script:wght@400&family=Cedarville+Cursive&family=Pinyon+Script&family=Monsieur+La+Doulaise&family=Mr+De+Haviland&family=WindSong:wght@400&family=Arizonia&family=Meow+Script&display=swap'
   ];
 
   if (!document.getElementById('sns-fonts-28-css')) {
@@ -78,8 +78,6 @@
       var l = document.createElement('link');
       l.rel = 'stylesheet';
       l.href = href;
-      l.media = 'print';
-      l.onload = function(){ this.media = 'all'; };
       document.head.appendChild(l);
     });
   }

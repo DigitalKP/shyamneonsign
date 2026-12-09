@@ -285,6 +285,27 @@ input[type=range]{padding:0;accent-color:var(--pk);cursor:pointer}
 .cd.click-card{cursor:pointer}
 .cd:hover{transform:translateY(-4px);border-color:var(--pk);box-shadow:0 8px 24px rgba(255,45,149,.22)}
 .mini{height:96px;display:flex;align-items:center;justify-content:center;background:#050408;border-radius:10px;margin-bottom:14px;font-size:1.55rem;text-align:center;padding:8px;overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+.cd-thumb{position:relative;aspect-ratio:4/3;background:#050408;border-radius:11px;margin-bottom:14px;overflow:hidden;border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center}
+.cd-thumb.lb-open{cursor:zoom-in}
+.cd-thumb img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .3s ease}
+.cd-thumb.cover img{object-fit:cover}
+.cd:hover .cd-thumb img{transform:scale(1.05)}
+.gal-badge{position:absolute;top:8px;left:8px;background:rgba(9,7,15,.82);border:1px solid rgba(255,45,149,.5);color:#ffb8df;font-size:.69rem;font-weight:600;padding:3px 9px;border-radius:999px;backdrop-filter:blur(6px)}
+.gal-badge.real{border-color:rgba(37,211,102,.65);color:#86efac}
+.about-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:24px;align-items:center;margin-bottom:22px}
+.craft-card{background:var(--bg);border:1px solid var(--ln);border-radius:16px;padding:12px;box-shadow:0 8px 26px rgba(0,0,0,.4)}
+.craft-card img{width:100%;height:auto;border-radius:11px;display:block}
+.craft-cap{font-size:.8rem;color:var(--mu);margin:9px 2px 2px;text-align:center}
+dialog#lb{background:var(--bg2);color:var(--tx);border:1px solid rgba(255,45,149,.5);border-radius:18px;padding:16px;max-width:min(760px,94vw);width:100%;box-shadow:0 20px 60px rgba(0,0,0,.85)}
+dialog#lb::backdrop{background:rgba(4,2,10,.82);backdrop-filter:blur(6px)}
+.lb-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.lb-head strong{font-size:1.05rem}
+.lb-close{background:rgba(255,255,255,.08);color:#fff;border:1px solid var(--ln);border-radius:999px;width:36px;height:36px;font-size:1.1rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.lb-close:hover{border-color:var(--pk);background:rgba(255,45,149,.25)}
+.lb-img-wrap{background:#050408;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;max-height:66vh}
+.lb-img-wrap img{max-width:100%;max-height:66vh;width:auto;height:auto;display:block}
+.lb-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px}
+.lb-foot span{font-size:.88rem;color:var(--mu)}
 .cd h3{margin:0 0 6px;font-size:1.12rem}
 .cd p{margin:0 0 14px;flex-grow:1;font-size:.92rem}
 .cd .btn{margin-top:auto;padding:9px 15px;font-size:.85rem;width:100%}
@@ -325,7 +346,7 @@ footer a:hover{color:var(--gold)}
 .nav-call{display:none}
 nav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--ln);gap:14px;align-items:flex-start}
 nav ul.open{display:flex}
-.fest-banner,.cz,.ct{grid-template-columns:1fr}
+.fest-banner,.cz,.ct,.about-grid{grid-template-columns:1fr}
 .fest-banner{padding:22px 16px;text-align:center}
 .cta{justify-content:center}
 .hero-desc{margin-left:auto;margin-right:auto}
@@ -504,9 +525,9 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="pill" style="background:rgba(255,45,149,.15);border:1px solid var(--pk);color:var(--pk)">Core Service</span>
 <span style="font-size:.78rem;color:var(--mu)">Design Online</span>
 </div>
-<div class="mini">
-<span style="font-family:Pacifico,cursive;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ff2d95,0 0 24px #ff2d95;">Your Name</span>
-</div>
+<a class="cd-thumb" href="service/custom-neon-signs-kanpur/" aria-label="Explore Custom Neon Signs in Kanpur">
+<img src="assets/gallery/anshul-weds-karishma-heart-neon-kanpur.webp" width="720" height="960" loading="lazy" decoding="async" alt="Custom Wedding Couple Heart LED Neon Sign Handcrafted in Kanpur">
+</a>
 <h3>Custom Neon Signs in Kanpur</h3>
 <p class="mu">Design your own personalized LED neon sign for bedrooms, weddings, Christmas &amp; New Year decor, gifts, and pooja rooms.</p>
 <a class="btn" href="service/custom-neon-signs-kanpur/">Explore Custom Neon Signs →</a>
@@ -517,9 +538,9 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="pill" style="background:rgba(45,155,255,.15);border:1px solid #2d9bff;color:#2d9bff">For Business</span>
 <span style="font-size:.78rem;color:var(--mu)">Indoor &amp; IP65</span>
 </div>
-<div class="mini">
-<span style="font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:1px;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #2d9bff,0 0 24px #2d9bff;">SHOP LOGO</span>
-</div>
+<a class="cd-thumb" href="service/commercial-neon-signs-kanpur/" aria-label="Explore Business &amp; Commercial Neon Signs in Kanpur">
+<img src="assets/gallery/sabji-wala-kanpur-shop-neon-sign.webp" width="960" height="720" loading="lazy" decoding="async" alt="Sabji Wala Kanpur Real Commercial Shop LED Neon Board">
+</a>
 <h3>Business &amp; Commercial Neon Signs</h3>
 <p class="mu">High-visibility shop logo neon boards, office reception signage, cafes, salons, and waterproof outdoor commercial boards in Kanpur.</p>
 <a class="btn" style="background:#2d9bff;box-shadow:0 0 18px rgba(45,155,255,.45)" href="service/commercial-neon-signs-kanpur/">Explore Commercial Signs →</a>
@@ -530,9 +551,9 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="pill" style="background:rgba(180,92,255,.15);border:1px solid #b45cff;color:#d29bff">Smart RGB</span>
 <span style="font-size:.78rem;color:var(--mu)">App &amp; Remote</span>
 </div>
-<div class="mini">
-<span class="rgb-glow" style="font-family:Orbitron,sans-serif;font-weight:700;color:#fff">RGB FLOW</span>
-</div>
+<a class="cd-thumb" href="service/rgb-neon-signs-kanpur/" aria-label="Explore RGB &amp; Smart Neon Signs in Kanpur">
+<img src="assets/gallery/rgb-gaming-controller-neon-kanpur.webp" width="960" height="640" loading="lazy" decoding="async" alt="RGB Multi-Colour Gaming Controller LED Neon Sign in Kanpur">
+</a>
 <h3>RGB &amp; Smart Neon Signs</h3>
 <p class="mu">Color-changing smart LED neon lights with rainbow flow modes, smartphone app &amp; remote control, and music sync for gaming walls &amp; lounges.</p>
 <a class="btn" style="background:#9333ea;box-shadow:0 0 18px rgba(147,51,234,.45)" href="service/rgb-neon-signs-kanpur/">Explore RGB Smart Neon →</a>
@@ -543,11 +564,11 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="pill" style="background:rgba(255,183,0,.15);border:1px solid var(--gold);color:var(--gold)">Festive &amp; Seasonal</span>
 <span style="font-size:.78rem;color:var(--mu)">Home &amp; Shop</span>
 </div>
-<div class="mini">
-<span style="font-family:Pacifico,cursive;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ff8a1f,0 0 24px #ff8a1f;">Merry &amp; Bright</span>
-</div>
+<a class="cd-thumb" href="service/diwali-neon-sign-kanpur/" aria-label="View Festive &amp; Diwali Neon Signs in Kanpur">
+<img src="assets/gallery/shubh-deepawali-diya-neon-kanpur.webp" width="960" height="320" loading="lazy" decoding="async" alt="Shubh Deepawali Diya Festive LED Neon Sign in Kanpur">
+</a>
 <h3>Christmas, New Year &amp; Festive Neon</h3>
-<p class="mu">Celebrate Christmas, New Year 2027, and Diwali with glowing festive greetings, party backdrops, and devotional mandir signs.</p>
+<p class="mu">Celebrate Diwali, Christmas, and New Year 2027 with glowing festive greetings, party backdrops, and devotional mandir signs.</p>
 <a class="btn o" href="service/diwali-neon-sign-kanpur/">View Festive &amp; Diwali Signs →</a>
 </div>
 
@@ -563,50 +584,50 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <h2 id="ph">LED neon signs for every space</h2>
 <p class="mu">Click any category card below to load that style straight into the live neon designer above.</p>
 <div class="gr" id="pg">
-<div class="cd click-card" data-t="Aarav" data-f="Pacifico" data-c="#ff2d95" data-cn="Hot pink">
-<div class="mini" style="font-family:Pacifico,cursive;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ff2d95,0 0 26px #ff2d95">Aarav</div>
+<div class="cd click-card" data-t="Siya" data-f="Pacifico" data-c="#ff2d95" data-cn="Hot pink">
+<div class="cd-thumb"><img src="assets/gallery/siya-pink-name-neon-sign-kanpur.webp" width="720" height="960" loading="lazy" decoding="async" alt="Siya Hot Pink Custom Name LED Neon Sign in Kanpur"></div>
 <h3>Name signs</h3>
 <p class="mu">Personalized neon name signs for bedrooms, kids rooms, weddings, and memorable gifts.</p>
 <button class="btn o" type="button">Customize This Style</button>
 </div>
-<div class="cd click-card" data-t="Rahul ❤️ Pooja" data-f="Sacramento" data-c="#fff1d0" data-cn="Warm white">
-<div class="mini" style="font-family:Sacramento,cursive;font-size:1.85rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #fff1d0,0 0 26px #fff1d0">Rahul ❤️ Pooja</div>
+<div class="cd click-card" data-t="Better Together" data-f="Sacramento" data-c="#fff1d0" data-cn="Warm white">
+<div class="cd-thumb"><img src="assets/gallery/better-together-wedding-neon-kanpur.webp" width="720" height="960" loading="lazy" decoding="async" alt="Better Together Warm White Wedding LED Neon Sign in Kanpur"></div>
 <h3>Couple &amp; Wedding</h3>
 <p class="mu">Couple names, initials, and glowing wedding stage or engagement backdrop signs.</p>
 <button class="btn o" type="button">Customize This Style</button>
 </div>
-<div class="cd click-card" data-t="Your Shop" data-f="Bebas Neue" data-c="#2d9bff" data-cn="Electric blue">
-<div class="mini" style="font-family:'Bebas Neue',sans-serif;font-size:1.85rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #2d9bff,0 0 26px #2d9bff">Your Shop</div>
+<div class="cd click-card" data-t="SHAKTI STUDIO" data-f="Bebas Neue" data-c="#2d9bff" data-cn="Electric blue">
+<div class="cd-thumb"><img src="assets/gallery/shakti-studio-shop-neon-board-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Shakti Studio Commercial Shop LED Neon Board in Kanpur"></div>
 <h3>Business signs</h3>
 <p class="mu">Storefront sign boards, cafe walls, salons, boutiques, and corporate office logos.</p>
 <button class="btn o" type="button">Customize This Style</button>
 </div>
 <div class="cd click-card" data-t="Merry Christmas" data-f="Pacifico" data-c="#ff2b3a" data-cn="Red">
-<div class="mini" style="font-family:Pacifico,cursive;font-size:1.35rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ff2b3a,0 0 26px #ff2b3a">Merry Christmas</div>
+<div class="cd-thumb cover"><img src="assets/gallery/merry-christmas-wood-wall-neon-kanpur.webp" width="960" height="960" loading="lazy" decoding="async" alt="Merry Christmas Red and Green LED Neon Sign in Kanpur"></div>
 <h3>Christmas &amp; New Year</h3>
 <p class="mu">Merry Christmas, Happy New Year 2027, snowflake and holiday party neon decor for homes &amp; cafes.</p>
 <button class="btn o" type="button">Customize This Style</button>
 </div>
 <div class="cd click-card" data-t="श्री श्याम" data-f="Pacifico" data-c="#ffe629" data-cn="Yellow">
-<div class="mini" style="font-family:Pacifico,cursive;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ffe629,0 0 26px #ffe629">श्री श्याम</div>
+<div class="cd-thumb"><img src="assets/gallery/shri-shyam-kripa-kunj-mandir-neon-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Shri Shyam Kripa Kunj Spiritual Mandir LED Neon Sign in Kanpur"></div>
 <h3>Spiritual &amp; Mandir signs</h3>
 <p class="mu">Shree Shyam, Radhe Radhe, Om, and warm glowing signs for home temples and pooja rooms.</p>
 <button class="btn o" type="button">Customize This Style</button>
 </div>
 <div class="cd click-card" data-t="Good Vibes Only" data-f="Sacramento" data-c="#fff1d0" data-cn="Warm white">
-<div class="mini" style="font-family:Sacramento,cursive;font-size:1.85rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #fff1d0,0 0 26px #fff1d0">Good Vibes Only</div>
+<div class="cd-thumb"><img src="assets/gallery/rgb-good-vibes-only-neon-kanpur.webp" width="960" height="320" loading="lazy" decoding="async" alt="Good Vibes Only RGB Gradient Quote LED Neon Sign in Kanpur"></div>
 <h3>Quote &amp; Wall signs</h3>
 <p class="mu">Inspiring aesthetic quotes and RGB neon wall setups for studios, lounges, and living rooms.</p>
 <button class="btn o" type="button">Customize This Style</button>
 </div>
-<div class="cd click-card" data-t="A &amp; S 2027" data-f="Orbitron" data-c="#7dff4a" data-cn="Lime green">
-<div class="mini" style="font-family:Orbitron,sans-serif;font-size:1.35rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #7dff4a,0 0 26px #7dff4a">A &amp; S 2027</div>
-<h3>Letters &amp; Numbers</h3>
-<p class="mu">Monogram initials, house numbers, milestone birthday digits, and anniversary years.</p>
+<div class="cd click-card" data-t="Happy Birthday" data-f="Pacifico" data-c="#fff1d0" data-cn="Warm white">
+<div class="cd-thumb"><img src="assets/gallery/happy-birthday-warm-white-neon-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Happy Birthday Warm White LED Neon Sign Backdrop in Kanpur"></div>
+<h3>Birthday &amp; Events</h3>
+<p class="mu">Happy Birthday, anniversary backdrops, party hashtags, and milestone celebration signs.</p>
 <button class="btn o" type="button">Customize This Style</button>
 </div>
-<div class="cd click-card" data-t="Coffee &amp; Chill" data-f="Pacifico" data-c="#7ff3ff" data-cn="Ice blue">
-<div class="mini" style="font-family:Pacifico,cursive;font-size:1.4rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #7ff3ff,0 0 26px #7ff3ff">Coffee &amp; Chill</div>
+<div class="cd click-card" data-t="Chai Ka Adda" data-f="Pacifico" data-c="#ff8a1f" data-cn="Orange">
+<div class="cd-thumb"><img src="assets/gallery/rgb-chai-ka-adda-cafe-neon-kanpur.webp" width="960" height="640" loading="lazy" decoding="async" alt="Chai Ka Adda Rainbow RGB Cafe LED Neon Sign in Kanpur"></div>
 <h3>Cafe &amp; Bar signs</h3>
 <p class="mu">Instagram-worthy glowing neon art for Kanpur cafes, bakeries, restaurants, and bars.</p>
 <button class="btn o" type="button">Customize This Style</button>
@@ -617,38 +638,80 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 
 <section id="gallery" aria-labelledby="gh">
 <div class="w">
-<h2 id="gh">Featured neon design ideas</h2>
-<p class="mu">Popular sign concepts requested by Kanpur homes, cafes, gyms, and offices. Tap any idea to customize it live.</p>
+<h2 id="gh">Real Neon Signs Crafted in Kanpur — Portfolio Showcase</h2>
+<p class="mu">Actual neon signs built at our R.K. Nagar, Kanpur workshop for local shops, weddings, cafes, mandirs, and gaming rooms. Tap any photo to zoom full size.</p>
 <div class="gr" id="gg">
-<div class="cd click-card" data-t="OPEN" data-f="Bebas Neue" data-c="#ff2b3a" data-cn="Red">
-<div class="mini" role="img" aria-label="Neon concept: OPEN Sign" style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ff2b3a,0 0 26px #ff2b3a">OPEN</div>
-<h3>OPEN Sign</h3>
-<button class="btn o" type="button">Customize This Idea</button>
+<div class="cd">
+<div class="cd-thumb lb-open" data-src="assets/gallery/sabji-wala-kanpur-shop-neon-sign.webp" data-title="Sabji Wala Kanpur — Local Shop Neon Board" data-desc="Handcrafted circular green &amp; red storefront neon sign made for a Kanpur business.">
+<span class="gal-badge real">✓ Real Kanpur Shop</span>
+<img src="assets/gallery/sabji-wala-kanpur-shop-neon-sign.webp" width="960" height="720" loading="lazy" decoding="async" alt="Sabji Wala Kanpur Real Shop LED Neon Sign Crafted in R.K. Nagar">
 </div>
-<div class="cd click-card" data-t="Happy New Year" data-f="Pacifico" data-c="#ffb700" data-cn="Orange">
-<div class="mini" role="img" aria-label="Neon concept: Happy New Year" style="font-family:Pacifico,cursive;font-size:1.35rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ffb700,0 0 26px #ffb700">Happy New Year</div>
+<h3>Sabji Wala Kanpur</h3>
+<p class="mu">Custom circular shop board crafted at our R.K. Nagar workshop.</p>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20custom%20Shop%20Logo%20Neon%20Board%20like%20Sabji%20Wala%20Kanpur." target="_blank" rel="noopener">💬 Order Similar</a>
+</div>
+<div class="cd">
+<div class="cd-thumb lb-open" data-src="assets/gallery/coffee-cup-cafe-neon-sign-kanpur.webp" data-title="Coffee Cup Warm Golden Cafe Neon Sign" data-desc="Warm golden glowing coffee cup &amp; beans wall art for cafes, bakeries, and restaurants.">
+<span class="gal-badge">Cafe &amp; Bakery</span>
+<img src="assets/gallery/coffee-cup-cafe-neon-sign-kanpur.webp" width="960" height="640" loading="lazy" decoding="async" alt="Coffee Cup Warm Golden Cafe LED Neon Sign in Kanpur">
+</div>
+<h3>Cafe Coffee Cup Neon</h3>
+<p class="mu">Warm amber glow crafted for Kanpur cafes, bakeries &amp; coffee counters.</p>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Coffee%20Cup%20Cafe%20Neon%20Sign%20in%20Kanpur." target="_blank" rel="noopener">💬 Order Similar</a>
+</div>
+<div class="cd">
+<div class="cd-thumb lb-open" data-src="assets/gallery/naruto-anime-neon-sign-kanpur.webp" data-title="Naruto Anime Wall Art LED Neon Sign" data-desc="Custom anime character LED neon wall art for gaming rooms, bedrooms &amp; creator studios.">
+<span class="gal-badge">Gaming &amp; Anime</span>
+<img src="assets/gallery/naruto-anime-neon-sign-kanpur.webp" width="960" height="960" loading="lazy" decoding="async" alt="Naruto Anime Custom LED Neon Sign in Kanpur">
+</div>
+<h3>Naruto Anime Wall Art</h3>
+<p class="mu">Precision-bent character silhouette neon for gaming &amp; bedroom walls.</p>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20custom%20Naruto%20%2F%20Anime%20LED%20Neon%20Sign%20in%20Kanpur." target="_blank" rel="noopener">💬 Order Similar</a>
+</div>
+<div class="cd">
+<div class="cd-thumb lb-open" data-src="assets/gallery/cheers-bar-lounge-neon-kanpur.webp" data-title="Cheers Bar &amp; Lounge LED Neon Sign" data-desc="Real handcrafted ice blue &amp; hot pink Cheers neon wall sign made in Kanpur.">
+<span class="gal-badge real">✓ Real Kanpur Work</span>
+<img src="assets/gallery/cheers-bar-lounge-neon-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Cheers Bar and Lounge Dual-Colour LED Neon Sign in Kanpur">
+</div>
+<h3>Cheers Lounge Neon</h3>
+<p class="mu">Dual-colour ice blue &amp; pink neon crafted for home bars &amp; lounges.</p>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Cheers%20Bar%20%2F%20Lounge%20Neon%20Sign%20in%20Kanpur." target="_blank" rel="noopener">💬 Order Similar</a>
+</div>
+<div class="cd">
+<div class="cd-thumb lb-open" data-src="assets/gallery/chandan-komal-infinity-couple-neon-kanpur.webp" data-title="Chandan ♥ Komal Infinity Couple Neon Sign" data-desc="Real handcrafted infinity loop couple name sign with glowing red heart made in Kanpur.">
+<span class="gal-badge real">✓ Real Kanpur Work</span>
+<img src="assets/gallery/chandan-komal-infinity-couple-neon-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Chandan Komal Infinity Couple LED Neon Sign in Kanpur">
+</div>
+<h3>Infinity Couple Name Sign</h3>
+<p class="mu">Custom infinity loop with couple names &amp; heart — top anniversary gift.</p>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20an%20Infinity%20Couple%20Name%20Neon%20Sign%20in%20Kanpur." target="_blank" rel="noopener">💬 Order Similar</a>
+</div>
+<div class="cd">
+<div class="cd-thumb cover lb-open" data-src="assets/gallery/rgb-happy-new-year-party-neon-kanpur.webp" data-title="Happy New Year Multi-Colour Party Neon Sign" data-desc="Vibrant multi-colour New Year wall neon sign with champagne &amp; star artwork.">
+<span class="gal-badge">Festive &amp; Party</span>
+<img src="assets/gallery/rgb-happy-new-year-party-neon-kanpur.webp" width="960" height="960" loading="lazy" decoding="async" alt="Happy New Year Multi-Colour Party LED Neon Sign in Kanpur">
+</div>
 <h3>New Year Party Neon</h3>
-<button class="btn o" type="button">Customize This Idea</button>
+<p class="mu">Multi-colour festive backdrop sign for New Year &amp; house parties.</p>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Happy%20New%20Year%20Party%20Neon%20Sign%20in%20Kanpur." target="_blank" rel="noopener">💬 Order Similar</a>
 </div>
-<div class="cd click-card" data-t="Coffee &amp; Co" data-f="Pacifico" data-c="#ff8a1f" data-cn="Orange">
-<div class="mini" role="img" aria-label="Neon concept: Cafe Vibes" style="font-family:Pacifico,cursive;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ff8a1f,0 0 26px #ff8a1f">Coffee &amp; Co</div>
-<h3>Cafe Vibes</h3>
-<button class="btn o" type="button">Customize This Idea</button>
+<div class="cd">
+<div class="cd-thumb lb-open" data-src="assets/gallery/om-namah-shivay-mandir-neon-kanpur.webp" data-title="ॐ नमः शिवाय Devotional Mandir Neon Sign" data-desc="Warm golden Om Namah Shivay with red tilak devotional neon for home temples &amp; pooja rooms.">
+<span class="gal-badge">🕉️ Devotional</span>
+<img src="assets/gallery/om-namah-shivay-mandir-neon-kanpur.webp" width="960" height="320" loading="lazy" decoding="async" alt="Om Namah Shivay Devotional Mandir LED Neon Sign in Kanpur">
 </div>
-<div class="cd click-card" data-t="Level Up" data-f="Orbitron" data-c="#b45cff" data-cn="Purple">
-<div class="mini" role="img" aria-label="Neon concept: Gaming Neon" style="font-family:Orbitron,sans-serif;font-size:1.4rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #b45cff,0 0 26px #b45cff">Level Up</div>
-<h3>Gaming Neon</h3>
-<button class="btn o" type="button">Customize This Idea</button>
+<h3>ॐ नमः शिवाय Mandir Neon</h3>
+<p class="mu">Warm serene glow for pooja rooms, home mandirs &amp; spiritual spaces.</p>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20an%20Om%20Namah%20Shivay%20Mandir%20Neon%20Sign%20in%20Kanpur." target="_blank" rel="noopener">💬 Order Similar</a>
 </div>
-<div class="cd click-card" data-t="HUSTLE" data-f="Bebas Neue" data-c="#2d9bff" data-cn="Electric blue">
-<div class="mini" role="img" aria-label="Neon concept: Fitness Gym" style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #2d9bff,0 0 26px #2d9bff">HUSTLE</div>
-<h3>Fitness Gym</h3>
-<button class="btn o" type="button">Customize This Idea</button>
+<div class="cd">
+<div class="cd-thumb lb-open" data-src="assets/gallery/pro-commerce-academy-neon-kanpur.webp" data-title="Pro Commerce Academy — Coaching Signboard" data-desc="Real handcrafted bright crimson red institute signboard built at Shyam Neon Sign, Kanpur.">
+<span class="gal-badge real">✓ Real Kanpur Work</span>
+<img src="assets/gallery/pro-commerce-academy-neon-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Pro Commerce Academy Red Commercial LED Neon Sign in Kanpur">
 </div>
-<div class="cd click-card" data-t="Radhe Radhe" data-f="Pacifico" data-c="#fff1d0" data-cn="Warm white">
-<div class="mini" role="img" aria-label="Neon concept: Bhakti Neon" style="font-family:Pacifico,cursive;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #fff1d0,0 0 26px #fff1d0">Radhe Radhe</div>
-<h3>Bhakti Neon</h3>
-<button class="btn o" type="button">Customize This Idea</button>
+<h3>Pro Commerce Academy</h3>
+<p class="mu">High-visibility red signage for Kanpur coaching hubs &amp; institutions.</p>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Coaching%20%2F%20Institute%20Neon%20Signboard%20in%20Kanpur." target="_blank" rel="noopener">💬 Order Similar</a>
 </div>
 </div>
 </div>
@@ -656,9 +719,20 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 
 <section id="about" class="alt" aria-labelledby="ah">
 <div class="w">
+<div class="about-grid">
+<div>
 <h2 id="ah">Why Kanpur chooses Shyam Neon Sign</h2>
-<p style="max-width:780px">Shyam Neon Sign is a local LED neon sign manufacturer based at <strong>109/385, R.K. Nagar, Kanpur</strong>, with 10+ years of signage experience and 1,000+ completed orders for homes, cafes, showrooms, salons, and offices across Kanpur.</p>
-<p class="mu" style="max-width:780px">Instead of paying online portal markups or risking courier transit damage, you speak directly with the makers in R.K. Nagar. Design your sign live on this page, send it on WhatsApp, and confirm exact dimensions, acrylic backing, and delivery timeline before fabrication begins.</p>
+<p>Shyam Neon Sign is a local LED neon sign manufacturer based at <strong>109/385, R.K. Nagar, Kanpur</strong>, with 10+ years of signage experience and 1,000+ completed orders for homes, cafes, showrooms, salons, and offices across Kanpur.</p>
+<p class="mu">Instead of paying online portal markups or risking courier transit damage, you speak directly with the makers in R.K. Nagar. Design your sign live on this page, send it on WhatsApp, and confirm exact dimensions, acrylic backing, and delivery timeline before fabrication begins.</p>
+</div>
+<figure class="craft-card" style="margin:0">
+<div class="cd-thumb lb-open" style="margin-bottom:0;aspect-ratio:16/9" data-src="assets/gallery/kanpur-neon-workshop-craftsmanship.webp" data-title="Handcrafted at Shyam Neon Sign Workshop — R.K. Nagar, Kanpur" data-desc="Real behind-the-scenes look at our CNC cut-to-shape acrylic and flexible silicone LED neon craftsmanship in Kanpur.">
+<span class="gal-badge real">✓ Inside R.K. Nagar Workshop</span>
+<img src="assets/gallery/kanpur-neon-workshop-craftsmanship.webp" width="960" height="540" loading="lazy" decoding="async" alt="Inside Shyam Neon Sign R.K. Nagar Kanpur Workshop Handcrafting Custom LED Neon Sign">
+</div>
+<figcaption class="craft-cap">Handcrafted in-house on 5mm laser-cut acrylic at 109/385, R.K. Nagar, Kanpur</figcaption>
+</figure>
+</div>
 
 <div class="spec-card">
 <table class="spec-table">
@@ -779,13 +853,27 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <p>© <span id="yr">2026</span> Shyam Neon Sign · Last updated Nov 2026</p>
 </footer>
 
+<dialog id="lb" aria-labelledby="lb-title">
+<div class="lb-head">
+<strong id="lb-title">Shyam Neon Sign Preview</strong>
+<button type="button" class="lb-close" id="lb-x" aria-label="Close preview">✕</button>
+</div>
+<div class="lb-img-wrap">
+<img id="lb-img" src="" alt="">
+</div>
+<div class="lb-foot">
+<span id="lb-desc"></span>
+<a class="btn wa" id="lb-wa" href="https://wa.me/919305561967" target="_blank" rel="noopener">💬 Order Similar on WhatsApp</a>
+</div>
+</dialog>
+
 <a class="fab" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20custom%20neon%20sign%20in%20Kanpur." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬 WhatsApp</a>
 <div class="mob-bar" aria-label="Quick Contact">
 <a class="btn o" href="tel:+919305561967">📞 Call Now</a>
 <a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20custom%20neon%20sign%20in%20Kanpur." target="_blank" rel="noopener">💬 WhatsApp Quote</a>
 </div>
 
-<script src="assets/fonts-28.js"></script>
+<script src="assets/fonts-28.js?v=35"></script>
 <script>
 (function(){
 var NUM='919305561967';
@@ -852,7 +940,27 @@ function load(o){
   if(window.SNSFonts){S.f=window.SNSFonts.resolve(S.f).name;if(fp)fp.set(S.f)}
   tx.value=S.t;
   $('sz').value=S.z;
-  draw();
+  var lb=$('lb'),lbImg=$('lb-img'),lbTitle=$('lb-title'),lbDesc=$('lb-desc'),lbWa=$('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote for a neon sign like: '+el.dataset.title+' (seen on buyneonsign.in homepage).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  $('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
+
+draw();
   var cElem=$('customizer');
   if(cElem){
     cElem.scrollIntoView({behavior:'smooth'});
@@ -896,6 +1004,26 @@ document.addEventListener('click',function(e){
     gtag('event','phone_call_click',{event_category:'lead',event_label:a.textContent.trim().slice(0,80),page_path:location.pathname});
   }
 });
+
+var lb=$('lb'),lbImg=$('lb-img'),lbTitle=$('lb-title'),lbDesc=$('lb-desc'),lbWa=$('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote for a neon sign like: '+el.dataset.title+' (seen on buyneonsign.in homepage).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  $('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
 
 draw();
 })();

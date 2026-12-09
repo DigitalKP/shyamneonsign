@@ -315,6 +315,22 @@ nav a:hover,nav a.active{color:#fff}
 .tag-low{background:rgba(37,211,102,.14);border:1px solid var(--g);color:#5fff9a;padding:3px 9px;border-radius:999px}
 .tag-off{background:rgba(255,183,0,.15);border:1px solid var(--gold);color:var(--gold);padding:3px 9px;border-radius:999px}
 .mini{height:115px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#050408;border-radius:12px;margin-bottom:16px;text-align:center;padding:12px;border:1px solid rgba(255,255,255,.07)}
+.cd-thumb{position:relative;aspect-ratio:4/3;background:#050408;border-radius:12px;margin-bottom:14px;overflow:hidden;border:1px solid rgba(255,183,0,.28);cursor:zoom-in;display:flex;align-items:center;justify-content:center}
+.cd-thumb img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .3s ease}
+.cd-thumb.cover img{object-fit:cover}
+.cd:hover .cd-thumb img{transform:scale(1.05)}
+.gal-badge{position:absolute;top:8px;left:8px;background:rgba(9,7,15,.82);border:1px solid rgba(255,183,0,.55);color:#ffe66d;font-size:.7rem;font-weight:600;padding:3px 9px;border-radius:999px;backdrop-filter:blur(6px)}
+.gal-badge.real{border-color:rgba(37,211,102,.65);color:#86efac}
+dialog#lb{background:var(--bg2);color:var(--tx);border:1px solid rgba(255,183,0,.55);border-radius:18px;padding:16px;max-width:min(760px,94vw);width:100%;box-shadow:0 20px 60px rgba(0,0,0,.85)}
+dialog#lb::backdrop{background:rgba(4,2,10,.82);backdrop-filter:blur(6px)}
+.lb-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.lb-head strong{font-size:1.05rem}
+.lb-close{background:rgba(255,255,255,.08);color:#fff;border:1px solid var(--ln);border-radius:999px;width:36px;height:36px;font-size:1.1rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.lb-close:hover{border-color:var(--gold);background:rgba(255,183,0,.25)}
+.lb-img-wrap{background:#050408;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;max-height:66vh}
+.lb-img-wrap img{max-width:100%;max-height:66vh;width:auto;height:auto;display:block}
+.lb-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px}
+.lb-foot span{font-size:.88rem;color:var(--mu)}
 .cd h3{margin:0 0 8px;font-size:1.18rem;color:#fff}
 .cd p{margin:0 0 16px;flex-grow:1;color:var(--mu);font-size:.91rem}
 .card-actions{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:auto}
@@ -634,31 +650,14 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="tag-low">Lowest Cost</span>
 <span class="tag-off">🔥 Upto 50% OFF</span>
 </div>
-<div class="mini">
-<div style="font-size:1.5rem;margin-bottom:2px">🎇</div>
-<span style="font-family:'Pacifico',cursive;font-size:1.5rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ff2d95,0 0 24px #ff2d95;">Happy Diwali</span>
+<div class="cd-thumb lb-open" data-src="../../assets/gallery/shubh-deepawali-diya-neon-kanpur.webp" data-title="शुभ दीपावली with Glowing Diyas LED Neon Sign" data-desc="Bestseller multi-colour Shubh Deepawali neon sign with two glowing pink &amp; golden diyas on clear acrylic.">
+<span class="gal-badge">🪔 Bestseller</span>
+<img src="../../assets/gallery/shubh-deepawali-diya-neon-kanpur.webp" width="960" height="320" loading="lazy" decoding="async" alt="Shubh Deepawali Hindi LED Neon Sign with Two Glowing Diyas in Kanpur">
 </div>
-<h3>Happy Diwali with Anar &amp; Diya (UV + Neon)</h3>
-<p>Our bestseller! Combines vibrant UV-printed Anar fireworks or Diya artwork with ultra-bright LED neon script for walls, balconies, and selfie backdrops.</p>
+<h3>Shubh Deepawali with Glowing Diyas</h3>
+<p>Our #1 Diwali bestseller! Vibrant golden-amber Hindi calligraphy flanked by two glowing neon diyas for home entrances, balconies, and living rooms.</p>
 <div class="card-actions">
-<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20the%20Happy%20Diwali%20with%20Anar%20%2F%20Diya%20UV%2BNeon%20Sign%20(Lowest%20Cost%20%2B%20Upto%2050%25%20OFF)." target="_blank" rel="noopener">Get 50% OFF Quote</a>
-<button type="button" class="btn o preview-trigger" data-text="Happy Diwali" data-motif="🎇" data-col="#ff2d95" data-cn="Hot Pink" data-font="Pacifico" style="padding:10px 14px;font-size:.82rem">Try Live</button>
-</div>
-</div>
-
-<div class="cd">
-<div class="card-top-tags">
-<span class="tag-low">Lowest Cost</span>
-<span class="tag-off">🔥 Upto 50% OFF</span>
-</div>
-<div class="mini">
-<div style="font-size:1.5rem;margin-bottom:2px">🪔</div>
-<span style="font-family:'Pacifico',cursive;font-size:1.55rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ff8a1f,0 0 24px #ff8a1f;">शुभ दीपावली</span>
-</div>
-<h3>Festive Greeting Signs (Shubh Deepawali)</h3>
-<p>Shubh Deepawali or Happy Diwali in Hindi calligraphy, script or block font in warm golden amber, orange or pink glow for entrances and living rooms.</p>
-<div class="card-actions">
-<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Shubh%20Deepawali%20Festive%20Greeting%20Neon%20Sign%20(Lowest%20Cost%20%2B%20Upto%2050%25%20OFF)." target="_blank" rel="noopener">Get 50% OFF Quote</a>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20the%20Shubh%20Deepawali%20with%20Glowing%20Diyas%20Neon%20Sign%20(Lowest%20Cost%20%2B%20Upto%2050%25%20OFF)." target="_blank" rel="noopener">Get 50% OFF Quote</a>
 <button type="button" class="btn o preview-trigger" data-text="शुभ दीपावली" data-motif="🪔" data-col="#ffb700" data-cn="Golden Amber" data-font="Pacifico" style="padding:10px 14px;font-size:.82rem">Try Live</button>
 </div>
 </div>
@@ -668,15 +667,15 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="tag-low">Lowest Cost</span>
 <span class="tag-off">🔥 Upto 50% OFF</span>
 </div>
-<div class="mini">
-<div style="font-size:1.4rem;margin-bottom:2px">🕉️</div>
-<span style="font-family:'Pacifico',cursive;font-size:1.5rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #ffe629,0 0 24px #ffe629;">शुभ लाभ 卐</span>
+<div class="cd-thumb lb-open" data-src="../../assets/gallery/om-namah-shivay-mandir-neon-kanpur.webp" data-title="ॐ नमः शिवाय Devotional Mandir LED Neon Sign" data-desc="Warm golden Om Namah Shivay with red tilak devotional neon sign crafted for home mandirs &amp; pooja rooms.">
+<span class="gal-badge">🕉️ Pooja &amp; Mandir</span>
+<img src="../../assets/gallery/om-namah-shivay-mandir-neon-kanpur.webp" width="960" height="320" loading="lazy" decoding="async" alt="Om Namah Shivay Warm Golden Mandir LED Neon Sign in Kanpur">
 </div>
-<h3>Laxmi Ganesh &amp; Pooja Mandir Neon</h3>
-<p>Sacred Laxmi Ganesh, Om, Shree, Swastik and Shubh Labh signs crafted for Dhanteras Laxmi Pujan, pooja rooms and home mandirs.</p>
+<h3>Om Namah Shivay &amp; Pooja Mandir Neon</h3>
+<p>Sacred Om Namah Shivay, Laxmi Ganesh, Shree, Swastik, and Shubh Labh signs crafted for Dhanteras Laxmi Pujan and home temples.</p>
 <div class="card-actions">
-<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Laxmi%20Ganesh%20%2F%20Shubh%20Labh%20Pooja%20Mandir%20Neon%20Sign%20(Lowest%20Cost%20%2B%20Upto%2050%25%20OFF)." target="_blank" rel="noopener">Get 50% OFF Quote</a>
-<button type="button" class="btn o preview-trigger" data-text="शुभ लाभ 卐" data-motif="🕉️" data-col="#ffe629" data-cn="Divine Yellow" data-font="Pacifico" style="padding:10px 14px;font-size:.82rem">Try Live</button>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20the%20Om%20Namah%20Shivay%20%2F%20Pooja%20Mandir%20Neon%20Sign%20(Lowest%20Cost%20%2B%20Upto%2050%25%20OFF)." target="_blank" rel="noopener">Get 50% OFF Quote</a>
+<button type="button" class="btn o preview-trigger" data-text="ॐ नमः शिवाय" data-motif="🕉️" data-col="#ffe629" data-cn="Divine Yellow" data-font="Pacifico" style="padding:10px 14px;font-size:.82rem">Try Live</button>
 </div>
 </div>
 
@@ -685,12 +684,29 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="tag-low">Lowest Cost</span>
 <span class="tag-off">🔥 Upto 50% OFF</span>
 </div>
-<div class="mini">
-<div style="font-size:1.4rem;margin-bottom:2px">🏠</div>
-<span style="font-family:'Sacramento',cursive;font-size:1.85rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #fff1d0,0 0 24px #fff1d0;">The Sharmas</span>
+<div class="cd-thumb lb-open" data-src="../../assets/gallery/shri-shyam-kripa-kunj-mandir-neon-kanpur.webp" data-title="श्री श्याम कृपा कुंज Real Kanpur Workshop Neon Sign" data-desc="Actual handcrafted Shree Shyam devotional &amp; home entrance neon sign with red bow-and-arrow artwork made in Kanpur.">
+<span class="gal-badge real">✓ Real Kanpur Work</span>
+<img src="../../assets/gallery/shri-shyam-kripa-kunj-mandir-neon-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Shri Shyam Kripa Kunj Real Handcrafted Mandir LED Neon Sign in Kanpur">
+</div>
+<h3>Shree Shyam &amp; Sacred House Boards</h3>
+<p>Real Kanpur workshop craftsmanship — warm white Hindi blessings paired with glowing red sacred motifs for entrances &amp; mandirs.</p>
+<div class="card-actions">
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Shree%20Shyam%20%2F%20Sacred%20House%20Entrance%20Neon%20Sign%20(Lowest%20Cost%20%2B%20Upto%2050%25%20OFF)." target="_blank" rel="noopener">Get 50% OFF Quote</a>
+<button type="button" class="btn o preview-trigger" data-text="श्री श्याम कृपा" data-motif="🪷" data-col="#ff8a1f" data-cn="Festive Orange" data-font="Pacifico" style="padding:10px 14px;font-size:.82rem">Try Live</button>
+</div>
+</div>
+
+<div class="cd">
+<div class="card-top-tags">
+<span class="tag-low">Lowest Cost</span>
+<span class="tag-off">🔥 Upto 50% OFF</span>
+</div>
+<div class="cd-thumb lb-open" data-src="../../assets/gallery/mayankpriya-hindi-name-neon-kanpur.webp" data-title="मयंकप्रिय Hindi Family Nameplate Neon Sign" data-desc="Real handcrafted Devanagari Hindi family nameplate neon sign made at our R.K. Nagar, Kanpur workshop.">
+<span class="gal-badge real">✓ Real Kanpur Work</span>
+<img src="../../assets/gallery/mayankpriya-hindi-name-neon-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Mayankpriya Hindi Family Name Entrance LED Neon Sign in Kanpur">
 </div>
 <h3>Family Name &amp; Home Entrance Signs</h3>
-<p>Welcome guests this Diwali with your family surname and a festive blessing glowing warmly at your main gate, foyer or drawing room wall.</p>
+<p>Welcome guests this Diwali with your family surname in Hindi or English glowing warmly at your main gate, foyer or drawing room wall.</p>
 <div class="card-actions">
 <a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Family%20Name%20Diwali%20Neon%20Sign%20(Lowest%20Cost%20%2B%20Upto%2050%25%20OFF)." target="_blank" rel="noopener">Get 50% OFF Quote</a>
 <button type="button" class="btn o preview-trigger" data-text="The Sharmas" data-motif="🏠" data-col="#fff1d0" data-cn="Warm White" data-font="Sacramento" style="padding:10px 14px;font-size:.82rem">Try Live</button>
@@ -702,9 +718,9 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="tag-low">Lowest Cost</span>
 <span class="tag-off">🔥 Upto 50% OFF</span>
 </div>
-<div class="mini">
-<div style="font-size:1.4rem;margin-bottom:2px">🛍️</div>
-<span style="font-family:'Bebas Neue',sans-serif;font-size:1.75rem;letter-spacing:1px;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #2d9bff,0 0 24px #2d9bff;">DIWALI MEGA SALE</span>
+<div class="cd-thumb lb-open" data-src="../../assets/gallery/sabji-wala-kanpur-shop-neon-sign.webp" data-title="Real Kanpur Shop Neon Board (Sabji Wala Kanpur)" data-desc="Handcrafted waterproof-ready commercial shop neon board made at Shyam Neon Sign, R.K. Nagar, Kanpur.">
+<span class="gal-badge real">✓ Real Kanpur Shop</span>
+<img src="../../assets/gallery/sabji-wala-kanpur-shop-neon-sign.webp" width="960" height="720" loading="lazy" decoding="async" alt="Real Kanpur Shop Commercial Diwali LED Neon Board by Shyam Neon Sign">
 </div>
 <h3>Shop &amp; Showroom Diwali Boards</h3>
 <p>High-visibility festive greeting, Dhanteras offer and shop name neon boards (indoor &amp; waterproof outdoor options) so shoppers spot your store after dark.</p>
@@ -719,18 +735,49 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="tag-low">Lowest Cost</span>
 <span class="tag-off">🔥 Upto 50% OFF</span>
 </div>
-<div class="mini">
-<div style="font-size:1.4rem;margin-bottom:2px">🎁</div>
-<span style="font-family:'Pacifico',cursive;font-size:1.45rem;color:#fff;text-shadow:0 0 4px #fff,0 0 12px #7dff4a,0 0 24px #7dff4a;">Love &amp; Light</span>
+<div class="cd-thumb lb-open" data-src="../../assets/gallery/shri-shivay-namastubhyam-pooja-neon-kanpur.webp" data-title="हरि ॐ / ॐ नमः शिवाय / श्री शिवाय नमस्तुभ्यं Mantra Neon" data-desc="Real handcrafted multi-line devotional mantra LED neon sign built at Shyam Neon Sign, Kanpur.">
+<span class="gal-badge real">✓ Real Kanpur Work</span>
+<img src="../../assets/gallery/shri-shivay-namastubhyam-pooja-neon-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Shri Shivay Namastubhyam Hari Om Hindi Mantra LED Neon Sign in Kanpur">
 </div>
-<h3>Diwali Gift &amp; Corporate Hamper Neon</h3>
-<p>Personalized names, couple initials and festive desk/wall neon signs—a memorable Diwali gift for family, newlyweds, friends or office staff.</p>
+<h3>Sacred Mantra &amp; Diwali Gift Neon</h3>
+<p>Devotional mantras like <em>Shri Shivay Namastubhyam</em>, <em>Hari Om</em>, or personalized couple &amp; family gifts handcrafted for festive gifting.</p>
 <div class="card-actions">
-<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20Diwali%20Gift%20Neon%20Signs%20(Lowest%20Cost%20%2B%20Upto%2050%25%20OFF)." target="_blank" rel="noopener">Get 50% OFF Quote</a>
-<button type="button" class="btn o preview-trigger" data-text="Love & Light" data-motif="🎁" data-col="#7dff4a" data-cn="Lime Green" data-font="Pacifico" style="padding:10px 14px;font-size:.82rem">Try Live</button>
+<a class="btn wa" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Sacred%20Mantra%20%2F%20Diwali%20Gift%20Neon%20Sign%20(Lowest%20Cost%20%2B%20Upto%2050%25%20OFF)." target="_blank" rel="noopener">Get 50% OFF Quote</a>
+<button type="button" class="btn o preview-trigger" data-text="श्री शिवाय नमस्तुभ्यं" data-motif="🎁" data-col="#ffe629" data-cn="Divine Yellow" data-font="Pacifico" style="padding:10px 14px;font-size:.82rem">Try Live</button>
 </div>
 </div>
 
+</div>
+
+<div style="margin-top:36px">
+<h3 style="font-size:1.35rem;margin-bottom:6px">More Real Devotional &amp; Year-Round Festive Signs Crafted in Kanpur</h3>
+<p class="mu" style="margin:0 0 18px;font-size:.94rem">Tap any photo to zoom full size.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">
+<div class="cd" style="padding:14px">
+<div class="cd-thumb lb-open" data-src="../../assets/gallery/shri-vankhandeshwaray-namah-neon-kanpur.webp" data-title="श्री वनखण्डेश्वराय नमः Spiritual Neon Sign" data-desc="Real handcrafted warm orange Hindi temple neon sign crafted in R.K. Nagar, Kanpur.">
+<span class="gal-badge real">✓ Real Kanpur Work</span>
+<img src="../../assets/gallery/shri-vankhandeshwaray-namah-neon-kanpur.webp" width="960" height="720" loading="lazy" decoding="async" alt="Shri Vankhandeshwaray Namah Orange Spiritual LED Neon Sign in Kanpur">
+</div>
+<h3 style="font-size:1rem">श्री वनखण्डेश्वराय नमः</h3>
+<p style="font-size:.84rem;margin-bottom:0">Warm saffron-orange temple neon sign handcrafted at our Kanpur workshop.</p>
+</div>
+<div class="cd" style="padding:14px">
+<div class="cd-thumb cover lb-open" data-src="../../assets/gallery/rgb-happy-new-year-party-neon-kanpur.webp" data-title="Happy New Year Multi-Colour Festive Neon Sign" data-desc="Vibrant multi-colour New Year celebration wall neon sign for homes, cafes &amp; party backdrops.">
+<span class="gal-badge">🎆 New Year Special</span>
+<img src="../../assets/gallery/rgb-happy-new-year-party-neon-kanpur.webp" width="960" height="960" loading="lazy" decoding="async" alt="Happy New Year Multi-Colour Festive LED Neon Sign in Kanpur">
+</div>
+<h3 style="font-size:1rem">Happy New Year Party Neon</h3>
+<p style="font-size:.84rem;margin-bottom:0">Festive celebration neon for New Year house parties, cafes &amp; lounges.</p>
+</div>
+<div class="cd" style="padding:14px">
+<div class="cd-thumb lb-open" data-src="../../assets/gallery/merry-christmas-multicolor-neon-kanpur.webp" data-title="Merry Christmas Multi-Colour Holiday Neon Sign" data-desc="4-colour Merry Christmas neon sign with Santa hat &amp; glowing tree on clear acrylic.">
+<span class="gal-badge">🎄 Christmas Special</span>
+<img src="../../assets/gallery/merry-christmas-multicolor-neon-kanpur.webp" width="960" height="640" loading="lazy" decoding="async" alt="Merry Christmas Multi-Colour LED Neon Sign in Kanpur">
+</div>
+<h3 style="font-size:1rem">Merry Christmas Holiday Neon</h3>
+<p style="font-size:.84rem;margin-bottom:0">Red, green &amp; golden festive glow for winter decor, bakeries &amp; gifting.</p>
+</div>
+</div>
 </div>
 </div>
 </section>
@@ -970,6 +1017,20 @@ Offer: <strong style="color:#5fff9a">Available at Lowest Cost · Upto 50% OFF</s
 </div>
 </footer>
 
+<dialog id="lb" aria-labelledby="lb-title">
+<div class="lb-head">
+<strong id="lb-title">Diwali Neon Sign Preview</strong>
+<button type="button" class="lb-close" id="lb-x" aria-label="Close preview">✕</button>
+</div>
+<div class="lb-img-wrap">
+<img id="lb-img" src="" alt="">
+</div>
+<div class="lb-foot">
+<span id="lb-desc"></span>
+<a class="btn wa" id="lb-wa" href="https://wa.me/919305561967" target="_blank" rel="noopener">💬 Get 50% OFF Quote on WhatsApp</a>
+</div>
+</dialog>
+
 <a class="fab" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20a%20Diwali%20neon%20sign%20quote%20in%20Kanpur." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬 WhatsApp</a>
 <div class="mob-bar" aria-label="Quick Contact">
 <a class="btn o" href="tel:+919305561967">📞 Call Now</a>
@@ -1036,14 +1097,54 @@ if(presetBtns){
     [].forEach.call(presetBtns.children,function(el){el.setAttribute('aria-pressed',el===b)});
     var cDots=document.getElementById('d-colors');
     if(cDots){[].forEach.call(cDots.children,function(d){d.setAttribute('aria-pressed',d.dataset.col===state.col)})}
-    renderDiwaliPreview();
+    var lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbTitle=document.getElementById('lb-title'),lbDesc=document.getElementById('lb-desc'),lbWa=document.getElementById('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote (Lowest Cost + Upto 50% OFF) for: '+el.dataset.title+' (seen on Diwali Neon Sign Kanpur page).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  document.getElementById('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
+
+renderDiwaliPreview();
   };
 }
 
 if(inpEl){
   inpEl.oninput=function(){
     state.text=inpEl.value||'शुभ दीपावली';
-    renderDiwaliPreview();
+    var lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbTitle=document.getElementById('lb-title'),lbDesc=document.getElementById('lb-desc'),lbWa=document.getElementById('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote (Lowest Cost + Upto 50% OFF) for: '+el.dataset.title+' (seen on Diwali Neon Sign Kanpur page).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  document.getElementById('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
+
+renderDiwaliPreview();
   };
 }
 
@@ -1055,7 +1156,27 @@ if(colorRow){
     state.col=b.dataset.col;
     state.cn=b.dataset.cn;
     [].forEach.call(colorRow.children,function(el){el.setAttribute('aria-pressed',el===b)});
-    renderDiwaliPreview();
+    var lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbTitle=document.getElementById('lb-title'),lbDesc=document.getElementById('lb-desc'),lbWa=document.getElementById('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote (Lowest Cost + Upto 50% OFF) for: '+el.dataset.title+' (seen on Diwali Neon Sign Kanpur page).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  document.getElementById('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
+
+renderDiwaliPreview();
   };
 }
 
@@ -1066,7 +1187,27 @@ if(sizeRow){
     if(!b)return;
     state.sz=b.dataset.sz;
     [].forEach.call(sizeRow.children,function(el){el.setAttribute('aria-pressed',el===b)});
-    renderDiwaliPreview();
+    var lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbTitle=document.getElementById('lb-title'),lbDesc=document.getElementById('lb-desc'),lbWa=document.getElementById('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote (Lowest Cost + Upto 50% OFF) for: '+el.dataset.title+' (seen on Diwali Neon Sign Kanpur page).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  document.getElementById('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
+
+renderDiwaliPreview();
   };
 }
 
@@ -1077,7 +1218,27 @@ if(buildRow){
     if(!b)return;
     state.build=b.dataset.b;
     [].forEach.call(buildRow.children,function(el){el.setAttribute('aria-pressed',el===b)});
-    renderDiwaliPreview();
+    var lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbTitle=document.getElementById('lb-title'),lbDesc=document.getElementById('lb-desc'),lbWa=document.getElementById('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote (Lowest Cost + Upto 50% OFF) for: '+el.dataset.title+' (seen on Diwali Neon Sign Kanpur page).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  document.getElementById('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
+
+renderDiwaliPreview();
   };
 }
 
@@ -1088,7 +1249,27 @@ if(bgRow){
     if(!b)return;
     state.bg=b.dataset.bg;
     [].forEach.call(bgRow.children,function(el){el.setAttribute('aria-pressed',el===b)});
-    renderDiwaliPreview();
+    var lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbTitle=document.getElementById('lb-title'),lbDesc=document.getElementById('lb-desc'),lbWa=document.getElementById('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote (Lowest Cost + Upto 50% OFF) for: '+el.dataset.title+' (seen on Diwali Neon Sign Kanpur page).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  document.getElementById('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
+
+renderDiwaliPreview();
   };
 }
 
@@ -1101,7 +1282,27 @@ var triggers=document.querySelectorAll('.preview-trigger');
     state.cn=btn.dataset.cn;
     state.font=btn.dataset.font;
     if(inpEl)inpEl.value=state.text;
-    renderDiwaliPreview();
+    var lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbTitle=document.getElementById('lb-title'),lbDesc=document.getElementById('lb-desc'),lbWa=document.getElementById('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote (Lowest Cost + Upto 50% OFF) for: '+el.dataset.title+' (seen on Diwali Neon Sign Kanpur page).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  document.getElementById('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
+
+renderDiwaliPreview();
     var heroEl=document.getElementById('diwali-customizer');
     if(heroEl)heroEl.scrollIntoView({behavior:'smooth'});
   };
@@ -1135,6 +1336,26 @@ document.addEventListener('click',function(e){
     gtag('event','phone_call_click',{event_category:'lead',event_label:a.textContent.trim().slice(0,80),page_path:location.pathname});
   }
 });
+
+var lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbTitle=document.getElementById('lb-title'),lbDesc=document.getElementById('lb-desc'),lbWa=document.getElementById('lb-wa');
+if(lb){
+  document.querySelectorAll('.lb-open').forEach(function(el){
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    var openLb=function(){
+      lbImg.src=el.dataset.src;
+      lbImg.alt=el.dataset.title;
+      lbTitle.textContent=el.dataset.title;
+      lbDesc.textContent=el.dataset.desc||'';
+      lbWa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent('Hello Shyam Neon Sign, I want a quote (Lowest Cost + Upto 50% OFF) for: '+el.dataset.title+' (seen on Diwali Neon Sign Kanpur page).');
+      if(typeof lb.showModal==='function'){lb.showModal()}else{lb.setAttribute('open','')}
+    };
+    el.addEventListener('click',openLb);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openLb()}});
+  });
+  document.getElementById('lb-x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(ev){if(ev.target===lb){lb.close()}});
+}
 
 renderDiwaliPreview();
 })();
