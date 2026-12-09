@@ -214,10 +214,10 @@ header{position:sticky;top:0;z-index:25;background:rgba(9,7,15,.95);backdrop-fil
 .logo{display:flex;align-items:center;gap:10px;font-family:Pacifico,cursive;font-size:1.25rem;color:var(--gold);text-shadow:0 0 12px rgba(255,183,0,.55);text-decoration:none;flex-shrink:0}
 .logo img{height:40px;width:40px;object-fit:cover;border-radius:10px;border:1.5px solid var(--gold);box-shadow:0 0 12px rgba(255,183,0,.45);transition:transform .25s}
 .logo:hover img{transform:scale(1.06)}
-nav{display:flex;align-items:center;gap:14px}
-nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;align-items:center}
-nav a{text-decoration:none;color:var(--mu);font-size:.9rem;transition:color .2s}
-nav a:hover{color:#fff}
+nav{display:flex;align-items:center;gap:12px}
+nav ul{display:flex;gap:15px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{text-decoration:none;color:var(--mu);font-size:.87rem;transition:color .2s;white-space:nowrap}
+nav a:hover,nav a.active{color:#fff;font-weight:600}
 .nav-call{display:inline-flex;align-items:center;gap:6px;background:rgba(255,45,149,.16);border:1px solid var(--pk);color:#fff;padding:6px 13px;border-radius:999px;font-size:.82rem;font-weight:600;text-decoration:none;white-space:nowrap}
 .nav-call:hover{background:var(--pk)}
 #mb{display:none;background:none;border:1px solid var(--ln);color:#fff;border-radius:8px;padding:7px 11px;font-size:.92rem;cursor:pointer}
@@ -349,7 +349,7 @@ footer a:hover{color:var(--gold)}
 @keyframes fl{0%,92%,100%{opacity:1}94%{opacity:.6}96%{opacity:1}98%{opacity:.7}}
 @keyframes rgbCycle{0%{text-shadow:0 0 4px #fff,0 0 12px #ff2d95,0 0 26px #ff2d95}33%{text-shadow:0 0 4px #fff,0 0 12px #2d9bff,0 0 26px #2d9bff}66%{text-shadow:0 0 4px #fff,0 0 12px #7dff4a,0 0 26px #7dff4a}100%{text-shadow:0 0 4px #fff,0 0 12px #ff2d95,0 0 26px #ff2d95}}
 .rgb-glow{animation:rgbCycle 4s linear infinite}
-@media(max-width:860px){
+@media(max-width:960px){
 #mb{display:block}
 .nav-call{display:none}
 nav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--ln);gap:14px;align-items:flex-start}
@@ -380,20 +380,21 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <div class="promo-bar">🎄 <strong>KANPUR FESTIVE GLOW SALE 2026:</strong> First 100 Customers Get <strong>Up to 50% OFF</strong> + Free Mockup &amp; Mount Kit! <a href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20to%20claim%20the%20First%20100%20Customers%20Up%20to%2050%25%20OFF%20Festive%20Offer%20in%20Kanpur!" target="_blank" rel="noopener">Claim on WhatsApp →</a></div>
 <header>
 <div class="nav">
-<a class="logo" href="#top" aria-label="Shyam Neon Sign home">
+<a class="logo" href="./" aria-label="Shyam Neon Sign home">
 <img src="assets/logo-88.webp" width="40" height="40" alt="Shyam Neon Sign">
 <span>Shyam Neon Sign</span>
 </a>
 <nav aria-label="Main">
 <button id="mb" aria-expanded="false" aria-controls="mn">Menu</button>
 <ul id="mn">
+<li><a href="./" class="active">Home</a></li>
 <li><a href="service/">Services</a></li>
-<li><a href="#customizer">Live Designer</a></li>
-<li><a href="#products">Products</a></li>
-<li><a href="#gallery">Ideas</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#faq">FAQ</a></li>
-<li><a href="#contact">Contact</a></li>
+<li><a href="service/custom-neon-signs-kanpur/">Custom Neon</a></li>
+<li><a href="service/commercial-neon-signs-kanpur/">Commercial</a></li>
+<li><a href="service/rgb-neon-signs-kanpur/">RGB Smart</a></li>
+<li><a href="service/diwali-neon-sign-kanpur/">Diwali</a></li>
+<li><a href="about/">About</a></li>
+<li><a href="contact/">Contact</a></li>
 </ul>
 <a class="nav-call" href="tel:+919305561967">📞 9305561967</a>
 </nav>
@@ -851,13 +852,16 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <p><strong>Shyam Neon Sign</strong> · Custom LED Neon Sign Maker in Kanpur<br>109/385, R.K. Nagar, Kanpur, Uttar Pradesh · Open 24 Hours (Mon–Sun)</p>
 <p><a href="tel:+919305561967">+91 9305561967</a> · <a href="mailto:handalokesh175@gmail.com">handalokesh175@gmail.com</a></p>
 <p style="margin:12px 0;">
+<a href="./">Home</a> ·
 <a href="service/">All Services</a> ·
 <a href="service/custom-neon-signs-kanpur/">Custom Neon Signs</a> ·
 <a href="service/commercial-neon-signs-kanpur/">Commercial Signs</a> ·
 <a href="service/rgb-neon-signs-kanpur/">RGB Smart Neon</a> ·
-<a href="service/diwali-neon-sign-kanpur/">Diwali Signs</a>
+<a href="service/diwali-neon-sign-kanpur/">Diwali Signs</a> ·
+<a href="about/">About</a> ·
+<a href="contact/">Contact</a>
 </p>
-<p><a href="https://www.instagram.com/shyam_neon_sign/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/p/Shyam-Neon-Sign-61558173132109/" target="_blank" rel="noopener">Facebook</a> · <a href="#map">Workshop Map</a></p>
+<p><a href="https://www.instagram.com/shyam_neon_sign/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/p/Shyam-Neon-Sign-61558173132109/" target="_blank" rel="noopener">Facebook</a> · <a href="contact/">Workshop Map</a></p>
 <p>© <span id="yr">2026</span> Shyam Neon Sign · Last updated Dec 2026</p>
 </footer>
 
