@@ -162,6 +162,20 @@ section{padding:44px 16px}
 .mob-bar{display:flex}
 footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 }
+.bgt-box{background:linear-gradient(135deg,rgba(255,183,0,.13),rgba(255,45,149,.1));border:1.5px solid rgba(255,208,74,.65);border-radius:12px;padding:13px 14px;margin-top:14px;box-shadow:0 0 18px rgba(255,183,0,.14)}
+.bgt-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.bgt-title{display:flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;color:#fff6e5}
+.bgt-new{background:linear-gradient(135deg,#ff2d95,#ff8a1f);color:#fff;font-size:.62rem;font-weight:700;padding:2px 7px;border-radius:999px;letter-spacing:.4px;text-transform:uppercase;box-shadow:0 0 10px rgba(255,45,149,.5)}
+.bgt-val{font-family:Orbitron,sans-serif;font-size:1.05rem;font-weight:700;color:#ffd84d;background:rgba(14,5,18,.88);border:1px solid rgba(255,208,74,.7);padding:2px 10px;border-radius:999px;text-shadow:0 0 10px rgba(255,208,74,.55)}
+.bgt-sub{font-size:.74rem;color:#f4dce4;margin:0 0 8px;line-height:1.38}
+.bgt-range{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:999px;background:linear-gradient(90deg,#ffd84d var(--p,22%),rgba(255,255,255,.18) var(--p,22%));border:0;padding:0;outline:none;cursor:pointer}
+.bgt-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#ffd84d 55%,#ff8a1f 100%);border:2px solid #fff;box-shadow:0 0 12px rgba(255,208,74,.85);cursor:pointer;transition:transform .15s}
+.bgt-range::-webkit-slider-thumb:hover{transform:scale(1.14)}
+.bgt-range::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#ffd84d 55%,#ff8a1f 100%);border:2px solid #fff;box-shadow:0 0 12px rgba(255,208,74,.85);cursor:pointer}
+.bgt-ticks{display:flex;justify-content:space-between;font-size:.68rem;color:#dfcad2;margin-top:4px;font-weight:600}
+.bgt-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.bgt-chips button{background:rgba(12,6,18,.84);border:1px solid rgba(255,208,74,.32);color:#f2dce4;border-radius:999px;padding:4px 10px;font:600 .72rem Poppins,sans-serif;cursor:pointer;transition:all .15s}
+.bgt-chips button:hover,.bgt-chips button[aria-pressed="true"]{background:rgba(255,208,74,.2);border-color:#ffd84d;color:#fff;box-shadow:0 0 10px rgba(255,208,74,.3)}
 </style>
 </head>
 <body>
@@ -241,6 +255,22 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 </select>
 <label for="cm">Your text, approximate size &amp; Kanpur area</label>
 <textarea id="cm" rows="3" placeholder="e.g. Shop logo neon board 36x24 inch outdoor IP65 in Gumti No. 5"></textarea>
+<div class="bgt-box">
+<div class="bgt-top">
+<label for="ct-bgt" class="bgt-title" style="margin:0"><span class="bgt-new">✨ New Feature</span> Your Budget Meter</label>
+<span class="bgt-val" id="ct-bgt-val">₹1,500</span>
+</div>
+<p class="bgt-sub">Hassle-free! Tell us your comfortable budget (₹500 – ₹5,000) — we'll manage the best sign for your price.</p>
+<input class="bgt-range" id="ct-bgt" type="range" min="500" max="5000" step="100" value="1500">
+<div class="bgt-ticks"><span>₹500</span><span>₹1,500</span><span>₹3,000</span><span>₹5,000</span></div>
+<div class="bgt-chips" id="ct-bgt-chips">
+<button type="button" data-v="500" aria-pressed="false">₹500</button>
+<button type="button" data-v="1000" aria-pressed="false">₹1,000</button>
+<button type="button" data-v="1500" aria-pressed="true">₹1,500</button>
+<button type="button" data-v="2500" aria-pressed="false">₹2,500</button>
+<button type="button" data-v="5000" aria-pressed="false">₹5,000</button>
+</div>
+</div>
 <button class="btn wa" type="submit" style="width:100%;margin-top:16px">💬 Send Quote Request on WhatsApp</button>
 <div class="form-fb" id="cfb">Opening WhatsApp… If it didn't open automatically, <a id="cfl" href="https://wa.me/919305561967" target="_blank" rel="noopener">tap here to open WhatsApp</a>.</div>
 </form>
@@ -294,13 +324,26 @@ if(mb&&mn){
   mb.onclick=function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
   mn.onclick=function(e){if(e.target.tagName==='A'){mn.classList.remove('open');mb.setAttribute('aria-expanded','false')}};
 }
+var ctBgtVal=1500;
+function fmtRs(n){return '₹'+Number(n).toLocaleString('en-IN')}
+function syncCtBgt(v){
+  ctBgtVal=Math.max(500,Math.min(5000,Math.round(Number(v)||1500)));
+  var el=document.getElementById('ct-bgt'),vl=document.getElementById('ct-bgt-val'),ch=document.getElementById('ct-bgt-chips');
+  if(el){el.value=ctBgtVal;el.style.setProperty('--p',((ctBgtVal-500)/4500*100).toFixed(1)+'%')}
+  if(vl){vl.textContent=fmtRs(ctBgtVal)}
+  if(ch){[].forEach.call(ch.children,function(b){b.setAttribute('aria-pressed',Number(b.dataset.v)===ctBgtVal)})}
+}
+var ctBgtEl=document.getElementById('ct-bgt'),ctBgtChips=document.getElementById('ct-bgt-chips');
+if(ctBgtEl){ctBgtEl.oninput=function(){syncCtBgt(this.value)}}
+if(ctBgtChips){ctBgtChips.onclick=function(e){var b=e.target.closest('button[data-v]');if(b){syncCtBgt(b.dataset.v)}}}
+syncCtBgt(1500);
 document.getElementById('cf').onsubmit=function(e){
   e.preventDefault();
-  var m='Hello Shyam Neon Sign,\nName: '+document.getElementById('cn').value+' ('+document.getElementById('cp').value+')\nService: '+document.getElementById('cty').value+'\nDetails: '+(document.getElementById('cm').value||'Please share quote & options in Kanpur.');
+  var m='Hello Shyam Neon Sign,\nName: '+document.getElementById('cn').value+' ('+document.getElementById('cp').value+')\nService: '+document.getElementById('cty').value+'\nMy Budget: '+fmtRs(ctBgtVal)+' (please suggest best option in my budget)\nDetails: '+(document.getElementById('cm').value||'Please share quote & options in Kanpur.');
   var url='https://wa.me/'+NUM+'?text='+encodeURIComponent(m);
   document.getElementById('cfl').href=url;
   document.getElementById('cfb').style.display='block';
-  if(typeof gtag==='function'){gtag('event','lead_form_submit',{event_category:'lead',event_label:document.getElementById('cty').value,page_path:location.pathname})}
+  if(typeof gtag==='function'){gtag('event','lead_form_submit',{event_category:'lead',event_label:document.getElementById('cty').value,value:ctBgtVal,page_path:location.pathname})}
   var w=window.open(url,'_blank','noopener');if(!w){window.location.href=url}
 };
 document.addEventListener('click',function(e){

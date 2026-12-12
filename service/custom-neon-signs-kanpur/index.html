@@ -1103,6 +1103,20 @@
         padding-top: 4px
       }
     }
+    .bgt-box{background:linear-gradient(135deg,rgba(255,183,0,.13),rgba(255,45,149,.1));border:1.5px solid rgba(255,208,74,.65);border-radius:12px;padding:13px 14px;margin-top:14px;box-shadow:0 0 18px rgba(255,183,0,.14)}
+    .bgt-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+    .bgt-title{display:flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;color:#fff6e5}
+    .bgt-new{background:linear-gradient(135deg,#ff2d95,#ff8a1f);color:#fff;font-size:.62rem;font-weight:700;padding:2px 7px;border-radius:999px;letter-spacing:.4px;text-transform:uppercase;box-shadow:0 0 10px rgba(255,45,149,.5)}
+    .bgt-val{font-family:Orbitron,sans-serif;font-size:1.05rem;font-weight:700;color:#ffd84d;background:rgba(14,5,18,.88);border:1px solid rgba(255,208,74,.7);padding:2px 10px;border-radius:999px;text-shadow:0 0 10px rgba(255,208,74,.55)}
+    .bgt-sub{font-size:.74rem;color:#f4dce4;margin:0 0 8px;line-height:1.38}
+    .bgt-range{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:999px;background:linear-gradient(90deg,#ffd84d var(--p,22%),rgba(255,255,255,.18) var(--p,22%));border:0;padding:0;outline:none;cursor:pointer}
+    .bgt-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#ffd84d 55%,#ff8a1f 100%);border:2px solid #fff;box-shadow:0 0 12px rgba(255,208,74,.85);cursor:pointer;transition:transform .15s}
+    .bgt-range::-webkit-slider-thumb:hover{transform:scale(1.14)}
+    .bgt-range::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#ffd84d 55%,#ff8a1f 100%);border:2px solid #fff;box-shadow:0 0 12px rgba(255,208,74,.85);cursor:pointer}
+    .bgt-ticks{display:flex;justify-content:space-between;font-size:.68rem;color:#dfcad2;margin-top:4px;font-weight:600}
+    .bgt-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+    .bgt-chips button{background:rgba(12,6,18,.84);border:1px solid rgba(255,208,74,.32);color:#f2dce4;border-radius:999px;padding:4px 10px;font:600 .72rem Poppins,sans-serif;cursor:pointer;transition:all .15s}
+    .bgt-chips button:hover,.bgt-chips button[aria-pressed="true"]{background:rgba(255,208,74,.2);border-color:#ffd84d;color:#fff;box-shadow:0 0 10px rgba(255,208,74,.3)}
   </style>
 </head>
 
@@ -1233,6 +1247,23 @@
               <button type="button" data-bld="Outdoor Waterproof (IP65)" aria-pressed="false">🌧️ Outdoor IP65</button>
               <button type="button" data-bld="Indoor + Remote Dimmer" aria-pressed="false">🎛️ + Brightness
                 Dimmer</button>
+            </div>
+
+            <div class="bgt-box">
+              <div class="bgt-top">
+                <label for="c-bgt" class="bgt-title" style="margin:0"><span class="bgt-new">✨ New Feature</span> 8. Your Budget Meter</label>
+                <span class="bgt-val" id="c-bgt-val">₹1,500</span>
+              </div>
+              <p class="bgt-sub">Hassle-free! Tell us your comfortable budget (₹500 – ₹5,000) — we'll manage the best sign for your price.</p>
+              <input class="bgt-range" id="c-bgt" type="range" min="500" max="5000" step="100" value="1500">
+              <div class="bgt-ticks"><span>₹500</span><span>₹1,500</span><span>₹3,000</span><span>₹5,000</span></div>
+              <div class="bgt-chips" id="c-bgt-chips">
+                <button type="button" data-v="500" aria-pressed="false">₹500</button>
+                <button type="button" data-v="1000" aria-pressed="false">₹1,000</button>
+                <button type="button" data-v="1500" aria-pressed="true">₹1,500</button>
+                <button type="button" data-v="2500" aria-pressed="false">₹2,500</button>
+                <button type="button" data-v="5000" aria-pressed="false">₹5,000</button>
+              </div>
             </div>
 
             <div style="margin-top:18px;display:flex;flex-direction:column;gap:10px">
@@ -1576,7 +1607,7 @@
 (function(){
 var NUM='919305561967';
 var COL=[['Hot Pink','#ff2d95'],['Warm White','#fff1d0'],['Golden Amber','#ffb700'],['Electric Blue','#2d9bff'],['Ice Blue','#7ff3ff'],['Red','#ff2b3a'],['Yellow','#ffe629'],['Lime Green','#7dff4a'],['Purple','#b45cff'],['Orange','#ff8a1f']];
-var D={t:'Your Name',f:'Dreamy',c:'#ff2d95',cn:'Hot Pink',s:'steady',sz:'24" × 18" Medium',bk:'Cut-to-Shape Acrylic',bld:'Indoor LED',bg:'bg-dark'};
+var D={t:'Your Name',f:'Dreamy',c:'#ff2d95',cn:'Hot Pink',s:'steady',sz:'24" × 18" Medium',bk:'Cut-to-Shape Acrylic',bld:'Indoor LED',bg:'bg-dark',bgt:1500};
 var S=JSON.parse(JSON.stringify(D));
 var $=function(id){return document.getElementById(id)};
 var sw=$('c-sw'),pv=$('c-pv'),tx=$('c-tx');
@@ -1590,6 +1621,15 @@ var fp=window.SNSFonts&&window.SNSFonts.mount('c-fn-picker',S.f,function(fo){S.f
         sw.appendChild(b);
       });
 
+      function fmtRs(n) { return '₹' + Number(n).toLocaleString('en-IN') }
+      function syncBgt() {
+        var v = Math.max(500, Math.min(5000, Math.round(Number(S.bgt) || 1500)));
+        S.bgt = v;
+        var el = $('c-bgt'), vl = $('c-bgt-val'), ch = $('c-bgt-chips');
+        if (el) { el.value = v; el.style.setProperty('--p', ((v - 500) / 4500 * 100).toFixed(1) + '%') }
+        if (vl) { vl.textContent = fmtRs(v) }
+        if (ch) { [].forEach.call(ch.children, function (b) { b.setAttribute('aria-pressed', Number(b.dataset.v) === v) }) }
+      }
       function draw() {
         pv.textContent = S.t.trim() || 'Your Name';
         pv.style.fontFamily = window.SNSFonts ? window.SNSFonts.cssFamily(S.f) : "'" + S.f + "',cursive,sans-serif";
@@ -1603,7 +1643,8 @@ var fp=window.SNSFonts&&window.SNSFonts.mount('c-fn-picker',S.f,function(fo){S.f
           pv.style.textShadow = '0 0 5px #fff,0 0 14px ' + S.c + ',0 0 32px ' + S.c + ',0 0 60px ' + S.c;
         }
         $('c-stage').className = 'stage-screen ' + S.bg;
-        $('c-sub').textContent = S.sz + ' · ' + S.bk + ' · ' + S.bld;
+        syncBgt();
+        $('c-sub').textContent = S.sz + ' · ' + S.bk + ' · ' + S.bld + ' · Budget: ' + fmtRs(S.bgt);
         [].forEach.call(sw.children, function (b) { b.setAttribute('aria-pressed', b.dataset.c === S.c) });
         [].forEach.call($('c-st').children, function (b) { b.setAttribute('aria-pressed', b.dataset.s === S.s) });
         [].forEach.call($('c-sz').children, function (b) { b.setAttribute('aria-pressed', b.dataset.sz === S.sz) });
@@ -1611,11 +1652,13 @@ var fp=window.SNSFonts&&window.SNSFonts.mount('c-fn-picker',S.f,function(fo){S.f
         [].forEach.call($('c-build').children, function (b) { b.setAttribute('aria-pressed', b.dataset.bld === S.bld) });
         [].forEach.call($('c-bgs').children, function (b) { b.setAttribute('aria-pressed', b.dataset.bg === S.bg) });
         var fn = window.SNSFonts ? window.SNSFonts.resolve(S.f).name : S.f;
-        var m = 'Hello Shyam Neon Sign, I designed a Custom LED Neon Sign:\n• Text: "' + S.t.trim() + '"\n• Font: ' + fn + '\n• Colour: ' + S.cn + '\n• Pattern: ' + S.s + '\n• Size: ' + S.sz + '\n• Backboard: ' + S.bk + '\n• Build: ' + S.bld + '\nPlease share workshop price & delivery timeline in Kanpur.';
+        var m = 'Hello Shyam Neon Sign, I designed a Custom LED Neon Sign:\n• Text: "' + S.t.trim() + '"\n• Font: ' + fn + '\n• Colour: ' + S.cn + '\n• Pattern: ' + S.s + '\n• Size: ' + S.sz + '\n• Backboard: ' + S.bk + '\n• Build: ' + S.bld + '\n• My Budget: ' + fmtRs(S.bgt) + ' (please suggest best option in my budget)\nPlease share workshop price & delivery timeline in Kanpur.';
         $('c-send').href = 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(m);
       }
 
       tx.oninput = function () { S.t = tx.value; draw() };
+      if ($('c-bgt')) { $('c-bgt').oninput = function () { S.bgt = +this.value; draw() } }
+      if ($('c-bgt-chips')) { $('c-bgt-chips').onclick = function (e) { var b = e.target.closest('button[data-v]'); if (b) { S.bgt = +b.dataset.v; draw() } } }
       $('c-st').onclick = function (e) { var b = e.target.closest('button'); if (b && b.dataset.s) { S.s = b.dataset.s; draw() } };
       $('c-sz').onclick = function (e) { var b = e.target.closest('button'); if (b && b.dataset.sz) { S.sz = b.dataset.sz; draw() } };
       $('c-back').onclick = function (e) { var b = e.target.closest('button'); if (b && b.dataset.bk) { S.bk = b.dataset.bk; draw() } };
@@ -1640,7 +1683,7 @@ var fp=window.SNSFonts&&window.SNSFonts.mount('c-fn-picker',S.f,function(fo){S.f
 
       $('cf').onsubmit = function (e) {
         e.preventDefault();
-        var m = 'Hello Shyam Neon Sign,\nName: ' + $('cn').value + ' (' + $('cp').value + ')\nService: Custom Neon Sign in Kanpur\nDetails: ' + ($('cm').value || 'Please share quote & size options.');
+        var m = 'Hello Shyam Neon Sign,\nName: ' + $('cn').value + ' (' + $('cp').value + ')\nService: Custom Neon Sign in Kanpur\nMy Budget: ' + fmtRs(S.bgt) + '\nDetails: ' + ($('cm').value || 'Please share quote & size options.');
         var url = 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(m);
         $('cfl').href = url; $('cfb').style.display = 'block';
         if (typeof gtag === 'function') { gtag('event', 'lead_form_submit', { event_category: 'lead', event_label: 'Custom Neon Signs', page_path: location.pathname }) }
