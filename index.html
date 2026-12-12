@@ -231,59 +231,61 @@ nav a:hover,nav a.active{color:#fff;font-weight:600}
 .btn.o:hover{border-color:var(--pk);color:#fff}
 .btn.gold{background:linear-gradient(135deg,#ffd447,#ff9f1c);color:#1f0e00;box-shadow:0 0 22px rgba(255,183,0,.55);font-weight:700}
 .btn.gold:hover{box-shadow:0 0 30px rgba(255,183,0,.85)}
-.promo-bar{background:linear-gradient(90deg,#062b1a,#0d4a2d,#062b1a);text-align:center;padding:8px 16px;font-size:.86rem;color:#fff6df;border-bottom:1px solid rgba(255,196,54,.4)}
+.promo-bar{background:linear-gradient(90deg,#3d0614,#7d0f24,#3d0614);text-align:center;padding:8px 16px;font-size:.86rem;color:#fff4ea;border-bottom:1px solid rgba(255,204,74,.45)}
 .promo-bar strong{color:#ffd84d}
 .promo-bar a{font-weight:700;color:#fff;text-decoration:underline}
-.hero{padding:26px 20px 30px;background:radial-gradient(ellipse at 50% 0,#0a3629 0,#120b24 55%,var(--bg) 88%)}
-.fest-banner{position:relative;overflow:hidden;border-radius:22px;padding:34px 28px 30px;background:radial-gradient(circle at 14% 18%,rgba(255,204,64,.19),transparent 42%),radial-gradient(circle at 86% 20%,rgba(127,243,255,.14),transparent 40%),radial-gradient(circle at 82% 82%,rgba(37,211,102,.15),transparent 46%),linear-gradient(135deg,#041e18 0%,#083529 48%,#0a1226 100%);border:1.5px solid rgba(255,208,74,.55);box-shadow:0 18px 52px rgba(0,0,0,.6),0 0 42px rgba(16,120,86,.26),inset 0 1px 0 rgba(255,255,255,.16);display:grid;grid-template-columns:1.12fr .98fr;gap:26px;align-items:center;text-align:left}
-.fest-banner::before{content:"";position:absolute;left:18px;right:18px;top:0;height:3px;border-radius:999px;background:radial-gradient(circle,#ffe47a 0 2px,transparent 3px) 0 0/34px 3px repeat-x,radial-gradient(circle,#7ff3ff 0 2px,transparent 3px) 17px 0/34px 3px repeat-x;opacity:.75;z-index:2;pointer-events:none}
-.fest-banner::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#ffb700,#25d366,#7ff3ff,#ff2d95,#ffb700);z-index:2}
+.hero{padding:26px 20px 30px;background:radial-gradient(ellipse at 50% 0,#4a0a1d 0,#180922 52%,var(--bg) 88%)}
+.fest-banner{position:relative;overflow:hidden;border-radius:22px;padding:34px 28px 30px;background:radial-gradient(circle at 12% 16%,rgba(255,52,82,.34),transparent 44%),radial-gradient(circle at 86% 18%,rgba(255,204,70,.24),transparent 42%),radial-gradient(circle at 52% 96%,rgba(127,243,255,.12),transparent 46%),linear-gradient(135deg,#2b0612 0%,#4f0b20 42%,#1c0b26 76%,#0d1024 100%);border:1.5px solid rgba(255,204,74,.62);box-shadow:0 18px 54px rgba(0,0,0,.64),0 0 46px rgba(230,45,75,.28),inset 0 1px 0 rgba(255,230,200,.18);display:grid;grid-template-columns:1.12fr .98fr;gap:26px;align-items:center;text-align:left}
+.fest-banner::before{content:"";position:absolute;left:18px;right:18px;top:0;height:3px;border-radius:999px;background:radial-gradient(circle,#ffe47a 0 2px,transparent 3px) 0 0/36px 3px repeat-x,radial-gradient(circle,#ff4d6d 0 2px,transparent 3px) 12px 0/36px 3px repeat-x,radial-gradient(circle,#ffffff 0 1.8px,transparent 3px) 24px 0/36px 3px repeat-x;opacity:.88;z-index:2;pointer-events:none}
+.fest-banner::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#ff2b4a,#ffd84d,#ffffff,#ff2d95,#ff2b4a);z-index:2}
 .fest-banner>*:not(.snow-layer):not(.snow-toggle){position:relative;z-index:2}
 .snow-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1;transition:opacity .35s ease}
 .fest-banner.snow-paused .snow-layer{opacity:0}
-.snow-flake{position:absolute;top:-16px;left:var(--x,50%);width:var(--s,5px);height:var(--s,5px);border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(215,248,255,.88) 55%,rgba(127,243,255,0) 100%);opacity:0;will-change:transform,opacity}
-.snow-flake.glyph{width:auto;height:auto;border-radius:0;background:none;color:rgba(226,250,255,.78);font-size:var(--s,12px);line-height:1;text-shadow:0 0 8px rgba(127,243,255,.65)}
+.snow-flake{position:absolute;top:-20px;left:var(--x,50%);width:var(--s,5px);height:var(--s,5px);border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(235,248,255,.92) 55%,rgba(255,255,255,0) 100%);opacity:0;will-change:transform,opacity;box-shadow:0 0 6px rgba(255,255,255,.45)}
+.snow-flake.glyph{width:auto;height:auto;border-radius:0;background:none;box-shadow:none;color:rgba(255,252,255,.88);font-size:var(--s,13px);line-height:1;text-shadow:0 0 10px rgba(255,255,255,.75),0 0 18px rgba(180,235,255,.55)}
 @media(prefers-reduced-motion:no-preference){
-.snow-flake{animation:snowFall var(--d,13s) linear var(--dl,0s) infinite}
+.snow-flake{animation:snowFall var(--d,11s) linear var(--dl,0s) infinite}
 .fest-banner.snow-paused .snow-flake{animation-play-state:paused}
 }
 @keyframes snowFall{
-0%{transform:translate3d(0,-12px,0);opacity:0}
-10%{opacity:var(--o,.55)}
-50%{transform:translate3d(var(--dx,16px),260px,0);opacity:var(--o,.55)}
-90%{opacity:var(--o,.45)}
-100%{transform:translate3d(calc(var(--dx,16px) * -0.5),540px,0);opacity:0}
+0%{transform:translate3d(0,-18px,0);opacity:0}
+8%{opacity:var(--o,.72)}
+50%{transform:translate3d(var(--dx,18px),310px,0);opacity:var(--o,.72)}
+90%{opacity:var(--o,.55)}
+100%{transform:translate3d(calc(var(--dx,18px) * -0.5),640px,0);opacity:0}
 }
-.snow-toggle{position:absolute;top:12px;right:14px;z-index:3;background:rgba(6,22,18,.68);border:1px solid rgba(180,238,255,.28);color:#d7f4ff;border-radius:999px;padding:4px 10px;font:600 .7rem Poppins,sans-serif;cursor:pointer;backdrop-filter:blur(6px);transition:border-color .2s,background .2s,color .2s}
-.snow-toggle:hover{border-color:#7ff3ff;color:#fff;background:rgba(10,36,30,.9)}
+.snow-toggle{position:absolute;top:12px;right:14px;z-index:3;background:rgba(36,6,18,.72);border:1px solid rgba(255,220,200,.32);color:#fff2ec;border-radius:999px;padding:4px 10px;font:600 .7rem Poppins,sans-serif;cursor:pointer;backdrop-filter:blur(6px);transition:border-color .2s,background .2s,color .2s}
+.snow-toggle:hover{border-color:#ffd84d;color:#fff;background:rgba(82,12,32,.9)}
 @media(prefers-reduced-motion:reduce){.snow-toggle{display:none}}
-.hero-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,196,54,.15);border:1px solid rgba(255,196,54,.65);color:#ffe47a;font-size:.77rem;font-weight:700;padding:5px 13px;border-radius:999px;margin-bottom:10px;letter-spacing:.3px;text-transform:uppercase;backdrop-filter:blur(4px)}
-.fest-kicker{font-family:Orbitron,sans-serif;font-size:.86rem;letter-spacing:1.4px;color:#ffd84d;text-shadow:0 0 12px rgba(255,196,54,.6);margin:0 0 6px;text-transform:uppercase}
-.hero h1{font-size:clamp(1.75rem,3.5vw,2.6rem);margin:0 0 10px;color:#fff;line-height:1.15;text-shadow:0 2px 18px rgba(0,0,0,.45)}
-.hero-desc{color:#d8ebe2;font-size:.95rem;margin:0 0 14px;max-width:560px}
+.hero-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,60,90,.2);border:1px solid rgba(255,204,74,.7);color:#ffe799;font-size:.77rem;font-weight:700;padding:5px 13px;border-radius:999px;margin-bottom:10px;letter-spacing:.3px;text-transform:uppercase;backdrop-filter:blur(4px)}
+.xmas-glow-line{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0 0 8px}
+.xmas-script{font-family:Pacifico,cursive;font-size:clamp(1.35rem,2.6vw,1.85rem);color:#fff;line-height:1.1;text-shadow:0 0 5px #fff,0 0 14px #ff2b4a,0 0 28px #ff2b4a,0 0 46px rgba(255,183,0,.75)}
+.fest-kicker{font-family:Orbitron,sans-serif;font-size:.78rem;letter-spacing:1.3px;color:#ffd84d;text-shadow:0 0 12px rgba(255,196,54,.6);margin:0;text-transform:uppercase}
+.hero h1{font-size:clamp(1.72rem,3.4vw,2.52rem);margin:0 0 10px;color:#fff;line-height:1.15;text-shadow:0 2px 18px rgba(0,0,0,.5)}
+.hero-desc{color:#f2dce4;font-size:.95rem;margin:0 0 14px;max-width:560px}
 .hero-proof{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
-.hero-proof span{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#eef9f3;font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px)}
+.hero-proof span{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.08);border:1px solid rgba(255,212,150,.22);color:#fff5ee;font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px)}
 .cta{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-start}
-.cta-micro{font-size:.78rem;color:#b8d8c9;margin:11px 0 0}
+.cta-micro{font-size:.78rem;color:#e4c4cf;margin:11px 0 0}
 .offer-stack{display:flex;flex-direction:column;gap:12px}
 .offer-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.offer-box{background:rgba(4,20,17,.74);border:1.5px solid rgba(255,196,54,.58);border-radius:14px;padding:13px 12px;text-align:center;box-shadow:inset 0 0 22px rgba(255,196,54,.08);backdrop-filter:blur(6px);transition:border-color .2s,transform .2s}
+.offer-box{background:rgba(26,5,14,.72);border:1.5px solid rgba(255,204,74,.62);border-radius:14px;padding:13px 12px;text-align:center;box-shadow:inset 0 0 24px rgba(255,60,90,.12);backdrop-filter:blur(6px);transition:border-color .2s,transform .2s}
 .offer-box:hover{border-color:#ffd84d;transform:translateY(-2px)}
-.offer-tag{display:inline-block;background:#ffd84d;color:#1a1000;font-size:.67rem;font-weight:700;padding:2px 8px;border-radius:999px;text-transform:uppercase;margin-bottom:4px}
-.offer-big{font-family:Orbitron,sans-serif;font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:700;color:#ffd84d;text-shadow:0 0 16px rgba(255,196,54,.55);line-height:1.1}
-.offer-sub{font-size:.75rem;color:#d6efe1;margin-top:4px}
-.hero-quick{background:rgba(6,16,22,.78);border:1.5px solid rgba(127,243,255,.35);border-radius:14px;padding:12px;backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(0,0,0,.35)}
-.hq-label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.77rem;font-weight:600;color:#dff8ff;margin:0 0 8px}
+.offer-tag{display:inline-block;background:linear-gradient(135deg,#ffd84d,#ff9f1c);color:#1f0a00;font-size:.67rem;font-weight:700;padding:2px 8px;border-radius:999px;text-transform:uppercase;margin-bottom:4px}
+.offer-big{font-family:Orbitron,sans-serif;font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:700;color:#ffd84d;text-shadow:0 0 16px rgba(255,196,54,.6);line-height:1.1}
+.offer-sub{font-size:.75rem;color:#f7dfe6;margin-top:4px}
+.hero-quick{background:rgba(20,6,18,.78);border:1.5px solid rgba(255,180,100,.42);border-radius:14px;padding:12px;backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.hq-label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.77rem;font-weight:600;color:#fff2ec;margin:0 0 8px}
 .hq-label small{color:#ffd84d;font-weight:700;font-size:.7rem}
 .hq-form{display:flex;flex-direction:column;gap:8px}
-.hq-form input{background:rgba(9,7,18,.9);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:9px 12px;color:#fff;font-size:.88rem}
-.hq-form input:focus{border-color:#7ff3ff;box-shadow:0 0 0 3px rgba(127,243,255,.16)}
+.hq-form input{background:rgba(10,5,14,.92);border:1px solid rgba(255,212,180,.24);border-radius:10px;padding:9px 12px;color:#fff;font-size:.88rem}
+.hq-form input:focus{border-color:#ffd84d;box-shadow:0 0 0 3px rgba(255,204,74,.18)}
 .hq-actions{display:grid;grid-template-columns:1.2fr 1fr;gap:8px}
 .hq-actions .btn{padding:9px 12px;font-size:.81rem;border-radius:10px;width:100%}
 .neon-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.neon-tile{background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 14px),linear-gradient(180deg,#261a19,#120b0c);border:1.5px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 6px;min-height:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;color:#fff;text-decoration:none}
-.neon-tile:hover{transform:translateY(-3px);border-color:#ffd84d;box-shadow:0 6px 20px rgba(255,183,0,.22)}
-.neon-tile small{display:block;font-size:.66rem;color:#d0d0d0;margin-top:4px;font-family:Poppins,sans-serif;text-shadow:none}
+.neon-tile{background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 14px),linear-gradient(180deg,#2a1218,#12070c);border:1.5px solid rgba(255,210,190,.2);border-radius:12px;padding:12px 6px;min-height:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;color:#fff;text-decoration:none}
+.neon-tile:hover{transform:translateY(-3px);border-color:#ffd84d;box-shadow:0 6px 20px rgba(255,60,90,.28)}
+.neon-tile small{display:block;font-size:.66rem;color:#e2ccd4;margin-top:4px;font-family:Poppins,sans-serif;text-shadow:none}
 /* Story-style quick category bar */
 .story-bar{display:flex;gap:16px;justify-content:center;overflow-x:auto;padding:22px 6px 4px;scrollbar-width:none}
 .story-bar::-webkit-scrollbar{display:none}
@@ -389,7 +391,7 @@ nav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:col
 nav ul.open{display:flex}
 .fest-banner,.cz,.ct,.about-grid{grid-template-columns:1fr}
 .fest-banner{padding:42px 16px 24px;text-align:center}
-.hero-proof,.cta{justify-content:center}
+.hero-proof,.cta,.xmas-glow-line{justify-content:center}
 .hero-quick{text-align:left}
 .hero-desc{margin-left:auto;margin-right:auto}
 .story-bar{justify-content:flex-start}
@@ -412,7 +414,7 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KKL4579C" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-<div class="promo-bar">🎄 <strong>KANPUR FESTIVE GLOW SALE 2026:</strong> First 100 Customers Get <strong>Up to 50% OFF</strong> + Free Mockup &amp; Mount Kit! <a href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20to%20claim%20the%20First%20100%20Customers%20Up%20to%2050%25%20OFF%20Festive%20Offer%20in%20Kanpur!" target="_blank" rel="noopener">Claim on WhatsApp →</a></div>
+<div class="promo-bar">🎅 <strong>MERRY CHRISTMAS &amp; NEW YEAR SALE 2026:</strong> First 100 Kanpur Customers Get <strong>Up to 50% OFF</strong> + Free Mockup &amp; Mount Kit! <a href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20to%20claim%20the%20Merry%20Christmas%20First%20100%20Customers%20Up%20to%2050%25%20OFF%20Offer%20in%20Kanpur!" target="_blank" rel="noopener">Claim on WhatsApp →</a></div>
 <header>
 <div class="nav">
 <a class="logo" href="./" aria-label="Shyam Neon Sign home">
@@ -441,31 +443,54 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <div class="w">
 <div class="fest-banner" id="fest-banner">
 <div class="snow-layer" aria-hidden="true">
-<span class="snow-flake" style="--x:5%;--s:4px;--d:12s;--dl:-2s;--dx:14px;--o:.55"></span>
-<span class="snow-flake glyph" style="--x:11%;--s:11px;--d:16s;--dl:-7s;--dx:-16px;--o:.42">❄</span>
-<span class="snow-flake" style="--x:18%;--s:3px;--d:11s;--dl:-4s;--dx:12px;--o:.48"></span>
-<span class="snow-flake" style="--x:24%;--s:5px;--d:14s;--dl:-9s;--dx:-10px;--o:.62"></span>
-<span class="snow-flake" style="--x:31%;--s:4px;--d:13s;--dl:-1s;--dx:18px;--o:.45"></span>
-<span class="snow-flake glyph" style="--x:37%;--s:10px;--d:18s;--dl:-11s;--dx:15px;--o:.38">❄</span>
-<span class="snow-flake" style="--x:43%;--s:3px;--d:10.5s;--dl:-6s;--dx:-12px;--o:.52"></span>
-<span class="snow-flake" style="--x:49%;--s:5px;--d:15s;--dl:-3s;--dx:16px;--o:.58"></span>
-<span class="snow-flake" style="--x:55%;--s:4px;--d:12.5s;--dl:-8s;--dx:-14px;--o:.46"></span>
-<span class="snow-flake glyph" style="--x:61%;--s:12px;--d:17s;--dl:-5s;--dx:18px;--o:.42">❄</span>
-<span class="snow-flake" style="--x:67%;--s:3px;--d:11.5s;--dl:-10s;--dx:-11px;--o:.5"></span>
-<span class="snow-flake" style="--x:73%;--s:5px;--d:14.5s;--dl:-2.5s;--dx:14px;--o:.6"></span>
-<span class="snow-flake" style="--x:79%;--s:4px;--d:13.5s;--dl:-7.5s;--dx:-16px;--o:.48"></span>
-<span class="snow-flake glyph" style="--x:85%;--s:10px;--d:16.5s;--dl:-4.5s;--dx:12px;--o:.4"></span>
-<span class="snow-flake" style="--x:91%;--s:4px;--d:12s;--dl:-8.5s;--dx:-12px;--o:.55"></span>
-<span class="snow-flake" style="--x:96%;--s:3px;--d:11s;--dl:-1.5s;--dx:10px;--o:.45"></span>
-<span class="snow-flake" style="--x:28%;--s:6px;--d:19s;--dl:-13s;--dx:-18px;--o:.35"></span>
-<span class="snow-flake" style="--x:64%;--s:6px;--d:17.5s;--dl:-12s;--dx:20px;--o:.36"></span>
+<span class="snow-flake" style="--x:2%;--s:4px;--d:10s;--dl:-1s;--dx:14px;--o:.72"></span>
+<span class="snow-flake glyph" style="--x:5%;--s:13px;--d:13.5s;--dl:-5s;--dx:-16px;--o:.68">❄</span>
+<span class="snow-flake" style="--x:8%;--s:6px;--d:12s;--dl:-8s;--dx:18px;--o:.62"></span>
+<span class="snow-flake" style="--x:11%;--s:3.5px;--d:9.5s;--dl:-3s;--dx:-12px;--o:.7"></span>
+<span class="snow-flake glyph" style="--x:14%;--s:11px;--d:15s;--dl:-10s;--dx:16px;--o:.62">❅</span>
+<span class="snow-flake" style="--x:17%;--s:5px;--d:11s;--dl:-2s;--dx:-14px;--o:.78"></span>
+<span class="snow-flake" style="--x:20%;--s:4px;--d:13s;--dl:-7s;--dx:15px;--o:.65"></span>
+<span class="snow-flake glyph" style="--x:23%;--s:15px;--d:14.5s;--dl:-4s;--dx:-18px;--o:.74">❄</span>
+<span class="snow-flake" style="--x:26%;--s:3.5px;--d:9s;--dl:-6s;--dx:12px;--o:.68"></span>
+<span class="snow-flake" style="--x:29%;--s:6px;--d:12.5s;--dl:-11s;--dx:-15px;--o:.7"></span>
+<span class="snow-flake glyph" style="--x:32%;--s:12px;--d:15.5s;--dl:-1.5s;--dx:19px;--o:.6">❄</span>
+<span class="snow-flake glyph" style="--x:35%;--s:12px;--d:13s;--dl:-9s;--dx:14px;--o:.66">❄</span>
+<span class="snow-flake" style="--x:38%;--s:4px;--d:10.5s;--dl:-3.5s;--dx:-13px;--o:.75"></span>
+<span class="snow-flake" style="--x:41%;--s:5.5px;--d:12s;--dl:-7.5s;--dx:17px;--o:.7"></span>
+<span class="snow-flake glyph" style="--x:44%;--s:14px;--d:16s;--dl:-12s;--dx:-16px;--o:.68">❅</span>
+<span class="snow-flake" style="--x:47%;--s:3.5px;--d:9.2s;--dl:-2.5s;--dx:11px;--o:.72"></span>
+<span class="snow-flake" style="--x:50%;--s:5px;--d:11.8s;--dl:-6.5s;--dx:-14px;--o:.8"></span>
+<span class="snow-flake glyph" style="--x:53%;--s:11px;--d:14s;--dl:-4.5s;--dx:16px;--o:.64">❄</span>
+<span class="snow-flake" style="--x:56%;--s:4.5px;--d:10.8s;--dl:-9.5s;--dx:-12px;--o:.74"></span>
+<span class="snow-flake" style="--x:59%;--s:6px;--d:13.2s;--dl:-1.8s;--dx:18px;--o:.66"></span>
+<span class="snow-flake glyph" style="--x:62%;--s:15px;--d:15s;--dl:-8.2s;--dx:-19px;--o:.72">❄</span>
+<span class="snow-flake" style="--x:65%;--s:3.5px;--d:9.6s;--dl:-5.2s;--dx:13px;--o:.68"></span>
+<span class="snow-flake" style="--x:68%;--s:5px;--d:12.4s;--dl:-11.2s;--dx:-15px;--o:.76"></span>
+<span class="snow-flake glyph" style="--x:71%;--s:12px;--d:14.2s;--dl:-3.2s;--dx:15px;--o:.64">❅</span>
+<span class="snow-flake" style="--x:74%;--s:4px;--d:10.2s;--dl:-7.2s;--dx:-11px;--o:.72"></span>
+<span class="snow-flake" style="--x:77%;--s:6px;--d:13.8s;--dl:-2.2s;--dx:17px;--o:.65"></span>
+<span class="snow-flake glyph" style="--x:80%;--s:14px;--d:15.2s;--dl:-10.4s;--dx:-16px;--o:.7">❄</span>
+<span class="snow-flake" style="--x:83%;--s:4px;--d:9.8s;--dl:-4.8s;--dx:14px;--o:.74"></span>
+<span class="snow-flake" style="--x:86%;--s:5px;--d:12.2s;--dl:-8.8s;--dx:-13px;--o:.76"></span>
+<span class="snow-flake glyph" style="--x:89%;--s:11px;--d:14.8s;--dl:-1.2s;--dx:16px;--o:.62">❅</span>
+<span class="snow-flake" style="--x:92%;--s:4.5px;--d:11.2s;--dl:-6.2s;--dx:-14px;--o:.72"></span>
+<span class="snow-flake glyph" style="--x:95%;--s:13px;--d:13.6s;--dl:-9.8s;--dx:12px;--o:.66">❄</span>
+<span class="snow-flake" style="--x:98%;--s:3.5px;--d:9.4s;--dl:-3.8s;--dx:-10px;--o:.68"></span>
+<span class="snow-flake" style="--x:15%;--s:7px;--d:16.5s;--dl:-13s;--dx:20px;--o:.46"></span>
+<span class="snow-flake" style="--x:39%;--s:7px;--d:17s;--dl:-5.5s;--dx:-20px;--o:.44"></span>
+<span class="snow-flake" style="--x:63%;--s:7px;--d:16s;--dl:-14s;--dx:22px;--o:.46"></span>
+<span class="snow-flake" style="--x:84%;--s:7px;--d:17.5s;--dl:-7.8s;--dx:-18px;--o:.44"></span>
+<span class="snow-flake glyph" style="--x:48%;--s:16px;--d:16.8s;--dl:-13.5s;--dx:18px;--o:.58">❄</span>
 </div>
 <button type="button" class="snow-toggle" id="snow-btn">❄ Pause snow</button>
 <div>
-<span class="hero-pill">🎁 First 100 Kanpur Customers · Winter Glow Offer</span>
-<p class="fest-kicker">❄ Kanpur Festive Glow Sale 2026</p>
+<span class="hero-pill">🎅 Merry Christmas Special · First 100 Kanpur Orders</span>
+<div class="xmas-glow-line">
+<span class="xmas-script">Merry Christmas</span>
+<p class="fest-kicker">❄ Christmas &amp; New Year Glow Sale</p>
+</div>
 <h1>Custom LED Neon Sign Maker in Kanpur — Shyam Neon Sign</h1>
-<p class="hero-desc">Handcrafted LED neon signs, commercial shop boards &amp; smart RGB neon direct from our R.K. Nagar workshop. Type your name or shop title and lock your festive factory discount before the first 100 slots fill!</p>
+<p class="hero-desc">Light up your home, cafe, shop or Christmas gift with handcrafted LED neon signs direct from our R.K. Nagar workshop. Type your text below and lock your festive factory discount before the first 100 slots fill!</p>
 <div class="hero-proof" aria-label="Workshop trust highlights">
 <span>⭐ 4.9★ Rated in Kanpur</span>
 <span>🏭 10+ Yrs R.K. Nagar Factory</span>
