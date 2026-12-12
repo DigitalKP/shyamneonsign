@@ -74,12 +74,29 @@
       '@media(max-width:480px){.font-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-height:240px}.font-btn{padding:10px 6px}}';
     document.head.appendChild(style);
 
-    URLS.forEach(function(href){
-      var l = document.createElement('link');
-      l.rel = 'stylesheet';
-      l.href = href;
-      document.head.appendChild(l);
+    var fontsLoaded = false;
+    function loadAllFonts() {
+      if (fontsLoaded) return;
+      fontsLoaded = true;
+      URLS.forEach(function(href){
+        var l = document.createElement('link');
+        l.rel = 'stylesheet';
+        l.href = href;
+        l.media = 'print';
+        l.onload = function(){ this.media = 'all'; };
+        document.head.appendChild(l);
+      });
+    }
+
+    // Load 35-font batches non-blocking on first user interaction or post-load idle
+    ['pointerdown', 'touchstart', 'keydown', 'scroll', 'mousemove'].forEach(function(ev){
+      window.addEventListener(ev, loadAllFonts, { once: true, passive: true });
     });
+    if (document.readyState === 'complete') {
+      setTimeout(loadAllFonts, 2200);
+    } else {
+      window.addEventListener('load', function(){ setTimeout(loadAllFonts, 2200); }, { once: true });
+    }
   }
 
   function resolve(key) {
