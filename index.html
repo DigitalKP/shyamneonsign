@@ -234,25 +234,56 @@ nav a:hover,nav a.active{color:#fff;font-weight:600}
 .promo-bar{background:linear-gradient(90deg,#062b1a,#0d4a2d,#062b1a);text-align:center;padding:8px 16px;font-size:.86rem;color:#fff6df;border-bottom:1px solid rgba(255,196,54,.4)}
 .promo-bar strong{color:#ffd84d}
 .promo-bar a{font-weight:700;color:#fff;text-decoration:underline}
-.hero{padding:28px 20px 30px;background:radial-gradient(ellipse at 50% 0,#0b3b24 0,#150b24 55%,var(--bg) 88%)}
-.fest-banner{position:relative;overflow:hidden;border-radius:22px;padding:30px 28px;background:radial-gradient(circle at 18% 20%,rgba(255,196,54,.16),transparent 42%),radial-gradient(circle at 85% 75%,rgba(37,211,102,.14),transparent 45%),linear-gradient(135deg,#042517 0%,#083d25 52%,#031b11 100%);border:1.5px solid rgba(255,196,54,.55);box-shadow:0 16px 48px rgba(0,0,0,.55),0 0 36px rgba(16,120,70,.24);display:grid;grid-template-columns:1.15fr .95fr;gap:24px;align-items:center;text-align:left}
-.fest-banner::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#ffb700,#25d366,#ff2d95,#ffb700)}
-.hero-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,196,54,.15);border:1px solid rgba(255,196,54,.65);color:#ffe47a;font-size:.78rem;font-weight:700;padding:5px 13px;border-radius:999px;margin-bottom:12px;letter-spacing:.3px;text-transform:uppercase}
-.fest-kicker{font-family:Orbitron,sans-serif;font-size:.88rem;letter-spacing:1.4px;color:#ffd84d;text-shadow:0 0 12px rgba(255,196,54,.6);margin:0 0 6px;text-transform:uppercase}
-.hero h1{font-size:clamp(1.75rem,3.6vw,2.65rem);margin:0 0 10px;color:#fff;line-height:1.15}
-.hero-desc{color:#d8e7de;font-size:.96rem;margin:0 0 18px;max-width:560px}
+.hero{padding:26px 20px 30px;background:radial-gradient(ellipse at 50% 0,#0a3629 0,#120b24 55%,var(--bg) 88%)}
+.fest-banner{position:relative;overflow:hidden;border-radius:22px;padding:34px 28px 30px;background:radial-gradient(circle at 14% 18%,rgba(255,204,64,.19),transparent 42%),radial-gradient(circle at 86% 20%,rgba(127,243,255,.14),transparent 40%),radial-gradient(circle at 82% 82%,rgba(37,211,102,.15),transparent 46%),linear-gradient(135deg,#041e18 0%,#083529 48%,#0a1226 100%);border:1.5px solid rgba(255,208,74,.55);box-shadow:0 18px 52px rgba(0,0,0,.6),0 0 42px rgba(16,120,86,.26),inset 0 1px 0 rgba(255,255,255,.16);display:grid;grid-template-columns:1.12fr .98fr;gap:26px;align-items:center;text-align:left}
+.fest-banner::before{content:"";position:absolute;left:18px;right:18px;top:0;height:3px;border-radius:999px;background:radial-gradient(circle,#ffe47a 0 2px,transparent 3px) 0 0/34px 3px repeat-x,radial-gradient(circle,#7ff3ff 0 2px,transparent 3px) 17px 0/34px 3px repeat-x;opacity:.75;z-index:2;pointer-events:none}
+.fest-banner::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#ffb700,#25d366,#7ff3ff,#ff2d95,#ffb700);z-index:2}
+.fest-banner>*:not(.snow-layer):not(.snow-toggle){position:relative;z-index:2}
+.snow-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1;transition:opacity .35s ease}
+.fest-banner.snow-paused .snow-layer{opacity:0}
+.snow-flake{position:absolute;top:-16px;left:var(--x,50%);width:var(--s,5px);height:var(--s,5px);border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(215,248,255,.88) 55%,rgba(127,243,255,0) 100%);opacity:0;will-change:transform,opacity}
+.snow-flake.glyph{width:auto;height:auto;border-radius:0;background:none;color:rgba(226,250,255,.78);font-size:var(--s,12px);line-height:1;text-shadow:0 0 8px rgba(127,243,255,.65)}
+@media(prefers-reduced-motion:no-preference){
+.snow-flake{animation:snowFall var(--d,13s) linear var(--dl,0s) infinite}
+.fest-banner.snow-paused .snow-flake{animation-play-state:paused}
+}
+@keyframes snowFall{
+0%{transform:translate3d(0,-12px,0);opacity:0}
+10%{opacity:var(--o,.55)}
+50%{transform:translate3d(var(--dx,16px),260px,0);opacity:var(--o,.55)}
+90%{opacity:var(--o,.45)}
+100%{transform:translate3d(calc(var(--dx,16px) * -0.5),540px,0);opacity:0}
+}
+.snow-toggle{position:absolute;top:12px;right:14px;z-index:3;background:rgba(6,22,18,.68);border:1px solid rgba(180,238,255,.28);color:#d7f4ff;border-radius:999px;padding:4px 10px;font:600 .7rem Poppins,sans-serif;cursor:pointer;backdrop-filter:blur(6px);transition:border-color .2s,background .2s,color .2s}
+.snow-toggle:hover{border-color:#7ff3ff;color:#fff;background:rgba(10,36,30,.9)}
+@media(prefers-reduced-motion:reduce){.snow-toggle{display:none}}
+.hero-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,196,54,.15);border:1px solid rgba(255,196,54,.65);color:#ffe47a;font-size:.77rem;font-weight:700;padding:5px 13px;border-radius:999px;margin-bottom:10px;letter-spacing:.3px;text-transform:uppercase;backdrop-filter:blur(4px)}
+.fest-kicker{font-family:Orbitron,sans-serif;font-size:.86rem;letter-spacing:1.4px;color:#ffd84d;text-shadow:0 0 12px rgba(255,196,54,.6);margin:0 0 6px;text-transform:uppercase}
+.hero h1{font-size:clamp(1.75rem,3.5vw,2.6rem);margin:0 0 10px;color:#fff;line-height:1.15;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero-desc{color:#d8ebe2;font-size:.95rem;margin:0 0 14px;max-width:560px}
+.hero-proof{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
+.hero-proof span{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#eef9f3;font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px)}
 .cta{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-start}
-.cta-micro{font-size:.79rem;color:#b8d4c5;margin:12px 0 0}
+.cta-micro{font-size:.78rem;color:#b8d8c9;margin:11px 0 0}
 .offer-stack{display:flex;flex-direction:column;gap:12px}
 .offer-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.offer-box{background:rgba(3,20,13,.74);border:1.5px solid rgba(255,196,54,.6);border-radius:14px;padding:14px 12px;text-align:center;box-shadow:inset 0 0 20px rgba(255,196,54,.08)}
-.offer-tag{display:inline-block;background:#ffd84d;color:#1a1000;font-size:.68rem;font-weight:700;padding:2px 8px;border-radius:999px;text-transform:uppercase;margin-bottom:4px}
-.offer-big{font-family:Orbitron,sans-serif;font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:700;color:#ffd84d;text-shadow:0 0 16px rgba(255,196,54,.55);line-height:1.1}
-.offer-sub{font-size:.76rem;color:#d6efe1;margin-top:4px}
+.offer-box{background:rgba(4,20,17,.74);border:1.5px solid rgba(255,196,54,.58);border-radius:14px;padding:13px 12px;text-align:center;box-shadow:inset 0 0 22px rgba(255,196,54,.08);backdrop-filter:blur(6px);transition:border-color .2s,transform .2s}
+.offer-box:hover{border-color:#ffd84d;transform:translateY(-2px)}
+.offer-tag{display:inline-block;background:#ffd84d;color:#1a1000;font-size:.67rem;font-weight:700;padding:2px 8px;border-radius:999px;text-transform:uppercase;margin-bottom:4px}
+.offer-big{font-family:Orbitron,sans-serif;font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:700;color:#ffd84d;text-shadow:0 0 16px rgba(255,196,54,.55);line-height:1.1}
+.offer-sub{font-size:.75rem;color:#d6efe1;margin-top:4px}
+.hero-quick{background:rgba(6,16,22,.78);border:1.5px solid rgba(127,243,255,.35);border-radius:14px;padding:12px;backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.hq-label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.77rem;font-weight:600;color:#dff8ff;margin:0 0 8px}
+.hq-label small{color:#ffd84d;font-weight:700;font-size:.7rem}
+.hq-form{display:flex;flex-direction:column;gap:8px}
+.hq-form input{background:rgba(9,7,18,.9);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:9px 12px;color:#fff;font-size:.88rem}
+.hq-form input:focus{border-color:#7ff3ff;box-shadow:0 0 0 3px rgba(127,243,255,.16)}
+.hq-actions{display:grid;grid-template-columns:1.2fr 1fr;gap:8px}
+.hq-actions .btn{padding:9px 12px;font-size:.81rem;border-radius:10px;width:100%}
 .neon-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.neon-tile{background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 14px),linear-gradient(180deg,#2d1d17,#160d0a);border:1.5px solid rgba(255,255,255,.18);border-radius:12px;padding:14px 6px;min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:transform .2s,border-color .2s;color:#fff;text-decoration:none}
-.neon-tile:hover{transform:translateY(-3px);border-color:#ffd84d}
-.neon-tile small{display:block;font-size:.66rem;color:#d0d0d0;margin-top:5px;font-family:Poppins,sans-serif;text-shadow:none}
+.neon-tile{background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 14px),linear-gradient(180deg,#261a19,#120b0c);border:1.5px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 6px;min-height:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;color:#fff;text-decoration:none}
+.neon-tile:hover{transform:translateY(-3px);border-color:#ffd84d;box-shadow:0 6px 20px rgba(255,183,0,.22)}
+.neon-tile small{display:block;font-size:.66rem;color:#d0d0d0;margin-top:4px;font-family:Poppins,sans-serif;text-shadow:none}
 /* Story-style quick category bar */
 .story-bar{display:flex;gap:16px;justify-content:center;overflow-x:auto;padding:22px 6px 4px;scrollbar-width:none}
 .story-bar::-webkit-scrollbar{display:none}
@@ -357,8 +388,9 @@ footer a:hover{color:var(--gold)}
 nav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--ln);gap:14px;align-items:flex-start}
 nav ul.open{display:flex}
 .fest-banner,.cz,.ct,.about-grid{grid-template-columns:1fr}
-.fest-banner{padding:22px 16px;text-align:center}
-.cta{justify-content:center}
+.fest-banner{padding:42px 16px 24px;text-align:center}
+.hero-proof,.cta{justify-content:center}
+.hero-quick{text-align:left}
 .hero-desc{margin-left:auto;margin-right:auto}
 .story-bar{justify-content:flex-start}
 .stage{position:static;min-height:240px}
@@ -368,6 +400,7 @@ section{padding:48px 16px}
 footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 }
 @media(max-width:540px){
+.hq-actions{grid-template-columns:1fr}
 .spec-table th,.spec-table td{display:block;width:100%}
 .spec-table th{padding-bottom:4px}
 .spec-table td{padding-top:4px}
@@ -406,32 +439,69 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <main id="top">
 <section class="hero">
 <div class="w">
-<div class="fest-banner">
+<div class="fest-banner" id="fest-banner">
+<div class="snow-layer" aria-hidden="true">
+<span class="snow-flake" style="--x:5%;--s:4px;--d:12s;--dl:-2s;--dx:14px;--o:.55"></span>
+<span class="snow-flake glyph" style="--x:11%;--s:11px;--d:16s;--dl:-7s;--dx:-16px;--o:.42">❄</span>
+<span class="snow-flake" style="--x:18%;--s:3px;--d:11s;--dl:-4s;--dx:12px;--o:.48"></span>
+<span class="snow-flake" style="--x:24%;--s:5px;--d:14s;--dl:-9s;--dx:-10px;--o:.62"></span>
+<span class="snow-flake" style="--x:31%;--s:4px;--d:13s;--dl:-1s;--dx:18px;--o:.45"></span>
+<span class="snow-flake glyph" style="--x:37%;--s:10px;--d:18s;--dl:-11s;--dx:15px;--o:.38">❄</span>
+<span class="snow-flake" style="--x:43%;--s:3px;--d:10.5s;--dl:-6s;--dx:-12px;--o:.52"></span>
+<span class="snow-flake" style="--x:49%;--s:5px;--d:15s;--dl:-3s;--dx:16px;--o:.58"></span>
+<span class="snow-flake" style="--x:55%;--s:4px;--d:12.5s;--dl:-8s;--dx:-14px;--o:.46"></span>
+<span class="snow-flake glyph" style="--x:61%;--s:12px;--d:17s;--dl:-5s;--dx:18px;--o:.42">❄</span>
+<span class="snow-flake" style="--x:67%;--s:3px;--d:11.5s;--dl:-10s;--dx:-11px;--o:.5"></span>
+<span class="snow-flake" style="--x:73%;--s:5px;--d:14.5s;--dl:-2.5s;--dx:14px;--o:.6"></span>
+<span class="snow-flake" style="--x:79%;--s:4px;--d:13.5s;--dl:-7.5s;--dx:-16px;--o:.48"></span>
+<span class="snow-flake glyph" style="--x:85%;--s:10px;--d:16.5s;--dl:-4.5s;--dx:12px;--o:.4"></span>
+<span class="snow-flake" style="--x:91%;--s:4px;--d:12s;--dl:-8.5s;--dx:-12px;--o:.55"></span>
+<span class="snow-flake" style="--x:96%;--s:3px;--d:11s;--dl:-1.5s;--dx:10px;--o:.45"></span>
+<span class="snow-flake" style="--x:28%;--s:6px;--d:19s;--dl:-13s;--dx:-18px;--o:.35"></span>
+<span class="snow-flake" style="--x:64%;--s:6px;--d:17.5s;--dl:-12s;--dx:20px;--o:.36"></span>
+</div>
+<button type="button" class="snow-toggle" id="snow-btn">❄ Pause snow</button>
 <div>
-<span class="hero-pill">🎁 First 100 Kanpur Customers · Open 24 Hours</span>
-<p class="fest-kicker">🎄 Kanpur Festive Glow Sale 2026</p>
+<span class="hero-pill">🎁 First 100 Kanpur Customers · Winter Glow Offer</span>
+<p class="fest-kicker">❄ Kanpur Festive Glow Sale 2026</p>
 <h1>Custom LED Neon Sign Maker in Kanpur — Shyam Neon Sign</h1>
-<p class="hero-desc">Handcrafted LED neon signs, commercial shop boards &amp; smart RGB neon direct from our R.K. Nagar workshop. Design live in seconds and lock your festive factory discount before the first 100 slots fill!</p>
+<p class="hero-desc">Handcrafted LED neon signs, commercial shop boards &amp; smart RGB neon direct from our R.K. Nagar workshop. Type your name or shop title and lock your festive factory discount before the first 100 slots fill!</p>
+<div class="hero-proof" aria-label="Workshop trust highlights">
+<span>⭐ 4.9★ Rated in Kanpur</span>
+<span>🏭 10+ Yrs R.K. Nagar Factory</span>
+<span>✅ 1,000+ Signs Made</span>
+<span>⚡ 1-Yr LED Warranty</span>
+</div>
 <div class="cta">
 <a class="btn gold" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20to%20claim%20the%20First%20100%20Customers%20Up%20to%2050%25%20OFF%20offer%20for%20a%20custom%20neon%20sign%20in%20Kanpur!" target="_blank" rel="noopener">💬 Claim Up to 50% OFF on WhatsApp</a>
 <a class="btn" href="#customizer">✨ Design Live</a>
 <a class="btn o" href="tel:+919305561967">📞 Call 9305561967</a>
 </div>
-<p class="cta-micro">Open 24 Hours (Mon–Sun) · Fast WhatsApp replies · Free size &amp; price quote · Pickup in R.K. Nagar or delivery across Kanpur</p>
+<p class="cta-micro">Open 24 Hours (Mon–Sun) · Reply in minutes on WhatsApp · Free size &amp; price mockup · R.K. Nagar pickup or delivery across Kanpur</p>
 </div>
 
 <div class="offer-stack">
 <div class="offer-pair">
 <div class="offer-box">
-<span class="offer-tag">First 100 Orders</span>
+<span class="offer-tag">🔥 Limited 100 Slots</span>
 <div class="offer-big">UP TO 50% OFF</div>
-<div class="offer-sub">Direct Kanpur Workshop Price</div>
+<div class="offer-sub">Direct Kanpur Factory Price</div>
 </div>
 <div class="offer-box">
 <span class="offer-tag">Free Bonus</span>
 <div class="offer-big">FREE MOCKUP</div>
 <div class="offer-sub">+ 12V Adapter &amp; SS Mount Kit</div>
 </div>
+</div>
+<div class="hero-quick">
+<div class="hq-label"><span>⚡ Instant Custom Quote</span><small>Free Mockup in 5 Mins</small></div>
+<form class="hq-form" id="hq-form">
+<input id="hq-txt" type="text" maxlength="40" aria-label="Type your name or shop name for an instant neon quote" placeholder="Type your name or shop name (e.g. Royal Cafe)...">
+<div class="hq-actions">
+<button type="submit" class="btn wa">💬 Get WhatsApp Quote</button>
+<button type="button" class="btn o" id="hq-prev">✨ Preview Glow</button>
+</div>
+</form>
 </div>
 <div class="neon-trio">
 <button type="button" class="neon-tile click-card" data-t="We Are OPEN" data-f="Pacifico" data-c="#25d366" data-cn="Lime green">
@@ -972,6 +1042,33 @@ document.querySelectorAll('.click-card').forEach(function(card){
     load({t:card.dataset.t,f:card.dataset.f,c:card.dataset.c,cn:card.dataset.cn,s:'steady',z:60});
   });
 });
+
+var snowBtn=$('snow-btn'),festBanner=$('fest-banner');
+if(snowBtn&&festBanner){
+  snowBtn.onclick=function(){
+    var paused=festBanner.classList.toggle('snow-paused');
+    snowBtn.textContent=paused?'❄ Play snow':'❄ Pause snow';
+  };
+}
+
+var hqForm=$('hq-form'),hqTxt=$('hq-txt'),hqPrev=$('hq-prev');
+if(hqForm&&hqTxt){
+  hqForm.onsubmit=function(e){
+    e.preventDefault();
+    var q=hqTxt.value.trim();
+    var text=q?'Hello Shyam Neon Sign, I want a free mockup & price quote for a custom LED neon sign with text: "'+q+'" under the First 100 Customers Up to 50% OFF offer in Kanpur!':'Hello Shyam Neon Sign, I want a free mockup & price quote for a custom LED neon sign under the First 100 Customers Up to 50% OFF offer in Kanpur!';
+    var url='https://wa.me/'+NUM+'?text='+encodeURIComponent(text);
+    if(typeof gtag==='function'){gtag('event','hero_quick_quote',{event_category:'lead',event_label:(q||'empty').slice(0,60),page_path:location.pathname})}
+    var w=window.open(url,'_blank','noopener');
+    if(!w){window.location.href=url}
+  };
+}
+if(hqPrev&&hqTxt){
+  hqPrev.onclick=function(){
+    var q=hqTxt.value.trim()||'Shyam';
+    load({t:q,f:S.f,c:S.c,cn:S.cn,s:'steady',z:60});
+  };
+}
 
 $('cf').onsubmit=function(e){
   e.preventDefault();
