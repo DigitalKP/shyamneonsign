@@ -3,11 +3,11 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://buyneonsign.in/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://buyneonsign.in/service/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://buyneonsign.in/assets/gallery/anshul-weds-karishma-heart-neon-kanpur.webp</image:loc>
       <image:title>Custom Wedding Couple Heart LED Neon Sign Handcrafted in Kanpur</image:title>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://buyneonsign.in/service/custom-neon-signs-kanpur/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://buyneonsign.in/assets/gallery/siya-pink-name-neon-sign-kanpur.webp</image:loc>
       <image:title>Siya Hot Pink Custom Name LED Neon Sign Handcrafted in Kanpur</image:title>
@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://buyneonsign.in/service/commercial-neon-signs-kanpur/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://buyneonsign.in/assets/gallery/coffee-cup-cafe-neon-sign-kanpur.webp</image:loc>
       <image:title>Coffee Cup Warm Golden Cafe LED Neon Sign in Kanpur</image:title>
@@ -131,7 +131,7 @@
   </url>
   <url>
     <loc>https://buyneonsign.in/service/rgb-neon-signs-kanpur/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://buyneonsign.in/assets/gallery/rgb-gaming-controller-neon-kanpur.webp</image:loc>
       <image:title>RGB Gaming Controller and Headset LED Neon Sign in Kanpur by Shyam Neon Sign</image:title>
@@ -167,7 +167,7 @@
   </url>
   <url>
     <loc>https://buyneonsign.in/service/diwali-neon-sign-kanpur/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://buyneonsign.in/assets/gallery/shubh-deepawali-diya-neon-kanpur.webp</image:loc>
       <image:title>Shubh Deepawali Hindi LED Neon Sign with Two Glowing Diyas in Kanpur</image:title>
@@ -207,7 +207,7 @@
   </url>
   <url>
     <loc>https://buyneonsign.in/about/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://buyneonsign.in/assets/gallery/kanpur-neon-workshop-craftsmanship.webp</image:loc>
       <image:title>Shyam Neon Sign Workshop Craftsmanship on 5mm Acrylic in R.K. Nagar Kanpur</image:title>
@@ -231,6 +231,34 @@
   </url>
   <url>
     <loc>https://buyneonsign.in/contact/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://buyneonsign.in/service/christmas-new-year-neon-signs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://buyneonsign.in/assets/gallery/merry-christmas-multicolor-neon-kanpur.webp</image:loc>
+      <image:title>Merry Christmas Multicolor LED Neon Sign Buy Rent Bulk India and Kanpur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://buyneonsign.in/assets/gallery/merry-christmas-wood-wall-neon-kanpur.webp</image:loc>
+      <image:title>Merry Christmas Reindeer Wall LED Neon Sign for Cafe and Home Decor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://buyneonsign.in/assets/gallery/rgb-happy-new-year-party-neon-kanpur.webp</image:loc>
+      <image:title>Happy New Year 2027 Party Backdrop LED Neon Sign Buy or Rent</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://buyneonsign.in/assets/gallery/coffee-cup-cafe-neon-sign-kanpur.webp</image:loc>
+      <image:title>Coffee Cup Warm Golden LED Neon Sign for Christmas Winter Cafe Decor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://buyneonsign.in/assets/gallery/cheers-bar-lounge-neon-kanpur.webp</image:loc>
+      <image:title>Cheers Party and Lounge LED Neon Sign for New Year Eve Events</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://buyneonsign.in/assets/gallery/bar-cocktail-lounge-neon-kanpur.webp</image:loc>
+      <image:title>Cocktail Glass LED Neon Sign for Cafe Bar and NYE Party Decor</image:title>
+    </image:image>
   </url>
 </urlset>
