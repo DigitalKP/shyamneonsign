@@ -342,13 +342,32 @@ body.snow-paused .snow-flake{animation-play-state:paused}
 .neon-tile{background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 14px),linear-gradient(180deg,#2a1218,#12070c);border:1.5px solid rgba(255,210,190,.2);border-radius:12px;padding:12px 6px;min-height:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;color:#fff;text-decoration:none}
 .neon-tile:hover{transform:translateY(-3px);border-color:#ffd84d;box-shadow:0 6px 20px rgba(255,60,90,.28)}
 .neon-tile small{display:block;font-size:.66rem;color:#e2ccd4;margin-top:4px;font-family:Poppins,sans-serif;text-shadow:none}
-/* Story-style quick category bar */
-.story-bar{display:flex;gap:16px;justify-content:center;overflow-x:auto;padding:22px 6px 4px;scrollbar-width:none}
-.story-bar::-webkit-scrollbar{display:none}
-.story-item{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;flex:0 0 auto;width:78px;cursor:pointer;background:none;border:0;color:var(--tx);font:inherit;padding:0}
-.story-ring{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#1b122b,#07050c);border:2px solid var(--ring,#ff2d95);box-shadow:0 0 16px rgba(255,45,149,.32);font-size:1.35rem;transition:transform .2s,box-shadow .2s}
-.story-item:hover .story-ring{transform:scale(1.08);box-shadow:0 0 22px var(--ring,#ff2d95)}
-.story-item span{font-size:.76rem;color:#e5ddf5;font-weight:600;white-space:nowrap}
+/* Real-photo glowing neon auto-scroll story showcase */
+.story-showcase{margin-top:26px}
+.story-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;padding:0 4px}
+.story-head span{font-size:.82rem;font-weight:700;color:#ffe47a;letter-spacing:.25px}
+.story-ctrl{background:rgba(255,255,255,.06);border:1px solid var(--ln);color:#e7def7;border-radius:999px;padding:4px 11px;font:600 .72rem Poppins,sans-serif;cursor:pointer;transition:border-color .2s,color .2s}
+.story-ctrl:hover{border-color:#ffd84d;color:#fff}
+.story-marquee{position:relative;overflow:hidden;padding:12px 0 6px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.story-track{display:flex;width:max-content;will-change:transform}
+.story-set{display:flex;gap:20px;padding-right:20px}
+@media(prefers-reduced-motion:no-preference){
+.story-track{animation:storyScroll 30s linear infinite}
+.story-marquee:hover .story-track,.story-marquee:focus-within .story-track,.story-showcase.story-paused .story-track{animation-play-state:paused}
+}
+@media(prefers-reduced-motion:reduce){
+.story-ctrl{display:none}
+.story-marquee{overflow-x:auto;scrollbar-width:none;-webkit-mask-image:none;mask-image:none}
+.story-marquee::-webkit-scrollbar{display:none}
+}
+@keyframes storyScroll{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-50%,0,0)}}
+.story-item{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;flex:0 0 auto;width:96px;cursor:pointer;background:none;border:0;color:var(--tx);font:inherit;padding:2px 0;position:relative}
+.story-ring{position:relative;width:82px;height:82px;border-radius:50%;padding:3px;background:conic-gradient(from 0deg,var(--ring,#ff2d95),#fff,var(--ring,#ff2d95),#ffd84d,var(--ring,#ff2d95));box-shadow:0 0 18px color-mix(in srgb,var(--ring,#ff2d95) 55%,transparent);transition:transform .25s ease,box-shadow .25s ease}
+.story-ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2.5px solid #09070f;display:block;background:#07050c}
+.story-badge{position:absolute;top:-5px;right:-4px;background:linear-gradient(135deg,#ff2d95,#ff8a1f);color:#fff;font-size:.58rem;font-weight:700;padding:2px 6px;border-radius:999px;border:1.5px solid #09070f;letter-spacing:.25px;text-transform:uppercase;box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.story-item:hover .story-ring{transform:scale(1.1) translateY(-3px);box-shadow:0 0 28px var(--ring,#ff2d95)}
+.story-item span.story-lbl{font-size:.77rem;color:#f3eefc;font-weight:600;white-space:nowrap;text-align:center}
+.story-item:hover span.story-lbl{color:#ffd84d}
 .tr{display:flex;gap:10px 18px;justify-content:center;flex-wrap:wrap;margin-top:16px;color:var(--mu);font-size:.84rem}
 .tr span{background:rgba(255,255,255,.04);border:1px solid var(--ln);padding:5px 12px;border-radius:999px}
 .alt{background:var(--bg2)}
@@ -697,17 +716,28 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 </div>
 </div>
 
-<nav class="story-bar" aria-label="Quick Neon Categories">
-<a class="story-item" href="service/"><div class="story-ring" style="--ring:#ffd84d">✨</div><span>All Services</span></a>
-<a class="story-item" href="service/custom-neon-signs-kanpur/"><div class="story-ring" style="--ring:#ff2d95">💖</div><span>Custom Name</span></a>
-<a class="story-item" href="service/commercial-neon-signs-kanpur/"><div class="story-ring" style="--ring:#2d9bff">🏪</div><span>Shop Board</span></a>
-<button type="button" class="story-item click-card" data-t="Merry Christmas" data-f="Pacifico" data-c="#ff2b3a" data-cn="Red"><div class="story-ring" style="--ring:#ff2b3a">🎄</div><span>Christmas</span></button>
-<a class="story-item" href="service/rgb-neon-signs-kanpur/"><div class="story-ring" style="--ring:#a855f7">🎮</div><span>RGB Gaming</span></a>
-<button type="button" class="story-item click-card" data-t="श्री श्याम" data-f="Pacifico" data-c="#ffe629" data-cn="Yellow"><div class="story-ring" style="--ring:#ffe629">🕉️</div><span>Mandir</span></button>
-<button type="button" class="story-item click-card" data-t="Coffee &amp; Chill" data-f="Pacifico" data-c="#ff8a1f" data-cn="Orange"><div class="story-ring" style="--ring:#ff8a1f">☕</div><span>Cafe</span></button>
-<button type="button" class="story-item click-card" data-t="HUSTLE" data-f="Bebas Neue" data-c="#7ff3ff" data-cn="Ice blue"><div class="story-ring" style="--ring:#7ff3ff">💪</div><span>Gym</span></button>
-<a class="story-item" href="service/diwali-neon-sign-kanpur/"><div class="story-ring" style="--ring:#ffb700">🪔</div><span>Diwali</span></a>
+<div class="story-showcase" id="story-showcase">
+<div class="story-head">
+<span>✨ Real Glowing Neon Categories · Hover to Pause, Tap to Preview Live</span>
+<button type="button" class="story-ctrl" id="story-btn">⏸ Pause</button>
+</div>
+<nav class="story-marquee" aria-label="Quick Neon Categories">
+<div class="story-track" id="story-track">
+<div class="story-set" id="story-set">
+<a class="story-item" href="service/"><div class="story-ring" style="--ring:#ffd84d"><img src="assets/gallery/thumbs/rgb-good-vibes-only-neon-kanpur.webp" width="480" height="480" loading="lazy" decoding="async" alt="All LED Neon Sign Services"><span class="story-badge">50% OFF</span></div><span class="story-lbl">All Services</span></a>
+<a class="story-item" href="service/custom-neon-signs-kanpur/"><div class="story-ring" style="--ring:#ff2d95"><img src="assets/gallery/thumbs/siya-pink-name-neon-sign-kanpur.webp" width="480" height="640" loading="lazy" decoding="async" alt="Custom Name LED Neon Signs"><span class="story-badge">Hot</span></div><span class="story-lbl">Custom Name</span></a>
+<a class="story-item" href="service/commercial-neon-signs-kanpur/"><div class="story-ring" style="--ring:#2d9bff"><img src="assets/gallery/thumbs/shakti-studio-shop-neon-board-kanpur.webp" width="480" height="360" loading="lazy" decoding="async" alt="Commercial Shop Board Neon Signs"><span class="story-badge">B2B</span></div><span class="story-lbl">Shop Board</span></a>
+<button type="button" class="story-item click-card" data-t="Merry Christmas" data-f="Pacifico" data-c="#ff2b3a" data-cn="Red"><div class="story-ring" style="--ring:#ff2b3a"><img src="assets/gallery/thumbs/merry-christmas-multicolor-neon-kanpur.webp" width="480" height="320" loading="lazy" decoding="async" alt="Merry Christmas Neon Sign"><span class="story-badge">New</span></div><span class="story-lbl">Christmas</span></button>
+<button type="button" class="story-item click-card" data-t="Happy New Year" data-f="Pacifico" data-c="#7ff3ff" data-cn="Ice blue"><div class="story-ring" style="--ring:#7ff3ff"><img src="assets/gallery/thumbs/rgb-happy-new-year-party-neon-kanpur.webp" width="480" height="480" loading="lazy" decoding="async" alt="Happy New Year 2027 Neon Sign"><span class="story-badge">2027</span></div><span class="story-lbl">New Year</span></button>
+<a class="story-item" href="service/rgb-neon-signs-kanpur/"><div class="story-ring" style="--ring:#a855f7"><img src="assets/gallery/thumbs/rgb-gaming-controller-neon-kanpur.webp" width="480" height="320" loading="lazy" decoding="async" alt="RGB Smart Gaming Neon Signs"><span class="story-badge">RGB</span></div><span class="story-lbl">RGB Gaming</span></a>
+<button type="button" class="story-item click-card" data-t="Better Together" data-f="Sacramento" data-c="#ff2d95" data-cn="Hot pink"><div class="story-ring" style="--ring:#ff6ec7"><img src="assets/gallery/thumbs/anshul-weds-karishma-heart-neon-kanpur.webp" width="480" height="640" loading="lazy" decoding="async" alt="Wedding Couple Heart Neon Sign"></div><span class="story-lbl">Wedding</span></button>
+<button type="button" class="story-item click-card" data-t="श्री श्याम" data-f="Pacifico" data-c="#ffe629" data-cn="Yellow"><div class="story-ring" style="--ring:#ffe629"><img src="assets/gallery/thumbs/shri-shyam-kripa-kunj-mandir-neon-kanpur.webp" width="480" height="360" loading="lazy" decoding="async" alt="Mandir Devotional LED Neon Sign"></div><span class="story-lbl">Mandir</span></button>
+<button type="button" class="story-item click-card" data-t="Coffee &amp; Chill" data-f="Pacifico" data-c="#ff8a1f" data-cn="Orange"><div class="story-ring" style="--ring:#ff8a1f"><img src="assets/gallery/thumbs/coffee-cup-cafe-neon-sign-kanpur.webp" width="480" height="320" loading="lazy" decoding="async" alt="Cafe &amp; Bar LED Neon Sign"></div><span class="story-lbl">Cafe &amp; Bar</span></button>
+<a class="story-item" href="service/diwali-neon-sign-kanpur/"><div class="story-ring" style="--ring:#ffb700"><img src="assets/gallery/thumbs/shubh-deepawali-diya-neon-kanpur.webp" width="480" height="320" loading="lazy" decoding="async" alt="Diwali Festive LED Neon Signs"></div><span class="story-lbl">Diwali</span></a>
+</div>
+</div>
 </nav>
+</div>
 
 <div class="tr">
 <span>Custom Name &amp; Wedding Signs</span>
@@ -1257,6 +1287,21 @@ function load(o){
       setTimeout(function(){stg.style.transform='scale(1)';stg.style.boxShadow='none'},450);
     }
   }
+}
+
+var storyTrack=$('story-track'),storySet=$('story-set'),storyBox=$('story-showcase'),storyBtn=$('story-btn');
+if(storyTrack&&storySet&&window.matchMedia&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  var clone=storySet.cloneNode(true);
+  clone.removeAttribute('id');
+  clone.setAttribute('aria-hidden','true');
+  clone.querySelectorAll('a,button').forEach(function(el){el.setAttribute('tabindex','-1')});
+  storyTrack.appendChild(clone);
+}
+if(storyBtn&&storyBox){
+  storyBtn.onclick=function(){
+    var paused=storyBox.classList.toggle('story-paused');
+    storyBtn.textContent=paused?'▶ Scroll':'⏸ Pause';
+  };
 }
 
 document.querySelectorAll('.click-card').forEach(function(card){
