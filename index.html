@@ -262,15 +262,29 @@ nav a:hover,nav a.active{color:#fff;font-weight:600}
 .cd-sep{color:#ffd84d;font-weight:700;font-size:.9rem}
 .nye-lock{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#ffe266,#ff9f1c);color:#1f0a00;font-weight:700;font-size:.78rem;padding:8px 14px;border-radius:999px;text-decoration:none;box-shadow:0 0 16px rgba(255,208,74,.65);transition:transform .2s}
 .nye-lock:hover{transform:translateY(-2px)}
-.fest-banner{position:relative;overflow:hidden;border-radius:22px;padding:24px 24px 22px;background:radial-gradient(circle at 14% 18%,rgba(255,45,149,.28),transparent 44%),radial-gradient(circle at 86% 18%,rgba(0,245,212,.22),transparent 42%),radial-gradient(circle at 52% 96%,rgba(255,204,70,.16),transparent 46%),linear-gradient(135deg,#0d0720 0%,#1f0a3a 42%,#120926 76%,#070c1e 100%);border:1.5px solid rgba(127,243,255,.52);box-shadow:0 20px 60px rgba(0,0,0,.7),0 0 46px rgba(255,45,149,.24),0 0 36px rgba(0,245,212,.16),inset 0 1px 0 rgba(255,255,255,.16);display:grid;grid-template-columns:1.02fr 1.04fr;gap:22px;align-items:center;text-align:left}
+.fest-banner{position:relative;overflow:hidden;border-radius:22px;padding:42px 24px 24px;background:radial-gradient(circle at 14% 18%,rgba(255,45,149,.28),transparent 44%),radial-gradient(circle at 86% 18%,rgba(0,245,212,.22),transparent 42%),radial-gradient(circle at 52% 96%,rgba(255,204,70,.16),transparent 46%),linear-gradient(135deg,#0d0720 0%,#1f0a3a 42%,#120926 76%,#070c1e 100%);border:1.5px solid rgba(127,243,255,.52);box-shadow:0 20px 60px rgba(0,0,0,.7),0 0 46px rgba(255,45,149,.24),0 0 36px rgba(0,245,212,.16),inset 0 1px 0 rgba(255,255,255,.16);display:grid;grid-template-columns:1.02fr 1.04fr;gap:22px;align-items:start;text-align:left}
 .fest-banner::before{content:"";position:absolute;left:18px;right:18px;top:0;height:3px;border-radius:999px;background:radial-gradient(circle,#7ff3ff 0 2px,transparent 3px) 0 0/36px 3px repeat-x,radial-gradient(circle,#ff2d95 0 2px,transparent 3px) 12px 0/36px 3px repeat-x,radial-gradient(circle,#ffd84d 0 2px,transparent 3px) 24px 0/36px 3px repeat-x;opacity:.92;z-index:2;pointer-events:none}
 .fest-banner::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#ff2d95,#ffd84d,#00f5d4,#b45cff,#ff2d95);z-index:2}
 .fest-banner>*:not(.fw-canvas):not(.fw-toggle){position:relative;z-index:2}
 .fw-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:4;mix-blend-mode:screen;opacity:.95;transition:opacity .35s ease}
 body.fw-paused .fw-canvas{opacity:0}
-.fw-toggle{position:absolute;top:10px;right:12px;z-index:5;background:rgba(12,7,28,.82);border:1px solid rgba(127,243,255,.45);color:#dff8ff;border-radius:999px;padding:4px 11px;font:600 .7rem Poppins,sans-serif;cursor:pointer;backdrop-filter:blur(6px);transition:border-color .2s,background .2s,color .2s}
+.fw-toggle{position:absolute;top:10px;right:18px;z-index:5;background:rgba(12,7,28,.86);border:1px solid rgba(127,243,255,.45);color:#dff8ff;border-radius:999px;padding:4px 12px;font:600 .7rem Poppins,sans-serif;cursor:pointer;backdrop-filter:blur(6px);white-space:nowrap;transition:border-color .2s,background .2s,color .2s}
 .fw-toggle:hover{border-color:#ff2d95;color:#fff;background:rgba(46,12,56,.92)}
 @media(prefers-reduced-motion:reduce){.fw-toggle,.fw-canvas{display:none}}
+.nye-duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.nye-pic{position:relative;border-radius:14px;overflow:hidden;border:1.5px solid rgba(127,243,255,.45);background:#070410;padding:0;cursor:pointer;text-align:left;box-shadow:0 10px 26px rgba(0,0,0,.55);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.nye-pic:hover{transform:translateY(-3px);border-color:#ffd84d;box-shadow:0 12px 30px rgba(255,45,149,.35)}
+.nye-pic img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
+.nye-pic-cap{padding:8px 10px;background:linear-gradient(180deg,#120922,#090512)}
+.nye-pic-cap strong{display:block;font-size:.78rem;color:#fff;line-height:1.2}
+.nye-pic-cap small{display:block;font-size:.68rem;color:#7ff3ff;margin-top:2px}
+.nye-perks{display:flex;flex-wrap:wrap;gap:7px}
+.nye-perks span{background:rgba(255,255,255,.07);border:1px solid rgba(255,208,74,.35);color:#ffe9a8;font-size:.73rem;font-weight:600;padding:5px 10px;border-radius:999px}
+.nye-cta-box{background:rgba(12,6,26,.84);border:1.5px solid rgba(255,208,74,.52);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:9px;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.nye-cta-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.82rem;font-weight:700;color:#fff}
+.nye-cta-head small{color:#7ff3ff;font-size:.72rem;font-weight:600}
+.nye-cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.nye-cta-grid .btn{padding:10px 12px;font-size:.82rem;border-radius:11px;width:100%}
 .hero-visual{position:relative;border-radius:16px;overflow:hidden;border:1.5px solid rgba(255,45,149,.55);background:#080512;box-shadow:0 14px 42px rgba(0,0,0,.68),0 0 34px rgba(255,45,149,.28),0 0 24px rgba(0,245,212,.18);margin-bottom:12px;aspect-ratio:16/11}
 .hero-visual img.hv-main{width:100%;height:100%;object-fit:cover;object-position:center 16%;display:block}
 .hero-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,4,18,.22) 0%,transparent 30%,rgba(9,5,20,.78) 100%);pointer-events:none}
@@ -499,7 +513,7 @@ section{padding:48px 16px}
 footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 }
 @media(max-width:540px){
-.hq-actions,.tech-strip{grid-template-columns:1fr}
+.hq-actions,.tech-strip,.nye-duo,.nye-cta-grid{grid-template-columns:1fr}
 .eq-row{grid-template-columns:1fr}
 .eq-plus{margin:-4px 0}
 .spec-table th,.spec-table td{display:block;width:100%}
@@ -606,7 +620,7 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <span class="xmas-script">Cheers to 2027</span>
 <p class="fest-kicker">🎆 Happy New Year Mega Glow Sale</p>
 </div>
-<h1>Light Up 2027 — India's No. 1 High-End LED Neon Sign Maker</h1>
+<h1>Light Up 2027 — India's No. 1 High-End LED Neon Sign Maker (Kanpur &amp; Pan-India)</h1>
 <p class="hero-desc">Handcrafted 2nd-Gen silicone LED neon signs for homes, NYE parties, cafes, clubs &amp; businesses — direct from our R.K. Nagar, Kanpur studio with Pan-India delivery &amp; party rentals.</p>
 <div class="hero-proof" aria-label="Brand trust highlights">
 <span>⭐ 4.9★ Rated</span>
@@ -619,7 +633,7 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <div class="offer-stack">
 <div class="eq-row">
 <div class="offer-box pink-box">
-<span class="offer-tag">🔥 NYE Deal</span>
+<span class="offer-tag">🔥 NYE Clearance Deal</span>
 <div class="offer-big">UP TO 50% OFF</div>
 <div class="offer-sub">Factory Direct · Free 12V Kit</div>
 </div>
@@ -630,36 +644,40 @@ footer{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
 <div class="offer-sub">Book for New Year's Eve Party</div>
 </div>
 </div>
-<div class="hero-quick">
-<div class="hq-label"><span>⚡ Instant 2027 Quote</span><small>Free Mockup in 5 Mins</small></div>
-<div class="hq-modes" id="hq-modes" role="group" aria-label="Choose order type">
-<button type="button" data-m="Buy Direct (Up to 50% OFF)" aria-pressed="true">🛒 Buy 50% OFF</button>
-<button type="button" data-m="NYE Party Rental" aria-pressed="false">🎉 NYE Rent</button>
-<button type="button" data-m="Bulk Wholesale (5+ Pcs)" aria-pressed="false">📦 Bulk 5+</button>
+
+<div class="nye-duo" aria-label="New Year 2027 glowing neon showcase">
+<button type="button" class="nye-pic click-card" data-t="Cheers to 2027" data-f="Pacifico" data-c="#ff2d95" data-cn="Hot pink">
+<img src="assets/gallery/thumbs/cheers-bar-lounge-neon-kanpur.webp" width="480" height="360" decoding="async" alt="Cheers to 2027 Glowing LED Neon Sign for New Year Parties and Lounges">
+<div class="nye-pic-cap">
+<strong>🥂 Cheers to 2027 Neon</strong>
+<small>Up to 50% OFF · Tap to Design →</small>
 </div>
-<form class="hq-form" id="hq-form">
-<input id="hq-txt" type="text" maxlength="40" aria-label="Type your 2027 text, name or cafe name for an instant neon quote" placeholder="Type your 2027 text, name or cafe name...">
-<div class="bgt-box">
-<div class="bgt-top">
-<span class="bgt-title"><span class="bgt-new">✨ New</span> Your Budget Meter</span>
-<span class="bgt-val" id="hq-bgt-val">₹1,500</span>
+</button>
+<button type="button" class="nye-pic click-card" data-t="Let's Party 2027" data-f="Pacifico" data-c="#7ff3ff" data-cn="Ice blue">
+<img src="assets/gallery/thumbs/bar-cocktail-lounge-neon-kanpur.webp" width="480" height="320" decoding="async" alt="New Year Eve Cocktail Bar and Cafe LED Neon Sign">
+<div class="nye-pic-cap">
+<strong>🍸 NYE Cafe &amp; Club Neon</strong>
+<small>Buy, Rent or Bulk · Tap to Design →</small>
 </div>
-<p class="bgt-sub">Hassle-free! Tell us your budget (₹500 – ₹5,000) — we manage the best high-end 2027 neon for your price.</p>
-<input class="bgt-range" id="hq-bgt" type="range" min="500" max="5000" step="100" value="1500" aria-label="Select your budget from 500 to 5000 rupees">
-<div class="bgt-ticks"><span>₹500</span><span>₹1.5k</span><span>₹3k</span><span>₹5,000</span></div>
-<div class="bgt-chips" data-bgt-chips>
-<button type="button" data-v="500" aria-pressed="false">₹500</button>
-<button type="button" data-v="1000" aria-pressed="false">₹1,000</button>
-<button type="button" data-v="1500" aria-pressed="true">₹1,500</button>
-<button type="button" data-v="2500" aria-pressed="false">₹2,500</button>
-<button type="button" data-v="5000" aria-pressed="false">₹5,000</button>
+</button>
 </div>
+
+<div class="nye-perks">
+<span>⚡ 35 Thin Neon Fonts</span>
+<span>💰 ₹500–₹5,000 Budget Meter</span>
+<span>📦 Bulk 5+ Factory Rates</span>
 </div>
-<div class="hq-actions">
-<button type="submit" class="btn wa" id="hq-submit">💬 Order on WhatsApp →</button>
-<button type="button" class="btn o" id="hq-prev">✨ Preview Glow</button>
+
+<div class="nye-cta-box">
+<div class="nye-cta-head">
+<span>🎆 Ready to Light Up 2027?</span>
+<small>Free Mockup in 5 Mins</small>
 </div>
-</form>
+<a class="btn gold" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20to%20claim%20the%20New%20Year%202027%20Up%20to%2050%25%20OFF%20Factory-Direct%20Neon%20Sign%20Offer!" target="_blank" rel="noopener" style="width:100%;padding:12px 16px;font-size:.92rem">💬 Claim Up to 50% OFF on WhatsApp →</a>
+<div class="nye-cta-grid">
+<a class="btn" href="#customizer">✨ Design Live (35 Fonts &amp; Sizes)</a>
+<a class="btn o" href="service/christmas-new-year-neon-signs/">🎉 Rent / Bulk 2027 →</a>
+</div>
 </div>
 </div>
 </div>
