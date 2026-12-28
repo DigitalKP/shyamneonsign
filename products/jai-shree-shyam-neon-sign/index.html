@@ -177,23 +177,39 @@ nav a:hover,nav a.active{color:#fff;font-weight:600}
 .trust-micro span{background:rgba(255,255,255,.05);border:1px solid var(--ln);border-radius:999px;padding:4px 11px}
 /* Live Configurator Card */
 .card{background:var(--bg2);border:1.5px solid rgba(255,212,71,.52);border-radius:18px;padding:20px;box-shadow:0 16px 44px rgba(0,0,0,.5)}
-.stage{border-radius:14px;min-height:155px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 14px;text-align:center;border:1px solid rgba(255,255,255,.12);margin-bottom:12px;background:radial-gradient(circle at 50% 45%,#311805,#08050d)}
-.stage.bg-wood{background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 34px),linear-gradient(180deg,#2c1b10,#110906)}
-.stage.bg-dark{background:radial-gradient(circle at 50% 50%,#1d1133,#06050c)}
-#pv{line-height:1.2;word-break:break-word;max-width:100%}
-.stage-sub{margin-top:8px;font-size:.73rem;color:#ffe6a3;background:rgba(0,0,0,.64);padding:3px 10px;border-radius:999px}
-.lb{display:block;font-weight:600;font-size:.81rem;margin:10px 0 6px;color:#f3ebff}
-.ch{display:flex;flex-wrap:wrap;gap:6px}
-.ch button{background:#090614;color:#d6cce8;border:1px solid var(--ln);border-radius:999px;padding:6px 11px;font:600 .75rem Poppins,sans-serif;cursor:pointer}
-.ch button[aria-pressed="true"]{background:rgba(255,212,71,.18);border-color:var(--gold);color:#fff}
-.sw{display:flex;flex-wrap:wrap;gap:8px}
-.sw button{width:28px;height:28px;border-radius:50%;border:2px solid transparent;cursor:pointer}
+.stage{border-radius:14px;min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 14px;text-align:center;border:1px solid rgba(255,255,255,.12);margin-bottom:10px;transition:transform .25s,box-shadow .25s}
+.stage.dark{background:radial-gradient(circle at 50% 45%,#311805,#08050d)}
+.stage.wall{background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 34px),linear-gradient(180deg,#2c1b10,#110906)}
+.stage.light{background:linear-gradient(180deg,#d8dce6,#bfc6d4)}
+#pv{line-height:1.18;word-break:break-word;white-space:pre-line;max-width:100%}
+@keyframes fl{0%,19%,21%,23%,25%,54%,56%,100%{opacity:1}20%,24%,55%{opacity:.45}}
+.stage-sub{margin-top:10px;font-size:.73rem;color:#ffe6a3;background:rgba(0,0,0,.68);padding:4px 11px;border-radius:999px}
+.lb,label.lb{display:block;font-weight:700;font-size:.84rem;margin:13px 0 6px;color:#fff}
+textarea{width:100%;background:#090614;color:#fff;border:1px solid var(--ln);border-radius:10px;padding:10px 12px;font:inherit;font-size:.94rem;resize:vertical}
+textarea:focus{border-color:var(--pk);outline:none}
+.note{font-size:.76rem;color:var(--mu);margin:5px 0 0}
+.ch{display:flex;flex-wrap:wrap;gap:7px}
+.ch button{background:#0b0816;color:#dfd6f2;border:1px solid var(--ln);border-radius:999px;padding:7px 13px;font:600 .78rem Poppins,sans-serif;cursor:pointer;transition:all .15s}
+.ch button:hover{border-color:var(--pk);color:#fff}
+.ch button[aria-pressed="true"]{background:rgba(255,45,149,.18);border-color:var(--pk);color:#fff}
+.sw{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.sw button{width:32px;height:32px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:transform .15s}
+.sw button:hover{transform:scale(1.1)}
 .sw button[aria-pressed="true"]{border-color:#fff;outline:2px solid currentColor;outline-offset:2px}
-.bgt-box{background:linear-gradient(135deg,rgba(255,212,71,.13),rgba(255,45,149,.1));border:1.5px solid rgba(255,212,71,.65);border-radius:12px;padding:11px 12px;margin-top:12px}
-.bgt-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px}
+.bgt-box{background:linear-gradient(135deg,rgba(255,212,71,.13),rgba(255,45,149,.1));border:1.5px solid rgba(255,212,71,.65);border-radius:12px;padding:12px 13px;margin-top:14px}
+.bgt-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.bgt-title{display:flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;color:#fff6e0}
+.bgt-new{background:linear-gradient(135deg,#ff2d95,#ff8a1f);color:#fff;font-size:.62rem;font-weight:700;padding:2px 7px;border-radius:999px;text-transform:uppercase}
 .bgt-val{font-family:Orbitron,sans-serif;font-size:1rem;color:var(--gold);background:rgba(10,5,18,.9);border:1px solid rgba(255,212,71,.68);padding:2px 10px;border-radius:999px}
+.bgt-sub{font-size:.73rem;color:#f2dce4;margin:0 0 7px;line-height:1.35}
 .bgt-range{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:999px;background:linear-gradient(90deg,#ffd447 var(--p,22%),rgba(255,255,255,.18) var(--p,22%));cursor:pointer}
 .bgt-range::-webkit-slider-thumb{-webkit-appearance:none;width:19px;height:19px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#ffd447 55%,#ff9f1c 100%);border:2px solid #fff;cursor:pointer}
+.bgt-ticks{display:flex;justify-content:space-between;font-size:.66rem;color:#dfcad2;margin-top:4px;font-weight:600}
+.bgt-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.bgt-chips button{background:rgba(10,5,18,.86);border:1px solid rgba(255,212,71,.35);color:#f2dce4;border-radius:999px;padding:3px 10px;font:600 .71rem Poppins,sans-serif;cursor:pointer}
+.bgt-chips button[aria-pressed="true"],.bgt-chips button:hover{background:rgba(255,212,71,.22);border-color:var(--gold);color:#fff}
+.cz-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.cz-row .btn.wa{flex:1}
 /* Social Proof & Value Sections */
 .proof-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .quote-box{background:var(--bg);border:1px solid var(--ln);border-radius:14px;padding:18px}
@@ -274,46 +290,79 @@ footer{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
 </div>
 </div>
 
-<div class="card">
-<div class="stage" id="st" role="img" aria-label="Live Jai Shree Shyam LED neon preview">
+<div class="card" id="customizer">
+<div class="stage dark" id="stage" role="img" aria-label="Live Jai Shree Shyam LED neon preview">
 <div id="pv">Jai Shree Shyam</div>
-<div class="stage-sub" id="sub">24" × 12" Medium · Warm Gold · Budget: ₹1,500</div>
+<div class="stage-sub" id="pvm">Size: Medium (24" × 18") · Indoor 5mm Clear Acrylic · Budget: ₹1,500</div>
+</div>
+<div class="ch" id="bgs" style="margin-bottom:10px" role="group" aria-label="Preview background">
+<button type="button" data-bg="dark" aria-pressed="true">Dark room</button>
+<button type="button" data-bg="wall" aria-pressed="false">Wall</button>
+<button type="button" data-bg="light" aria-pressed="false">Daylight</button>
 </div>
 
-<span class="lb" style="margin-top:0">1. Choose Script Style:</span>
-<div class="ch" id="sc">
-<button type="button" data-t="Jai Shree Shyam" data-f="Pacifico" aria-pressed="true">Jai Shree Shyam (Script)</button>
-<button type="button" data-t="JAI SHREE SHYAM" data-f="Bebas Neue" aria-pressed="false">JAI SHREE SHYAM (Bold)</button>
-<button type="button" data-t="जय श्री श्याम" data-f="Poppins" aria-pressed="false">जय श्री श्याम (Hindi)</button>
+<div class="ch" id="presets" style="margin-bottom:8px" role="group" aria-label="Quick text presets">
+<button type="button" data-t="Jai Shree Shyam" aria-pressed="true">Jai Shree Shyam</button>
+<button type="button" data-t="जय श्री श्याम" aria-pressed="false">जय श्री श्याम</button>
+<button type="button" data-t="Shyam Baba" aria-pressed="false">Shyam Baba</button>
 </div>
 
-<span class="lb">2. Pick Glow Colour:</span>
-<div class="sw" id="sw" role="group" aria-label="Neon glow colour"></div>
+<label class="lb" for="tx" style="margin-top:4px">Your text (name, shop name, letters, quote)</label>
+<textarea id="tx" rows="2" maxlength="60">Jai Shree Shyam</textarea>
+<div class="note"><span id="cnt">15</span>/60 characters. Press Enter for a new line.</div>
 
-<span class="lb">3. Size &amp; Wall Preview:</span>
-<div class="ch" id="sz">
-<button type="button" data-sz='18" × 10" Compact' aria-pressed="false">18" × 10" Home</button>
-<button type="button" data-sz='24" × 12" Medium' aria-pressed="true">24" × 12" Standard</button>
-<button type="button" data-sz='36" × 16" Shop / Hall' aria-pressed="false">36" × 16" Large</button>
+<span class="lb">Font (35 thin neon styles)</span>
+<div id="fn-picker"></div>
+
+<span class="lb">Neon colour</span>
+<div class="sw" id="sw" role="group" aria-label="Neon colour"></div>
+
+<span class="lb">Glow pattern / style</span>
+<div class="ch" id="st" role="group" aria-label="Glow pattern">
+<button type="button" data-s="steady" aria-pressed="true">Steady glow</button>
+<button type="button" data-s="flicker" aria-pressed="false">Flicker</button>
+<button type="button" data-s="outline" aria-pressed="false">Outline tube</button>
 </div>
-<div class="ch" id="bgs" style="margin-top:6px">
-<button type="button" data-bg="" aria-pressed="true">Warm Wall</button>
-<button type="button" data-bg="bg-wood" aria-pressed="false">Wood Panel</button>
-<button type="button" data-bg="bg-dark" aria-pressed="false">Evening Room</button>
+
+<span class="lb">Board size (Width × Height)</span>
+<div class="ch" id="bsz" role="group" aria-label="Board size">
+<button type="button" data-bsz='Compact (18" × 12")' aria-pressed="false">18" × 12" Compact</button>
+<button type="button" data-bsz='Medium (24" × 18")' aria-pressed="true">24" × 18" Medium</button>
+<button type="button" data-bsz='Large (36" × 24")' aria-pressed="false">36" × 24" Large</button>
+<button type="button" data-bsz="Custom Size" aria-pressed="false">Custom Size</button>
+</div>
+
+<span class="lb">Placement / Build</span>
+<div class="ch" id="bld" role="group" aria-label="Placement and build">
+<button type="button" data-bld="Indoor 5mm Clear Acrylic" aria-pressed="true">Indoor Acrylic</button>
+<button type="button" data-bld="Outdoor Waterproof (IP65)" aria-pressed="false">Outdoor Waterproof (IP65)</button>
 </div>
 
 <div class="bgt-box">
 <div class="bgt-top">
-<label for="bgt" style="font-size:.8rem;font-weight:700;color:#fff6e0">4. Your Budget Meter (₹500 – ₹5,000)</label>
+<label for="bgt" class="bgt-title" style="margin:0"><span class="bgt-new">New Feature</span> Your Budget Meter</label>
 <span class="bgt-val" id="bgt-val">₹1,500</span>
 </div>
+<p class="bgt-sub">Pick your comfortable budget (₹500 – ₹5,000) – we craft the best LED option for your price on WhatsApp.</p>
 <input class="bgt-range" id="bgt" type="range" min="500" max="5000" step="100" value="1500">
+<div class="bgt-ticks"><span>₹500</span><span>₹1,500</span><span>₹3,000</span><span>₹5,000</span></div>
+<div class="bgt-chips" id="bgt-chips">
+<button type="button" data-v="500" aria-pressed="false">₹500</button>
+<button type="button" data-v="1000" aria-pressed="false">₹1,000</button>
+<button type="button" data-v="1500" aria-pressed="true">₹1,500</button>
+<button type="button" data-v="2500" aria-pressed="false">₹2,500</button>
+<button type="button" data-v="5000" aria-pressed="false">₹5,000</button>
+</div>
 </div>
 
-<div style="margin-top:14px;display:grid;gap:8px">
-<a class="btn gold" id="wa-btn" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20to%20order%20a%20Jai%20Shree%20Shyam%20LED%20neon%20sign." target="_blank" rel="noopener">Order on WhatsApp (Up to 50% OFF) →</a>
-<a class="btn o" href="tel:+919305561967">Call Studio Directly: 9305561967</a>
+<label class="lb" for="sz">Preview zoom: <span id="szv">46</span>px</label>
+<input type="range" id="sz" min="24" max="88" value="46" style="width:100%">
+
+<div class="cz-row">
+<a class="btn wa" id="wa-btn" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20to%20order%20a%20Jai%20Shree%20Shyam%20LED%20neon%20sign." target="_blank" rel="noopener">Send this design on WhatsApp →</a>
+<button class="btn o" type="button" id="rs">Reset</button>
 </div>
+<a class="btn o" href="tel:+919305561967" style="width:100%;margin-top:8px">Call Studio Directly: 9305561967</a>
 </div>
 </div>
 </div>
@@ -422,44 +471,71 @@ footer{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
 <a class="btn wa" id="wa-mob" href="https://wa.me/919305561967?text=Hello%20Shyam%20Neon%20Sign%2C%20I%20want%20to%20order%20a%20Jai%20Shree%20Shyam%20LED%20neon%20sign." target="_blank" rel="noopener">WhatsApp Quote</a>
 </div>
 
+<script src="../../assets/fonts-28.js?v=36"></script>
 <script>
 (function(){
 var NUM='919305561967';
 var $=function(id){return document.getElementById(id)};
-var COL=[['Warm Gold','#ffd447'],['Warm White','#fff1d0'],['Saffron Orange','#ff8a1f'],['Hot Pink','#ff2d95'],['Ice Blue','#7ff3ff'],['Ruby Red','#ff2b4a']];
-var S={t:'Jai Shree Shyam',f:'Pacifico',c:'#ffd447',cn:'Warm Gold',sz:'24" × 12" Medium',bg:'',bgt:1500};
-var sw=$('sw'),pv=$('pv');
+var COL=[['Hot pink','#ff2d95'],['Electric blue','#2d9bff'],['Warm white','#fff1d0'],['Lime green','#7dff4a'],['Orange','#ff8a1f'],['Purple','#b45cff'],['Red','#ff2b3a'],['Yellow','#ffe629'],['Ice blue','#7ff3ff']];
+var D={t:'Jai Shree Shyam',f:'Dreamy',c:'#ffe629',cn:'Yellow',s:'steady',z:46,bg:'dark',bsz:'Medium (24" × 18")',bld:'Indoor 5mm Clear Acrylic',bgt:1500};
+var S=JSON.parse(JSON.stringify(D));
+var sw=$('sw'),pv=$('pv'),tx=$('tx');
+var fp=window.SNSFonts&&window.SNSFonts.mount('fn-picker',S.f,function(fo){S.f=fo.name;draw()});
 
-COL.forEach(function(col,i){
+COL.forEach(function(col){
   var b=document.createElement('button');
-  b.type='button';b.style.background=col[1];b.style.color=col[1];
-  b.title=col[0];b.setAttribute('aria-label',col[0]);b.setAttribute('aria-pressed',i===0);
+  b.type='button';b.style.background=col[1];b.style.color=col[1];b.dataset.c=col[1];b.dataset.cn=col[0];
+  b.title=col[0];b.setAttribute('aria-label',col[0]);b.setAttribute('aria-pressed',col[1]===S.c);
   b.onclick=function(){S.c=col[1];S.cn=col[0];draw()};
   sw.appendChild(b);
 });
 
 function fmtRs(n){return '₹'+Number(n).toLocaleString('en-IN')}
 function draw(){
-  pv.textContent=S.t;
-  pv.style.fontFamily="'"+S.f+"',Poppins,sans-serif";
-  pv.style.fontSize=S.f==='Bebas Neue'?'clamp(2rem,4.4vw,2.85rem)':'clamp(1.75rem,3.9vw,2.45rem)';
-  pv.style.color='#fff';
-  pv.style.textShadow='0 0 5px #fff,0 0 14px '+S.c+',0 0 30px '+S.c+',0 0 54px '+S.c;
-  $('st').className='stage'+(S.bg?' '+S.bg:'');
+  pv.textContent=S.t||' ';
+  pv.style.fontFamily=window.SNSFonts?window.SNSFonts.cssFamily(S.f):"'"+S.f+"',cursive,sans-serif";
+  pv.style.fontSize=S.z+'px';
+  pv.style.animation=S.s==='flicker'?'fl 2.5s infinite':'none';
+  if(S.s==='outline'){
+    pv.style.color='transparent';
+    pv.style.webkitTextStroke='2px '+S.c;
+    pv.style.textShadow='0 0 8px '+S.c+',0 0 22px '+S.c;
+  }else{
+    pv.style.webkitTextStroke='0';
+    pv.style.color='#fff';
+    pv.style.textShadow='0 0 4px #fff,0 0 12px '+S.c+',0 0 28px '+S.c+',0 0 56px '+S.c;
+  }
+  $('stage').className='stage '+S.bg;
+  $('cnt').textContent=S.t.length;
+  $('szv').textContent=S.z;
   var el=$('bgt');
+  el.value=S.bgt;
   el.style.setProperty('--p',((S.bgt-500)/4500*100).toFixed(1)+'%');
   $('bgt-val').textContent=fmtRs(S.bgt);
-  $('sub').textContent=S.sz+' · '+S.cn+' · Budget: '+fmtRs(S.bgt);
-  [].forEach.call(sw.children,function(b){b.setAttribute('aria-pressed',b.title===S.cn)});
-  var msg='Hello Shyam Neon Sign, I want a Jai Shree Shyam LED Neon Sign:\n• Script: "'+S.t+'"\n• Glow Colour: '+S.cn+'\n• Size: '+S.sz+'\n• My Budget: '+fmtRs(S.bgt)+'\nPlease share a free digital mockup and factory-direct quote (Up to 50% OFF).';
+  $('pvm').textContent='Size: '+S.bsz+' · '+S.bld+' · Budget: '+fmtRs(S.bgt);
+  [].forEach.call(sw.children,function(b){b.setAttribute('aria-pressed',b.dataset.c===S.c)});
+  [].forEach.call($('st').children,function(b){b.setAttribute('aria-pressed',b.dataset.s===S.s)});
+  [].forEach.call($('bgs').children,function(b){b.setAttribute('aria-pressed',b.dataset.bg===S.bg)});
+  [].forEach.call($('bsz').children,function(b){b.setAttribute('aria-pressed',b.dataset.bsz===S.bsz)});
+  [].forEach.call($('bld').children,function(b){b.setAttribute('aria-pressed',b.dataset.bld===S.bld)});
+  [].forEach.call($('bgt-chips').children,function(b){b.setAttribute('aria-pressed',Number(b.dataset.v)===S.bgt)});
+  var fn=window.SNSFonts?window.SNSFonts.resolve(S.f).name:S.f;
+  var sty=({steady:'Steady glow',flicker:'Flicker',outline:'Outline tube'})[S.s];
+  var msg='Hello Shyam Neon Sign, I designed a Jai Shree Shyam LED Neon Sign:\n• Text: "'+(S.t.trim()||'Jai Shree Shyam')+'"\n• Font: '+fn+'\n• Colour: '+S.cn+'\n• Style: '+sty+'\n• Board Size: '+S.bsz+'\n• Build: '+S.bld+'\n• My Budget: '+fmtRs(S.bgt)+'\nPlease share a free digital mockup and factory-direct quote (Up to 50% OFF).';
   var url='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg);
   $('wa-btn').href=url;$('wa-bot').href=url;$('wa-mob').href=url;
 }
 
-$('sc').onclick=function(e){var b=e.target.closest('button');if(!b)return;S.t=b.dataset.t;S.f=b.dataset.f;[].forEach.call($('sc').children,function(x){x.setAttribute('aria-pressed',x===b)});draw()};
-$('sz').onclick=function(e){var b=e.target.closest('button');if(!b)return;S.sz=b.dataset.sz;[].forEach.call($('sz').children,function(x){x.setAttribute('aria-pressed',x===b)});draw()};
-$('bgs').onclick=function(e){var b=e.target.closest('button');if(!b)return;S.bg=b.dataset.bg;[].forEach.call($('bgs').children,function(x){x.setAttribute('aria-pressed',x===b)});draw()};
+tx.oninput=function(){S.t=tx.value;draw()};
+$('sz').oninput=function(){S.z=+this.value;draw()};
 $('bgt').oninput=function(){S.bgt=+this.value;draw()};
+$('bgt-chips').onclick=function(e){var b=e.target.closest('button[data-v]');if(b){S.bgt=+b.dataset.v;draw()}};
+$('presets').onclick=function(e){var b=e.target.closest('button[data-t]');if(!b)return;S.t=b.dataset.t;tx.value=S.t;[].forEach.call($('presets').children,function(x){x.setAttribute('aria-pressed',x===b)});draw()};
+$('st').onclick=function(e){if(e.target.dataset.s){S.s=e.target.dataset.s;draw()}};
+$('bgs').onclick=function(e){if(e.target.dataset.bg){S.bg=e.target.dataset.bg;draw()}};
+$('bsz').onclick=function(e){if(e.target.dataset.bsz){S.bsz=e.target.dataset.bsz;draw()}};
+$('bld').onclick=function(e){if(e.target.dataset.bld){S.bld=e.target.dataset.bld;draw()}};
+$('rs').onclick=function(){S=JSON.parse(JSON.stringify(D));tx.value=S.t;if(fp)fp.set(S.f);$('sz').value=S.z;draw()};
 
 var mb=$('mb'),mn=$('mn');
 if(mb&&mn){mb.onclick=function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o)};mn.onclick=function(e){if(e.target.tagName==='A'){mn.classList.remove('open');mb.setAttribute('aria-expanded','false')}}}
